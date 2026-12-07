@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-055-peel-york-directory-leads",
+  "summary": "Added seven Peel/York-area directory candidates with careful needs-review status and unknown routes: Sama, True Colours, OQ Models, 8th Wonder, Moro Talent Management, 3C's Talents and Maks Talent. Sources are third-party business listings or a company LinkedIn page; they do not establish current representation or trustworthy application methods. Follow-up remains queued.",
+  "sources": [
+    {
+      "id": "sama-bbb-business-profile-20261206",
+      "url": "https://www.bbb.org/ca/on/etobicoke/profile/talent-agencies/sama-models-talent-agency-0107-1085499",
+      "title": "BBB directory profile for Sama Models & Talent Agency",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "BBB lists Sama as a talent agency, gives an Etobicoke location plus other listed GTA locations, names Mala Singh as president and publishes phone numbers. BBB explicitly says profile information is not verified and it does not endorse the business; this is a lead only, not evidence of current operation or application channel."
+    },
+    {
+      "id": "true-colours-linkedin-company-profile-20261206",
+      "url": "https://ca.linkedin.com/company/true-colours-model-%26-talent-agency",
+      "title": "True Colours Model & Talent Agency LinkedIn company page",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "Public LinkedIn company profile self-describes True Colours as a full-service model/talent agency whose main roster is Toronto-based, with modeling, acting, athlete and other talent divisions; it gives truecolourstalent.com as the website and a 2000 founding date. The page is not a current official intake source; linked domain could not be verified in this pass."
+    },
+    {
+      "id": "oq-models-directory-lead-20261206",
+      "url": "https://www.businesses10.com/CA/Mississauga/130766847056462/OQ-Models-%26-Talent",
+      "title": "OQ Models & Talent third-party directory listing",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "Third-party listing calls OQ Models & Talent a modeling agency, states it served as the International Fashion Festival Toronto's model/talent management agency, and gives a Mississauga address/phone and oqmodels.ca URL. Listing and older addresses conflict; official website could not be opened in this pass."
+    },
+    {
+      "id": "8th-wonder-directory-lead-20261206",
+      "url": "https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069",
+      "title": "8th Wonder Model and Talent directory listing",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "Third-party directory lists 8th Wonder Model and Talent and Agency Inc. at 858 Fourth St, Mississauga, phone 905-891-1600, and categorizes it under modeling agencies. Description centers on acting lessons/services (monologues, audition technique, cold reads, improv and related training), so current representation is not established."
+    },
+    {
+      "id": "moro-talent-directory-lead-20261206",
+      "url": "https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/",
+      "title": "AllPages Mississauga modeling and talent agencies directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "AllPages lists Moro Talent Management Inc. at 33 City Centre Drive, Mississauga, ON L5B 2N5, phone 905-949-6789 under modeling and talent agencies. No current official identity or route was found in this pass."
+    },
+    {
+      "id": "3cs-and-maks-directory-leads-20261206",
+      "url": "https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html",
+      "title": "Canpages Mississauga talent-agency directory results",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:23:00-05:00",
+      "summary": "Canpages lists Maks Talent at 1454 Dundas St E, Mississauga, phone 905-226-0840. Related Yellow Pages/Pays Jaunes results list 3C's Talents at 474 Iroquois Shore Rd, Oakville, phone 905-491-6878 under talent agencies. No current official agency pages or application routes were found in this pass."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "sama-models-talent-agency",
+      "name": "Sama Models & Talent Agency",
+      "kind": "agency",
+      "website": "https://www.bbb.org/ca/on/etobicoke/profile/talent-agencies/sama-models-talent-agency-0107-1085499",
+      "country": "CA",
+      "city": "Etobicoke",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["sama-bbb-business-profile-20261206"],
+      "notes": "Directory-only lead. BBB lists an Etobicoke location and additional Mississauga/Richmond Hill sites, plus Mala Singh as president, but explicitly disclaims verification of business-profile information. Current operation, representation scope, domain and submissions not verified."
+    },
+    {
+      "id": "true-colours-model-talent-agency",
+      "name": "True Colours Model & Talent Agency",
+      "kind": "agency",
+      "website": "http://www.truecolourstalent.com",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "fashion", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["true-colours-linkedin-company-profile-20261206"],
+      "notes": "LinkedIn company page self-describes a Toronto model/talent roster and lists the linked domain, but domain availability, current roster/activity, official submission route and staff were not verified. Do not infer current operation from the profile alone."
+    },
+    {
+      "id": "oq-models-talent",
+      "name": "OQ Models & Talent",
+      "kind": "agency",
+      "website": "http://www.oqmodels.ca/",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["oq-models-directory-lead-20261206"],
+      "notes": "Third-party directory lead claiming model/talent management and an IFFT association. Official domain did not load in the prior check; listing shows conflicting historic locations. Current representation, activity and route remain unverified."
+    },
+    {
+      "id": "8th-wonder-model-talent",
+      "name": "8th Wonder Model and Talent and Agency Inc.",
+      "kind": "agency",
+      "website": "https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["8th-wonder-directory-lead-20261206"],
+      "notes": "Directory-listed under modeling agencies at 858 Fourth St, Mississauga, but available description primarily advertises acting classes and audition training. Whether it currently represents models or actors rather than providing training remains unverified."
+    },
+    {
+      "id": "moro-talent-management",
+      "name": "Moro Talent Management Inc.",
+      "kind": "agency",
+      "website": "https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["moro-talent-directory-lead-20261206"],
+      "notes": "Directory-only local modeling/talent category entry. Current representation, legal identity, activity and applicant route have not been verified."
+    },
+    {
+      "id": "3cs-talents-oakville",
+      "name": "3C's Talents",
+      "kind": "agency",
+      "website": "https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html",
+      "country": "CA",
+      "city": "Oakville",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"],
+      "notes": "Local talent-agency directory lead listed in Oakville; no official description was found to determine current actor representation, categories, staff or submissions."
+    },
+    {
+      "id": "maks-talent-mississauga",
+      "name": "Maks Talent",
+      "kind": "agency",
+      "website": "https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"],
+      "notes": "Local talent-agency directory lead listed at 1454 Dundas St E, Mississauga; no official description was found to determine current representation, staff or submissions."
+    }
+  ],
+  "offices": [
+    {
+      "id": "sama-etobicoke-listing",
+      "organization_id": "sama-models-talent-agency",
+      "city": "Etobicoke",
+      "province": "ON",
+      "country": "CA",
+      "address": "1329 Martin Grove, Etobicoke, ON M9W 4X5",
+      "source_ids": ["sama-bbb-business-profile-20261206"]
+    },
+    {
+      "id": "oq-models-mississauga-listing",
+      "organization_id": "oq-models-talent",
+      "city": "Mississauga",
+      "province": "ON",
+      "country": "CA",
+      "address": "1175 Derry Road E, Mississauga, ON L5T 1B6",
+      "source_ids": ["oq-models-directory-lead-20261206"]
+    },
+    {
+      "id": "8th-wonder-mississauga-listing",
+      "organization_id": "8th-wonder-model-talent",
+      "city": "Mississauga",
+      "province": "ON",
+      "country": "CA",
+      "address": "858 Fourth Street, Mississauga, ON L5E 1J6",
+      "source_ids": ["8th-wonder-directory-lead-20261206"]
+    },
+    {
+      "id": "moro-mississauga-listing",
+      "organization_id": "moro-talent-management",
+      "city": "Mississauga",
+      "province": "ON",
+      "country": "CA",
+      "address": "33 City Centre Drive, Mississauga, ON L5B 2N5",
+      "source_ids": ["moro-talent-directory-lead-20261206"]
+    },
+    {
+      "id": "3cs-oakville-listing",
+      "organization_id": "3cs-talents-oakville",
+      "city": "Oakville",
+      "province": "ON",
+      "country": "CA",
+      "address": "474 Iroquois Shore Road, Oakville, ON L6H 2Y7",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"]
+    },
+    {
+      "id": "maks-mississauga-listing",
+      "organization_id": "maks-talent-mississauga",
+      "city": "Mississauga",
+      "province": "ON",
+      "country": "CA",
+      "address": "1454 Dundas Street East, Mississauga, ON L4X 1L4",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "sama-public-directory-contact",
+      "organization_id": "sama-models-talent-agency",
+      "name": "Mala Singh",
+      "role": "President (as listed by BBB; unverified third-party listing)",
+      "email": "",
+      "phone": "416-831-7262",
+      "purpose": "agency_staff",
+      "source_ids": ["sama-bbb-business-profile-20261206"]
+    },
+    {
+      "id": "oq-models-directory-contact",
+      "organization_id": "oq-models-talent",
+      "name": "OQ Models & Talent public directory listing",
+      "role": "Unverified third-party business phone",
+      "email": "",
+      "phone": "905-461-2424",
+      "purpose": "general",
+      "source_ids": ["oq-models-directory-lead-20261206"]
+    },
+    {
+      "id": "8th-wonder-directory-contact",
+      "organization_id": "8th-wonder-model-talent",
+      "name": "8th Wonder public directory listing",
+      "role": "Unverified third-party business phone",
+      "email": "",
+      "phone": "905-891-1600",
+      "purpose": "general",
+      "source_ids": ["8th-wonder-directory-lead-20261206"]
+    },
+    {
+      "id": "moro-directory-contact",
+      "organization_id": "moro-talent-management",
+      "name": "Moro Talent Management public directory listing",
+      "role": "Unverified third-party business phone",
+      "email": "",
+      "phone": "905-949-6789",
+      "purpose": "general",
+      "source_ids": ["moro-talent-directory-lead-20261206"]
+    },
+    {
+      "id": "3cs-directory-contact",
+      "organization_id": "3cs-talents-oakville",
+      "name": "3C's Talents public directory listing",
+      "role": "Unverified third-party business phone",
+      "email": "",
+      "phone": "905-491-6878",
+      "purpose": "general",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"]
+    },
+    {
+      "id": "maks-directory-contact",
+      "organization_id": "maks-talent-mississauga",
+      "name": "Maks Talent public directory listing",
+      "role": "Unverified third-party business phone",
+      "email": "",
+      "phone": "905-226-0840",
+      "purpose": "general",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206"]
+    }
+  ],
+  "routes": [
+    {"id":"sama-application-route-unknown","organization_id":"sama-models-talent-agency","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://www.bbb.org/ca/on/etobicoke/profile/talent-agencies/sama-models-talent-agency-0107-1085499","email":"","requirements":"No official site or applicant instructions verified. This BBB listing is discovery evidence only and is not an application route.","source_ids":["sama-bbb-business-profile-20261206"]},
+    {"id":"true-colours-application-route-unknown","organization_id":"true-colours-model-talent-agency","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://ca.linkedin.com/company/true-colours-model-%26-talent-agency","email":"","requirements":"LinkedIn company profile lists a website, but its current accessibility and official application instructions were not verified. No email, form, photos or applicant materials are confirmed.","source_ids":["true-colours-linkedin-company-profile-20261206"]},
+    {"id":"oq-models-application-route-unknown","organization_id":"oq-models-talent","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"http://www.oqmodels.ca/","email":"","requirements":"Official domain could not be opened in the prior pass. Directory listing does not verify the route or materials; no applicant instructions confirmed.","source_ids":["oq-models-directory-lead-20261206"]},
+    {"id":"8th-wonder-application-route-unknown","organization_id":"8th-wonder-model-talent","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069","email":"","requirements":"No official representation or applicant route verified. This directory listing is discovery evidence only and emphasizes acting training; do not treat its general phone as a submission route.","source_ids":["8th-wonder-directory-lead-20261206"]},
+    {"id":"moro-application-route-unknown","organization_id":"moro-talent-management","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/","email":"","requirements":"No official site or application instructions verified; this third-party listing is a candidate lead only and is not an application route.","source_ids":["moro-talent-directory-lead-20261206"]},
+    {"id":"3cs-application-route-unknown","organization_id":"3cs-talents-oakville","category":"film_tv","channel":"unknown","status":"unknown","url":"https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html","email":"","requirements":"No official site or application instructions verified; this third-party talent-agency listing is a candidate lead only and is not an application route.","source_ids":["3cs-and-maks-directory-leads-20261206"]},
+    {"id":"maks-application-route-unknown","organization_id":"maks-talent-mississauga","category":"film_tv","channel":"unknown","status":"unknown","url":"https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html","email":"","requirements":"No official site or application instructions verified; this third-party talent-agency listing is a candidate lead only and is not an application route.","source_ids":["3cs-and-maks-directory-leads-20261206"]}
+  ],
+  "searches": [
+    {
+      "id": "peel-york-candidate-crosscheck-20261206",
+      "query": "Sama Models & Talent Agency Toronto official; OQ Models & Talent Mississauga official; 8th Wonder Model and Talent Mississauga; True Colours Model & Talent Agency Toronto; Mississauga talent agencies",
+      "scope": "Cross-check local directory leads against public company profiles and any current first-party site",
+      "performed_at": "2026-12-06T15:23:00-05:00",
+      "result": "Found third-party business listings for Sama, OQ, 8th Wonder, Moro, 3C's and Maks; a LinkedIn company page for True Colours. No current official applicant route was established for these leads. 8th Wonder's listed services emphasize actor training."
+      ,"source_ids": ["sama-bbb-business-profile-20261206", "true-colours-linkedin-company-profile-20261206", "oq-models-directory-lead-20261206", "8th-wonder-directory-lead-20261206", "moro-talent-directory-lead-20261206", "3cs-and-maks-directory-leads-20261206"]
+    }
+  ]
+}

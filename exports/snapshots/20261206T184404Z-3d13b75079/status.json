@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T18:44:04+00:00",
+  "counts": {
+    "sources": 135,
+    "organizations": 67,
+    "offices": 56,
+    "contacts": 83,
+    "routes": 71,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 22
+  },
+  "organization_verification": {
+    "needs_review": 9,
+    "official_verified": 58
+  },
+  "route_status": {
+    "open": 54,
+    "unknown": 15,
+    "closed": 2
+  },
+  "route_channels": {
+    "manual": 3,
+    "unknown": 10,
+    "email": 23,
+    "form": 35
+  },
+  "batches": 15,
+  "jobs": {
+    "blocked": 2,
+    "done": 2,
+    "in_progress": 2,
+    "pending": 49
+  },
+  "next_jobs": [
+    {
+      "id": "reconcile-actra-agents-directory-20261206",
+      "kind": "verify",
+      "scope": "All 71 ACTRA Toronto agents-directory entries and missing GTA acting/hybrid agency records",
+      "status": "pending",
+      "instruction": "Compare all three official ACTRA Toronto agents-directory pages (list accurate as of 2026-03-03) against the research ledger. For every missing Toronto/GTA talent agency or manager that represents film/TV, commercial, print or models, create a distinct agency record with named principals and their listed role/category evidence, then check its official site for current Toronto/GTA locality, current roster/activity, submission route, required photos/headshots/reel/resume/measurements/profile fields, formats/limits and exact instructions. Distinguish agents from casting services, unions, training, production and non-GTA offices. ACTRA states it does not endorse or recommend listed agencies; do not infer routes from directory email fields or treat listing as validation. Preserve route unknown, needs_review and blockers wherever official corroboration is missing. No contact or submission."
+    },
+    {
+      "id": "verify-marquee-model-management",
+      "kind": "verify",
+      "scope": "Marquee Model Management Toronto",
+      "status": "pending",
+      "instruction": "Recheck the official domain and public official social links for current Toronto identity, model roster and applicant route. Until official evidence can be opened, retain needs_review/unconfirmed and do not use directory contact details as a route."
+    },
+    {
+      "id": "verify-na-management-model-route",
+      "kind": "verify",
+      "scope": "NA Management Brampton model application destination",
+      "status": "pending",
+      "instruction": "Using only public official materials, determine whether info@namanagement.co is for model representation submissions, agent/scout recruitment, or a consultation request. Do not contact the agency, book, or submit. Preserve unknown if official wording remains ambiguous."
+    },
+    {
+      "id": "verify-peel-agency-directory-leads",
+      "kind": "verify",
+      "scope": "Peel Region model and talent agency directory candidates",
+      "status": "pending",
+      "instruction": "Use official sites to verify whether 8th Wonder Model & Talent, OQ Models & Talent, and other Mississauga/Brampton candidates currently provide model representation; distinguish acting school, fashion-event casting, studios, and defunct pages. Preserve failed official-site access and unknown routes; never infer contact emails."
+    },
+    {
+      "id": "verify-stargo-freshness-20261206",
+      "kind": "verify",
+      "scope": "Stargo Model & Talent Agency Markham current intake and activity",
+      "status": "pending",
+      "instruction": "Recheck current official roster/social links and whether the Be Discovered form and model@stargo.ca remain active intake channels. The official site's latest identifiable news is a December 2022 audition notice. Do not contact or submit; retain the current published requirements with a freshness caveat until evidence is more recent."
+    },
+    {
+      "id": "verify-toronto-kid-mgmt",
+      "kind": "verify",
+      "scope": "Kid Mgmt Toronto modeling agency lead",
+      "status": "pending",
+      "instruction": "Find official identity/domain, current child-model representation and parent/guardian application requirements. Directory listings alone do not confirm current operation. Record exact photo and profile requirements if official sources publish them; do not contact or submit."
+    },
+    {
+      "id": "discover-peel-york-models-20261206",
+      "kind": "verify",
+      "scope": "Modeling agencies across Peel, York and nearby GTA municipalities",
+      "status": "pending",
+      "instruction": "Continue structured official-source discovery for Brampton, Mississauga, Vaughan/Woodbridge, Richmond Hill, Markham, Oakville, Burlington, Pickering and Ajax. Investigate directory candidates such as 8th Wonder, OQ Models, Carolyn's, Marquee and other local modeling/model-talent agencies. Verify activity, representation vs training/casting distinction, submissions, requirements and exact municipality; record failed/uncorroborated leads rather than treating directory presence as proof."
+    },
+    {
+      "id": "review-2nv-models-current",
+      "kind": "verify",
+      "scope": "2NV Models Toronto current representation and public submission contact",
+      "status": "pending",
+      "instruction": "Find official-source confirmation of 2NV's current modeling scope, correct Toronto address and contact for new models. Its sparse official site currently says call or email JT but does not publish the email and contains a malformed street line. No agency contact is authorized."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    },
+    {
+      "id": "tamac-toronto",
+      "scope": "TAMAC Toronto",
+      "result": "Official Toronto member page failed on repeated web-tool opens. No members have been extracted or marked reviewed; try a public browser path before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-004-model-agency-expansion",
+  "summary": "Added official Toronto modeling agency discovery and submission routes for Anita Norris Models, Elite Models Toronto, and Dulcedo. Exact public photo requirements captured where specified.",
+  "sources": [
+    {"id":"anm-apply-20261206","url":"https://www.anm-mgmt.com/get-scouted","title":"Anita Norris Models Get Scouted","source_type":"official","checked_at":"2026-12-06T13:30:00-05:00","summary":"Online submission asks for close-up, profile, waist-up and full-length. No filters or makeup; hair natural down; front-facing natural daylight; clean, simple, current phone photos preferred. Site says it reviews and contacts applicants if interested."},
+    {"id":"anm-contact-20261206","url":"https://www.anm-mgmt.com/contact","title":"Anita Norris Models contact","source_type":"official","checked_at":"2026-12-06T13:30:00-05:00","summary":"Official Toronto and Montreal offices; Toronto address and phone published. info@anm-mgmt.com labeled booking inquiries, not application route. Agency describes all-gender and all-age representation."},
+    {"id":"elite-apply-20261206","url":"https://www.elitemodels.com/become-elite","title":"Elite Models Become Elite application","source_type":"official","checked_at":"2026-12-06T13:30:00-05:00","summary":"Official application supports Toronto office selection; email becomeelite@elitemodels.com also accepted. Five photos requested: full length, full-length profile, portrait length, close-up hair back, close-up profile hair back, plus personality picture. Form-fitted clothing, no makeup/accessories, no smiling; natural relaxed appearance. Collects contact details, address/location, DOB, Instagram, story/goals, representation status and measurements: bust, waist, hips, height, shoe, hair, eyes, cup. 18+ or written parental consent. Site says typically scouts female-identified applicants 15+."},
+    {"id":"dulcedo-model-apply-20261206","url":"https://dulcedo.com/forms/new-model","title":"Dulcedo new model application","source_type":"official","checked_at":"2026-12-06T13:30:00-05:00","summary":"Toronto office and model division verified. Multi-step application requires face shot, profile, waist-up and head-to-toes images, then birthdate, gender, height, dress/suit size, Instagram link, email and phone. Portfolio files/link and comments optional. Clear, up-to-date images requested; no lighting/costume instruction found. Form has an age cap field in backend; inspect rendered form/current conditions before relying."}
+  ],
+  "organizations": [
+    {"id":"anita-norris-models","name":"Anita Norris Model Management Inc. (ANM Management)","kind":"agency","website":"https://www.anm-mgmt.com/","country":"CA","city":"Toronto","categories":["fashion","commercial_modeling"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["anm-apply-20261206","anm-contact-20261206"]},
+    {"id":"elite-models","name":"Elite Model Management - Toronto","kind":"agency","website":"https://www.elitemodels.com/","country":"CA","city":"Toronto","categories":["fashion"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["elite-apply-20261206"]},
+    {"id":"dulcedo","name":"Dulcedo","kind":"agency","website":"https://dulcedo.com/","country":"CA","city":"Toronto","categories":["fashion","commercial_modeling"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["dulcedo-model-apply-20261206"]}
+  ],
+  "offices": [
+    {"id":"anm-toronto","organization_id":"anita-norris-models","city":"Toronto","country":"CA","source_ids":["anm-contact-20261206"]},
+    {"id":"elite-toronto","organization_id":"elite-models","city":"Toronto","country":"CA","source_ids":["elite-apply-20261206"]},
+    {"id":"dulcedo-toronto","organization_id":"dulcedo","city":"Toronto","country":"CA","source_ids":["dulcedo-model-apply-20261206"]}
+  ],
+  "contacts": [
+    {"id":"anm-bookings-email","organization_id":"anita-norris-models","name":"","role":"Booking inquiries","email":"info@anm-mgmt.com","purpose":"booking","source_ids":["anm-contact-20261206"]}
+  ],
+  "routes": [
+    {"id":"anm-model-form","organization_id":"anita-norris-models","category":"fashion","channel":"form","status":"open","url":"https://www.anm-mgmt.com/get-scouted","email":"","requirements":"Close-up, profile, waist-up, full-length. No filters or makeup, natural hair down, front-facing natural daylight, current clean/simple phone photos.","source_ids":["anm-apply-20261206"]},
+    {"id":"elite-toronto-model-form","organization_id":"elite-models","category":"fashion","channel":"form","status":"open","url":"https://www.elitemodels.com/become-elite","email":"becomeelite@elitemodels.com","requirements":"Full length, full-length profile, portrait length, close-up hair back, close-up profile hair back, personality photo. Fitted clothing, no makeup or large accessories, no smile. Form requests personal details, location, DOB, Instagram, goals, current representation and body/appearance stats. Toronto office selectable.","source_ids":["elite-apply-20261206"]},
+    {"id":"dulcedo-model-form","organization_id":"dulcedo","category":"fashion","channel":"form","status":"open","url":"https://dulcedo.com/forms/new-model","email":"","requirements":"Face shot, profile, waist-up and head-to-toes required; clear and up-to-date. Form asks DOB, gender, height, clothing size, Instagram, email, phone; portfolio optional. No specific lighting guidance found.","source_ids":["dulcedo-model-apply-20261206"]}
+  ],
+  "jobs": [
+    {"id":"verify-toronto-model-leads-20261206","kind":"verify","scope":"Toronto model agency leads: Stargo, Models Board, Citizen, Chantale Nadeau, Peggie LePage, Massardo, Vogue, His & Her","instruction":"Establish each candidate's current official identity, location, modeling representation scope and public new-face route. Exclude defunct/uncorroborated entries with evidence. Check official sites only for acceptance details; use public directories as discovery leads.","priority":5}
+  ]
+}

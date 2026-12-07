@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-052-actra-lead-followup-check",
+  "summary": "Followed the ACTRA/Milne leads for Actors & Artists Management, The MNL Agency and Toronto SG Management through their ACTRA detail pages and focused searches for current agency-owned sites/social sources. The current ACTRA listing confirms the named principals and representation lanes, but no agency-owned current intake or exact photo/profile requirements were found. Added the detail-page citations to existing contacts and organization records; preserved unknown routes and needs_review status. A professional profile shows Lance Eng associated with Actors & Artists Management in Toronto but does not publish an application channel. No agency was contacted and no submission attempted.",
+  "sources": [
+    {
+      "id": "actra-entry-mnl-toronto-20261206",
+      "url": "https://actratoronto.com/view/agents-directory-2/entry/25264/",
+      "title": "ACTRA Toronto MNL Agency entry",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:12:00+00:00",
+      "summary": "ACTRA's agency detail page lists Mark Lockington and principal representation for film, television, theatre and commercials, with phone (416) 203-7640. This is a current union directory listing dated accurate as of March 3, 2026; it does not publish application instructions or endorse the agency."
+    },
+    {
+      "id": "actra-entry-actors-artists-toronto-20261206",
+      "url": "https://actratoronto.com/view/agents-directory-2/entry/25321/?pagenum=3",
+      "title": "ACTRA Toronto Actors & Artists Management entry",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:12:00+00:00",
+      "summary": "ACTRA's detail page lists Lance Eng and principal TV, film, commercial and theatre representation, with phone (416) 422-2061. It is a union-directory record; no application route or photo requirements are published."
+    },
+    {
+      "id": "actra-entry-sg-management-toronto-20261206",
+      "url": "https://actratoronto.com/view/agents-directory-2/entry/25277/",
+      "title": "ACTRA Toronto SG Management entry",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:12:00+00:00",
+      "summary": "ACTRA's detail page lists Kanita Sichantha and principal/commercial representation for all ages. The directory does not provide a confirmed agency-owned website or applicant intake instructions and is not an endorsement."
+    },
+    {
+      "id": "lance-eng-professional-profile-20261206",
+      "url": "https://ca.linkedin.com/in/lance-eng-22455610",
+      "title": "Lance Eng public professional profile",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:12:00+00:00",
+      "summary": "Public profile search result associates Lance Eng in Toronto with Actors & Artists Management. This corroborates the named staff association only; it is not an agency-owned intake source and states no application route."
+    },
+    {
+      "id": "actra-three-toronto-leads-official-search-20261206",
+      "url": "https://www.google.com/search?q=Toronto+agency+%22Actors+%26+Artists+Management%22+Lance+Eng+MNL+Agency+SG+Management+Kanita+Sichantha",
+      "title": "Focused agency-owned site and submissions discovery search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:12:00+00:00",
+      "summary": "Focused searches for current official agency-owned pages and social accounts did not locate a verifiable published representation intake for Actors & Artists Management, The MNL Agency or the Toronto SG Management listing. Results included ACTRA/Milne and unrelated name collisions; those were not used as application instructions."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "actors-artists-management-toronto",
+      "name": "Actors & Artists Management",
+      "kind": "agency",
+      "website": "https://milnestudio.ca/agents-managers/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agency-directory-20261206", "actra-directory-final-page-reconcile-20261206", "actra-entry-actors-artists-toronto-20261206", "lance-eng-professional-profile-20261206"],
+      "notes": "ACTRA's March 3, 2026 directory names Lance Eng and principal TV, film, commercial and theatre representation; a public professional profile associates him with the Toronto agency. No current agency-owned roster, activity statement or representation-intake instruction was verified. Keep route unknown."
+    },
+    {
+      "id": "mnl-agency-toronto",
+      "name": "The MNL Agency",
+      "kind": "agency",
+      "website": "https://milnestudio.ca/agents-managers/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agency-directory-20261206", "actra-agents-directory-20261206", "actra-entry-mnl-toronto-20261206"],
+      "notes": "ACTRA's March 3, 2026 directory names Mark Lockington, Toronto, principal film/TV/theatre/commercial representation and phone (416) 203-7640. Searches did not find a current agency-owned website/intake page. The general professional address recorded from directories is not verified as an applicant route."
+    },
+    {
+      "id": "sg-management-toronto",
+      "name": "SG Management (Toronto ACTRA listing)",
+      "kind": "agency",
+      "website": "https://milnestudio.ca/agents-managers/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agency-directory-20261206", "sg-management-identity-search-20261206", "actra-agents-directory-20261206", "actra-entry-sg-management-toronto-20261206"],
+      "notes": "ACTRA's March 3, 2026 directory names Kanita Sichantha and principal/commercial representation for all ages. Searches did not identify a uniquely attributable current Toronto agency-owned site or applicant route; unrelated SG Management results were excluded."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "actors-artists-lance-eng",
+      "organization_id": "actors-artists-management-toronto",
+      "name": "Lance Eng",
+      "role": "Agent listed by ACTRA Toronto and Milne Studio; Toronto association also appears in public professional profile",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["milne-toronto-agency-directory-20261206", "actra-directory-final-page-reconcile-20261206", "actra-entry-actors-artists-toronto-20261206", "lance-eng-professional-profile-20261206"]
+    },
+    {
+      "id": "mnl-mark-lockington",
+      "organization_id": "mnl-agency-toronto",
+      "name": "Mark Lockington",
+      "role": "Principal listed by ACTRA Toronto and Milne Studio",
+      "email": "mnlockington@gmail.com",
+      "purpose": "agency_staff",
+      "source_ids": ["milne-toronto-agency-directory-20261206", "actra-agents-directory-20261206", "actra-entry-mnl-toronto-20261206"]
+    },
+    {
+      "id": "sg-kanita-sichantha",
+      "organization_id": "sg-management-toronto",
+      "name": "Kanita Sichantha",
+      "role": "Principal listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-agents-directory-20261206", "actra-entry-sg-management-toronto-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "verify-mnl-actorsartists-sg-current-intake-20261206",
+      "query": "Check ACTRA Toronto detail pages and search for current agency-owned identity, roster, staff and exact submission instructions for Actors & Artists Management, The MNL Agency and Toronto SG Management.",
+      "scope": "Toronto film/TV talent representation leads from ACTRA/Milne directories.",
+      "performed_at": "2026-12-06T20:12:00+00:00",
+      "result": "ACTRA's current directory detail pages confirm the listed principals, representation categories and phone for MNL and Actors & Artists. A public profile corroborates Lance Eng's Toronto agency association. For SG, focused searches surfaced no uniquely attributable official Toronto agency page. No agency-owned representation submission instructions or photo/profile requirements were found for any of the three, so all routes remain unknown and organizations need_review.",
+      "source_ids": ["actra-entry-mnl-toronto-20261206", "actra-entry-actors-artists-toronto-20261206", "actra-entry-sg-management-toronto-20261206", "lance-eng-professional-profile-20261206", "actra-three-toronto-leads-official-search-20261206"]
+    }
+  ]
+}

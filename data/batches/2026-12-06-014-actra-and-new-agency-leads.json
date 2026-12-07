@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-014-actra-and-new-agency-leads",
+  "summary": "Added current official-source submission details for Hero Artists and Stargo; retained Fit Talent Models, His & Her Models, and Allure as unresolved directory leads; recorded ACTRA Toronto's March 2026 71-entry agents directory as a major discovery source and queued a structured reconciliation of its missing acting and hybrid agencies.",
+  "sources": [
+    {
+      "id": "hero-become-a-hero-20261206",
+      "url": "https://www.heroartists.com/become-a-hero",
+      "title": "Hero Artists representation submission form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Official form accepts representation inquiries, asks applicants not to send multiple submissions, and collects contact and demographic information, social links, a required PDF resume, two image uploads, and optional video/voice. No photo framing, lighting, or file-size instructions are published. The agency says it will contact only applicants it wishes to meet and will not share materials without permission."
+    },
+    {
+      "id": "hero-connect-toronto-20261206",
+      "url": "https://www.heroartists.com/connect",
+      "title": "Hero Artists Toronto contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Official site lists a Toronto office at 100-300 North Queen St, Toronto, ON M9C 5K4, phone 416-900-5561, and says representation inquiries should use the Become a Hero form. Offices are by appointment only."
+    },
+    {
+      "id": "hero-divisions-20261206",
+      "url": "https://www.heroartists.com/division",
+      "title": "Hero Artists divisions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Official division page describes film/TV actors, animation and commercial voice actors, live theatre actors, and commercial/branding talent. It does not expressly describe a fashion-model division; model scope is listed in ACTRA Toronto's agents directory, so model-specific fit should be confirmed."
+    },
+    {
+      "id": "stargo-discovered-20261206",
+      "url": "https://stargo.ca/index.php/be-discovered/",
+      "title": "Stargo Be Discovered application page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Official Markham application page requests passport-style photos including full-length, profile and headshot; form fields include name, gender, age, height, email, phone, address, city and country, plus file and authorization-form uploads. Under-18 applicants are told to attach parental authorization. Training is recommended for applicants without experience. No lighting, exact photo count beyond the listed views, or file-size rules are stated."
+    },
+    {
+      "id": "stargo-contact-20261206",
+      "url": "https://stargo.ca/index.php/contact-us/",
+      "title": "Stargo contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Official contact page lists 2800 John Street, Unit 11, Markham, Ontario L3R 0E2, phone 647-887-7128, and info@stargo.ca; its general contact form asks for name, email, subject and message. Site describes representation of children, teens and adults in runway, editorial, print, commercials, film, theatre and other work, and says it seeks new faces."
+    },
+    {
+      "id": "stargo-news-20261206",
+      "url": "https://stargo.ca/index.php/news/",
+      "title": "Stargo audition/news page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Most recent identifiable audition/news item is dated December 2022 and described a then-upcoming audition, age 18+ for that event, an email in advance, and emailing photos and bios to model@stargo.ca. This is historical event-specific guidance, not current general intake requirements; the dated news creates an activity freshness concern."
+    },
+    {
+      "id": "actra-agents-directory-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto Agents Directory",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "ACTRA Toronto hosts a 71-entry agents directory and says it was accurate as of March 3, 2026. It lists agents/staff and represented categories across three pages, including acting, commercial, voice, children, print and models. ACTRA explicitly says it does not regulate, endorse or recommend listed agencies; treat as a high-value discovery and staff/category source, not an endorsement or substitute for current agency-site verification."
+    },
+    {
+      "id": "fit-talent-official-attempt-20261206",
+      "url": "https://fittalentmodels.com/",
+      "title": "Fit Talent Models official-site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "The official domain could not be opened by the web research tool in this pass. Third-party listings show inconsistent Toronto addresses: 136 Geary Ave #214 versus an older 77 Florence Street listing. No current activity, staff, or submission route verified."
+    },
+    {
+      "id": "his-her-directory-lead-20261206",
+      "url": "https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "title": "Cylex Toronto modeling directory lead",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Directory lists His & Her Models Inc. at 229 Yonge Street, Suite 400, Toronto, and phone 416-839-5693. No official agency domain or current official representation/submission information was established."
+    },
+    {
+      "id": "allure-directory-lead-20261206",
+      "url": "https://www.yellowpages.ca/search/si/1/Allure/Brampton%2BON",
+      "title": "YellowPages Allure Toronto lead",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "Directory listing identifies Allure Model & Talent Management Inc. at 500 King St W, Toronto, and phone 416-824-9056, with a website pointer to alluremgmt.com. Direct official-site verification was not available in this pass; preserve as an unconfirmed candidate."
+    },
+    {
+      "id": "seven-site-location-20261206",
+      "url": "https://www.sevenmodel.com/contact/",
+      "title": "Seven Model & Talent contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T18:48:00-05:00",
+      "summary": "The official Seven Model & Talent page gives its address as 174 State Street East, Suite A, Oldsmar, Florida, and phone 813-374-8925. Despite Toronto directory listings for a similarly named business, this official site does not verify a GTA office; exclude it from confirmed-local GTA rows pending independent identity evidence."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "hero-artists",
+      "name": "Hero Artists",
+      "kind": "agency",
+      "website": "https://www.heroartists.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["hero-become-a-hero-20261206", "hero-connect-toronto-20261206", "hero-divisions-20261206", "actra-agents-directory-20261206"],
+      "notes": "Current official site has an active representation form and Toronto contact. Film/TV, commercial/branding and voice categories are stated by the agency; ACTRA Toronto directory lists models among the represented categories, but the agency's own current divisions page does not call out a fashion-model board. Confirm model-specific suitability before shortlisting."
+    },
+    {
+      "id": "stargo-model-talent",
+      "name": "Stargo Model & Talent Agency",
+      "kind": "agency",
+      "website": "https://stargo.ca/",
+      "country": "CA",
+      "city": "Markham",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["stargo-discovered-20261206", "stargo-contact-20261206", "stargo-news-20261206"],
+      "notes": "Official site identifies a Markham model/talent agency and has an application form and email route. Its latest identifiable event/news is from 2022, so current operational activity needs a freshness check even though the site still says it seeks new faces. Training is described as recommended for applicants without experience; do not treat agency training as an application prerequisite."
+    },
+    {
+      "id": "fit-talent-models",
+      "name": "Fit Talent Models",
+      "kind": "agency",
+      "website": "https://fittalentmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["fit-talent-official-attempt-20261206"],
+      "notes": "Candidate discovered through third-party directories. Official domain could not be opened and directory address information conflicts (136 Geary Ave versus older 77 Florence Street); do not treat location, activity or route as verified."
+    },
+    {
+      "id": "his-her-models",
+      "name": "His & Her Models Inc.",
+      "kind": "agency",
+      "website": "https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["his-her-directory-lead-20261206"],
+      "notes": "Directory-only Toronto candidate; no official agency domain, active roster, or current submission route verified. Directory phone/address are discovery data only."
+    },
+    {
+      "id": "allure-model-talent-toronto",
+      "name": "Allure Model & Talent Management Inc.",
+      "kind": "agency",
+      "website": "https://alluremgmt.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["allure-directory-lead-20261206"],
+      "notes": "Third-party directories describe a Toronto model/talent agency and point to alluremgmt.com. Official site/activity and current route were not verified. Keep the contact and representation claims unconfirmed."
+    }
+  ],
+  "offices": [
+    {"id":"hero-artists-toronto-office","organization_id":"hero-artists","city":"Toronto","country":"CA","source_ids":["hero-connect-toronto-20261206"]},
+    {"id":"stargo-markham-office","organization_id":"stargo-model-talent","city":"Markham","country":"CA","source_ids":["stargo-contact-20261206"]},
+    {"id":"fit-talent-toronto-lead-office","organization_id":"fit-talent-models","city":"Toronto","country":"CA","source_ids":["fit-talent-official-attempt-20261206"]},
+    {"id":"his-her-toronto-lead-office","organization_id":"his-her-models","city":"Toronto","country":"CA","source_ids":["his-her-directory-lead-20261206"]},
+    {"id":"allure-toronto-lead-office","organization_id":"allure-model-talent-toronto","city":"Toronto","country":"CA","source_ids":["allure-directory-lead-20261206"]}
+  ],
+  "contacts": [
+    {"id":"stargo-model-submissions-contact","organization_id":"stargo-model-talent","name":"Stargo model submissions","role":"Public model application contact","email":"model@stargo.ca","phone":"647-887-7128","purpose":"submissions","source_ids":["stargo-discovered-20261206","stargo-contact-20261206"]},
+    {"id":"stargo-general-contact","organization_id":"stargo-model-talent","name":"Stargo general inquiries","role":"Public general contact","email":"info@stargo.ca","phone":"647-887-7128","purpose":"general","source_ids":["stargo-contact-20261206"]},
+    {"id":"hero-general-contact","organization_id":"hero-artists","name":"Hero Artists Toronto","role":"General inquiries; representation must use official form","email":"info@heroartists.com","phone":"416-900-5561","purpose":"general","source_ids":["hero-connect-toronto-20261206"]}
+  ],
+  "routes": [
+    {
+      "id": "hero-artists-representation-form",
+      "organization_id": "hero-artists",
+      "category": "film_tv",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.heroartists.com/become-a-hero",
+      "email": "",
+      "requirements": "Official representation form asks for gender, name, email, phone, address, city, province/state, postal code, country, DOB, nationality, ethnicity, social links (Instagram/TikTok/Twitter), IMDb, website, required PDF resume, two image uploads and optional video/voice. No photo framing, lighting, or file-size requirements are stated. Submit once only; the agency says only candidates of interest will receive a response. For model applications, the current form does not show body measurements or fashion-specific requirements.",
+      "source_ids": ["hero-become-a-hero-20261206", "hero-divisions-20261206"]
+    },
+    {
+      "id": "stargo-be-discovered-form",
+      "organization_id": "stargo-model-talent",
+      "category": "fashion",
+      "channel": "form",
+      "status": "open",
+      "url": "https://stargo.ca/index.php/be-discovered/",
+      "email": "",
+      "requirements": "Official Be Discovered page requests passport-style headshot, profile and full-length photos; name, gender, age, height, email, phone, address, city and country; file and authorization-form uploads. Applicants under 18 are asked to attach parental authorization. No natural/studio lighting, exact file count beyond the named views, file-size, or measurement requirements are stated. Training is recommended for applicants without experience, not explicitly required. Site's most recent identifiable news is dated December 2022, so confirm current activity and route freshness before considering any submission.",
+      "source_ids": ["stargo-discovered-20261206", "stargo-news-20261206"]
+    },
+    {
+      "id": "stargo-model-email-route",
+      "organization_id": "stargo-model-talent",
+      "category": "fashion",
+      "channel": "email",
+      "status": "open",
+      "url": "https://stargo.ca/index.php/news/",
+      "email": "model@stargo.ca",
+      "requirements": "The official page's historical December 2022 audition notice says to send photos and bio to this address, but this is event-specific and not a current general-intake requirement. Prefer the official Be Discovered form for current published application instructions; confirm the email route is current before any future use.",
+      "source_ids": ["stargo-news-20261206", "stargo-discovered-20261206"]
+    },
+    {
+      "id": "fit-talent-route-unknown",
+      "organization_id": "fit-talent-models",
+      "category": "fashion",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://fittalentmodels.com/",
+      "email": "",
+      "requirements": "The official website could not be opened; no route or applicant requirements inferred from directory leads.",
+      "source_ids": ["fit-talent-official-attempt-20261206"]
+    },
+    {
+      "id": "his-her-route-unknown",
+      "organization_id": "his-her-models",
+      "category": "fashion",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "email": "",
+      "requirements": "No official current application route or requirements found; directory information is discovery evidence only.",
+      "source_ids": ["his-her-directory-lead-20261206"]
+    },
+    {
+      "id": "allure-route-unknown",
+      "organization_id": "allure-model-talent-toronto",
+      "category": "fashion",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://alluremgmt.com/",
+      "email": "",
+      "requirements": "Official site and current submission details were not verified. No directory-only contact used as an application route.",
+      "source_ids": ["allure-directory-lead-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "hero-artists-current-submissions-search-20261206",
+      "query": "Hero Artists Toronto official representation submission form model actors",
+      "scope": "Toronto hybrid modeling and film/TV representation, official application fields and photo requirements",
+      "performed_at": "2026-12-06T18:48:00-05:00",
+      "result": "Verified Hero Artists' Toronto office, active official representation form, required PDF resume, two image uploads and optional video/voice; no image style/lighting requirements stated. Current official division page focuses acting, voice, theatre and commercial/branding while ACTRA Toronto lists models, so model-specific scope requires confirmation.",
+      "source_ids": ["hero-become-a-hero-20261206", "hero-connect-toronto-20261206", "hero-divisions-20261206", "actra-agents-directory-20261206"]
+    },
+    {
+      "id": "stargo-current-route-search-20261206",
+      "query": "Stargo Markham model talent agency Be Discovered official application photos requirements",
+      "scope": "Markham/GTA model and talent agency verification and intake route",
+      "performed_at": "2026-12-06T18:48:00-05:00",
+      "result": "Official Markham site publishes a Be Discovered form asking for passport-style headshot, profile and full-body photos, basic identity/contact/height fields, and a guardian authorization attachment for minors. A historical 2022 notice also mentions emailed photos and bios. Because the latest identifiable news is 2022, activity and email freshness remain uncertain.",
+      "source_ids": ["stargo-discovered-20261206", "stargo-contact-20261206", "stargo-news-20261206"]
+    },
+    {
+      "id": "actra-directory-pages-review-search-20261206",
+      "query": "ACTRA Toronto Agents Directory pages 1 2 3 current listings March 3 2026 staff representation categories",
+      "scope": "Official Toronto film/TV, commercial, print and model representation discovery; identify unrecorded agencies and staff",
+      "performed_at": "2026-12-06T18:48:00-05:00",
+      "result": "ACTRA's official directory has 71 entries across three pages and exposes named principals/agents and represented categories. It is accurate as of March 3, 2026, but ACTRA explicitly disclaims regulation, endorsement and recommendation. A follow-up reconciliation job is queued to compare all entries with this ledger, add missing relevant agencies and staff, then verify official websites, application routes and requirements.",
+      "source_ids": ["actra-agents-directory-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "reconcile-actra-agents-directory-20261206",
+      "kind": "verify",
+      "priority": 2,
+      "scope": "All 71 ACTRA Toronto agents-directory entries and missing GTA acting/hybrid agency records",
+      "instruction": "Compare all three official ACTRA Toronto agents-directory pages (list accurate as of 2026-03-03) against the research ledger. For every missing Toronto/GTA talent agency or manager that represents film/TV, commercial, print or models, create a distinct agency record with named principals and their listed role/category evidence, then check its official site for current Toronto/GTA locality, current roster/activity, submission route, required photos/headshots/reel/resume/measurements/profile fields, formats/limits and exact instructions. Distinguish agents from casting services, unions, training, production and non-GTA offices. ACTRA states it does not endorse or recommend listed agencies; do not infer routes from directory email fields or treat listing as validation. Preserve route unknown, needs_review and blockers wherever official corroboration is missing. No contact or submission." 
+    },
+    {
+      "id": "verify-stargo-freshness-20261206",
+      "kind": "verify",
+      "priority": 3,
+      "scope": "Stargo Model & Talent Agency Markham current intake and activity",
+      "instruction": "Recheck current official roster/social links and whether the Be Discovered form and model@stargo.ca remain active intake channels. The official site's latest identifiable news is a December 2022 audition notice. Do not contact or submit; retain the current published requirements with a freshness caveat until evidence is more recent."
+    },
+    {
+      "id": "verify-fit-his-her-allure-20261206",
+      "kind": "verify",
+      "priority": 4,
+      "scope": "Fit Talent Models, His & Her Models, and Allure Toronto directory candidates",
+      "instruction": "Locate current official sites or public official social profiles for each candidate; resolve fit talent models' conflicting address listings; confirm current operation, representation scope and Toronto locality. Do not use third-party phone/email details as applicant routes. Record exact official submission/photo/profile requirements only if published; otherwise leave routes unknown and candidates needs_review."
+    }
+  ]
+}

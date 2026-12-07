@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-003-submission-requirements",
+  "summary": "Focused Toronto/GTA submission-route research. Added official routes and requirements for additional modeling and acting agencies; logged exact reviewed pages and limitations. No forms entered and no agency contacted.",
+  "sources": [
+    {
+      "id": "amti-discovered-20261206b",
+      "url": "https://amtimanagement.com/toronto-be-discovered",
+      "title": "AMTI Toronto be discovered",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto page says no open calls; seeks fashion models, commercial models and actors in published age brackets. Form/email route; asks names, city/country, email, phone, Instagram, birthdate and interest; image max 3 MB. Requirements differ for actors/models; photo count, lighting, and exact photo types not visible in inspected text."
+    },
+    {
+      "id": "play-submissions-20261206b",
+      "url": "https://www.playmgmt.com/submissions/",
+      "title": "PLAY Management submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto Film/TV email route to to.info@playmgmt.com, subject SUBMISSION; cover letter, resume with work history/training, professional headshot, demo/DVD or link if available. Commercial route uses subject COMMERCIAL SUBMISSION, headshot or accurate photo and resume; page says expanding commercial department. Voice uses V/O SUBMISSION. Only selected submissions contacted."
+    },
+    {
+      "id": "nca-actors-20261206b",
+      "url": "https://ncatalent.com/talent-submissions/",
+      "title": "Noble Caplan Abrams actor submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Actor materials by email to Blake Fitzpatrick, bfitzpatrick@ncatalent.com, subject TALENT SUBMISSION. Requests photos, resume and demo-reel/scene-work link if available. Page indicates high volume and contact only if interested; background talent excluded in the original review."
+    },
+    {
+      "id": "george-faq-20261206b",
+      "url": "https://www.thegeorgeagency.ca/frequently-asked-questions",
+      "title": "The George Agency submission FAQ",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Selectively expanding acting roster. Email kate@thegeorgeagency.ca with professional headshot, resume listing training/credits/special skills, reel if any, and brief introduction. No lighting, file-size, or photo-count rule stated."
+    },
+    {
+      "id": "oldfield-submissions-20261206b",
+      "url": "https://www.oldfieldmanagement.com/",
+      "title": "Oldfield Management submissions and contact",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto actor representation. Requests photo, resume and demo to appropriate agent or loren@oldfieldmanagement.com. Public team emails include Chris, Maggie, Patrick, Lily, Loren. No photo lighting or file specifications stated."
+    },
+    {
+      "id": "element-submissions-20261206b",
+      "url": "https://elementartistmanagement.com/contact/",
+      "title": "Element Artist Management submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto agency represents Film, TV, Stage, New Media and Voice-over. Submissions to info@element-artist.com: resume, headshot and reel if applicable; Vimeo/YouTube preferred, Google Drive links not accepted."
+    },
+    {
+      "id": "icon-model-apply-20261206b",
+      "url": "https://iconmodels.ca/become_an_icon.php",
+      "title": "ICON Models become an Icon",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto model/talent agency says constantly seeking models and actors; welcomes varied age, size, height, race. Prefers non-professional snapshots without makeup: headshots with/without smile and body shots in bathing suit or shorts. Online application, newfaces@iconmodels.ca, or post/courier. Include measurements, age and contact information. Photos only returned with SASE."
+    },
+    {
+      "id": "orange-faq-20261206b",
+      "url": "https://orangemodels.ca/faqs/",
+      "title": "Orange Models FAQ",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Model submissions via Get Discovered or newfaces@orangemodels.ca; requests portfolio, headshot and measurements. Clear well-lit face and full-body snapshots suffice; no professional photography required. Broad age/height inclusion stated, typically 16+ for fashion/commercial. No current open calls. Email is fallback for website technical issues."
+    },
+    {
+      "id": "ciotti-new-faces-20261206b",
+      "url": "https://www.ciottimodels.com/about",
+      "title": "Ciotti Models new faces",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto full-service modeling agency representing ages 16+; asks prospective applicants to use contact page to send updated digitals and information. Specific photo types, lighting and required profile fields not stated on reviewed page."
+    },
+    {
+      "id": "captivatex-apply-20261206b",
+      "url": "https://captivatexmodel.com/",
+      "title": "CaptivateX apply page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T13:20:00-05:00",
+      "summary": "Toronto/GTA model and creative agency accepts talent applications for fashion/commercial/beauty etc.; form asks full name, email, phone, city/province, interest, portfolio or Instagram URL, and about-you text. Model application route is on homepage; separate general contact email info@captivatexmodel.com. Photo format/lighting requirements not stated."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "amti",
+      "name": "AMTI Management - Toronto",
+      "kind": "agency",
+      "website": "https://amtimanagement.com/toronto-be-discovered",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling",
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "amti-discovered-20261206b"
+      ]
+    },
+    {
+      "id": "play-management",
+      "name": "PLAY Management Inc.",
+      "kind": "agency",
+      "website": "https://www.playmgmt.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "commercial_modeling",
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "play-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "noble-caplan-abrams",
+      "name": "Noble Caplan Abrams",
+      "kind": "agency",
+      "website": "https://ncatalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "nca-actors-20261206b"
+      ]
+    },
+    {
+      "id": "george-agency",
+      "name": "The George Agency",
+      "kind": "agency",
+      "website": "https://www.thegeorgeagency.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "george-faq-20261206b"
+      ]
+    },
+    {
+      "id": "oldfield-management",
+      "name": "Oldfield Management",
+      "kind": "agency",
+      "website": "https://www.oldfieldmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "oldfield-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "element-artist-management",
+      "name": "Element Artist Management Inc.",
+      "kind": "agency",
+      "website": "https://elementartistmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "element-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "icon-models",
+      "name": "ICON Model Management Inc.",
+      "kind": "agency",
+      "website": "https://iconmodels.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling",
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "icon-model-apply-20261206b"
+      ]
+    },
+    {
+      "id": "orange-models",
+      "name": "Orange Model & Talent",
+      "kind": "agency",
+      "website": "https://orangemodels.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling",
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "orange-faq-20261206b"
+      ]
+    },
+    {
+      "id": "ciotti-models",
+      "name": "Ciotti Models",
+      "kind": "agency",
+      "website": "https://www.ciottimodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "ciotti-new-faces-20261206b"
+      ]
+    },
+    {
+      "id": "captivatex",
+      "name": "CaptivateX Model & Creative Agency",
+      "kind": "agency",
+      "website": "https://captivatexmodel.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "captivatex-apply-20261206b"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "amti-model-form",
+      "organization_id": "amti",
+      "category": "fashion",
+      "channel": "form",
+      "status": "open",
+      "url": "https://amtimanagement.com/toronto-be-discovered",
+      "email": "",
+      "requirements": "Name, city, country, email, phone, Instagram, date of birth, interest; images maximum 3 MB; no open calls; photo details need inspection.",
+      "source_ids": [
+        "amti-discovered-20261206b"
+      ]
+    },
+    {
+      "id": "amti-acting-form",
+      "organization_id": "amti",
+      "category": "film_tv",
+      "channel": "form",
+      "status": "open",
+      "url": "https://amtimanagement.com/toronto-be-discovered",
+      "email": "",
+      "requirements": "Same visible fields; actor/model track; parental consent if under 18. Photo/reel requirements not established.",
+      "source_ids": [
+        "amti-discovered-20261206b"
+      ]
+    },
+    {
+      "id": "play-toronto-acting-email",
+      "organization_id": "play-management",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.playmgmt.com/submissions/",
+      "email": "to.info@playmgmt.com",
+      "requirements": "Subject SUBMISSION; cover letter, resume with work history and training, professional headshot, demo DVD or link if available.",
+      "source_ids": [
+        "play-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "play-toronto-commercial-email",
+      "organization_id": "play-management",
+      "category": "commercial_modeling",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.playmgmt.com/submissions/",
+      "email": "to.info@playmgmt.com",
+      "requirements": "Subject COMMERCIAL SUBMISSION; headshot or accurate photo and resume; see linked Commercial Guidelines.",
+      "source_ids": [
+        "play-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "nca-acting-email",
+      "organization_id": "noble-caplan-abrams",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://ncatalent.com/talent-submissions/",
+      "email": "bfitzpatrick@ncatalent.com",
+      "requirements": "Subject TALENT SUBMISSION; photos, resume, link to demo reel/scene work if available. Does not accept background submissions.",
+      "source_ids": [
+        "nca-actors-20261206b"
+      ]
+    },
+    {
+      "id": "george-acting-email",
+      "organization_id": "george-agency",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.thegeorgeagency.ca/frequently-asked-questions",
+      "email": "kate@thegeorgeagency.ca",
+      "requirements": "Professional headshot, resume with training/credits/special skills, reel if available, brief intro.",
+      "source_ids": [
+        "george-faq-20261206b"
+      ]
+    },
+    {
+      "id": "oldfield-acting-email",
+      "organization_id": "oldfield-management",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.oldfieldmanagement.com/",
+      "email": "loren@oldfieldmanagement.com",
+      "requirements": "Photo, resume and demo; appropriate listed agent or submissions contact Loren.",
+      "source_ids": [
+        "oldfield-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "element-acting-email",
+      "organization_id": "element-artist-management",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://elementartistmanagement.com/contact/",
+      "email": "info@element-artist.com",
+      "requirements": "Resume, headshot, demo reel if applicable; Vimeo/YouTube preferred; Google Drive not accepted.",
+      "source_ids": [
+        "element-submissions-20261206b"
+      ]
+    },
+    {
+      "id": "icon-model-form",
+      "organization_id": "icon-models",
+      "category": "fashion",
+      "channel": "form",
+      "status": "open",
+      "url": "https://iconmodels.ca/become_an_icon.php",
+      "email": "newfaces@iconmodels.ca",
+      "requirements": "Non-professional no-makeup snapshots preferred: smiling and unsmiling headshots plus body shots in bathing suit/shorts. Include measurements, age, contact information. Online application; email also accepted.",
+      "source_ids": [
+        "icon-model-apply-20261206b"
+      ]
+    },
+    {
+      "id": "orange-model-form",
+      "organization_id": "orange-models",
+      "category": "fashion",
+      "channel": "form",
+      "status": "open",
+      "url": "https://orangemodels.ca/faqs/",
+      "email": "newfaces@orangemodels.ca",
+      "requirements": "Get Discovered; portfolio, headshot, measurements. Clear, well-lit face and full-body snapshots accepted; professional photos unnecessary. Email fallback for technical issue.",
+      "source_ids": [
+        "orange-faq-20261206b"
+      ]
+    },
+    {
+      "id": "ciotti-contact-newfaces",
+      "organization_id": "ciotti-models",
+      "category": "fashion",
+      "channel": "form",
+      "status": "unknown",
+      "url": "https://www.ciottimodels.com/contact",
+      "email": "",
+      "requirements": "Contact page route to send updated digitals and information; exact form fields/photo specifications not established.",
+      "source_ids": [
+        "ciotti-new-faces-20261206b"
+      ]
+    },
+    {
+      "id": "captivatex-model-form",
+      "organization_id": "captivatex",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://captivatexmodel.com/",
+      "email": "",
+      "requirements": "Full name, email, phone, city/province, main interest, portfolio or Instagram URL, about-you. Photo specifications not stated.",
+      "source_ids": [
+        "captivatex-apply-20261206b"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "review-model-agencies-photo-specs",
+      "kind": "verify",
+      "scope": "Toronto model agencies: AMTI, Ciotti, CaptivateX, Orange, ICON and existing entries",
+      "instruction": "Inspect every visible form field, downstream step labels and official photo instructions without entering applicant data. Record exact required stats, sizes, photo count, lighting, clothing, crop and route. Verify duplicate/overlapping records before merging.",
+      "priority": 5
+    },
+    {
+      "id": "review-acting-agencies-gta",
+      "kind": "verify",
+      "scope": "Toronto/GTA acting agents and talent managers",
+      "instruction": "Continue all existing ACTRA/TAMAC directory pages and cross-check nominations with official sites. Verify submissions, union/non-union scope, staff, headshot/reel/resume needs and direct contact destinations. Include more agencies discovered in the 2026-12-06 third batch.",
+      "priority": 6
+    },
+    {
+      "id": "search-gta-agencies-saturation",
+      "kind": "discovery",
+      "scope": "GTA agency coverage saturation across Toronto, Peel, York, Durham and Halton",
+      "instruction": "Run remaining category/location queries, inspect official candidate sites, deduplicate and document exclusions. Continue until configured search saturation criteria are met; do not call the GTA comprehensive before then.",
+      "priority": 7
+    }
+  ]
+}

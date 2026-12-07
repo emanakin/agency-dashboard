@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-046-local-model-directory-leads",
+  "summary": "Cross-checked three public Ontario/Toronto agency directories and pursued newly surfaced names. Added four Toronto discovery leads absent from the master: Elmer Olsen Model Management (historical/possible inactive), Rainbow International Modelling and Talent Agency, Kid Mgmt and Grace Talent Management. All remain needs_review with unknown routes. Direct official access attempts for six Milne leads found JAM's official site still says coming soon; the other five official URLs were inaccessible in the web reader, so their intake details remain unresolved. Haute Agency's live site appears directed at brands and influencer campaigns, not clearly individual talent representation. No contacts or submissions were made.",
+  "sources": [
+    {
+      "id": "findopen-toronto-model-directory-20261206",
+      "url": "https://find-open.ca/toronto/modeling-agencies-schools",
+      "title": "FindOpen Toronto modeling agencies and schools directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Three-page Toronto directory cross-check. Existing agencies dominate; page 1 additionally lists Grace Talent Management and Rainbow International Modelling and Talent Agency, page 2 includes Kid Mgmt, and page 3 includes Elmer Olsen Model Management. Third-party listings are leads only and do not establish current agency activity or applicant routes. Several unrelated/duplicate entries were excluded from new records."
+    },
+    {
+      "id": "models-of-canada-agency-directory-20261206",
+      "url": "https://www.modelsofcanada.com/agencies",
+      "title": "Models of Canada national modeling agency directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "National modeling directory cross-check includes Toronto-relevant entries such as Massardo, Ciotti, Peggi LePage, WANT, Sutherland and others already present in the master. Its linked national roster also contains out-of-region agencies; only Toronto/GTA-linked names were used for this regional pass. The directory is discovery evidence, not proof of current local intake."
+    },
+    {
+      "id": "cast-canada-ontario-model-directory-20261206",
+      "url": "https://castcanada.com/modelling-agencies/ontario",
+      "title": "Cast Canada Ontario modeling agencies directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Ontario modeling agency directory cross-check. Toronto agencies surfaced on the page, including Ciotti, Elite, LeDrew/Plutino, MAX, Sutherland, SoHo and others, were already represented in the master or linked as aliases. The listing mixes agency types and is not proof of current agency-owned intake policy."
+    },
+    {
+      "id": "kid-mgmt-cylex-listing-20261206",
+      "url": "https://www.cylex-canada.ca/company/kid-mgmt-24169245.html",
+      "title": "Kid Mgmt Toronto directory profile",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Third-party profile categorizes Kid Mgmt as a modeling agency and lists a Toronto address at 777 Richmond St W, Suite 2029, with a telephone number. No agency-controlled site or representation-submission instructions were established; do not use the directory contact as an applicant route."
+    },
+    {
+      "id": "rainbow-international-opengov-profile-20261206",
+      "url": "https://opengovca.com/corporation/8847533",
+      "title": "OpenGovCA corporation profile for Rainbow International Modelling and Talent Agency Inc.",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Aggregator reports a federal corporation of this name incorporated in 2014 and associated with Toronto. FindOpen separately lists a Toronto address, but addresses differ. This is historical/third-party evidence only; current activity, official identity and submission route are unknown."
+    },
+    {
+      "id": "elmer-olsen-official-domain-access-20261206",
+      "url": "https://elmerolsenmodels.com/",
+      "title": "Elmer Olsen Model Management historical official domain access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "The historical agency domain could not be retrieved through the public web reader. Third-party/local directory results still surface the former Toronto model agency, and a historical corporate creditor listing names the company and Toronto address, but neither establishes current operation. Keep as a needs_review historical lead; no route is verified."
+    },
+    {
+      "id": "jam-talent-official-site-status-20261206",
+      "url": "https://www.wearejam.gg/",
+      "title": "JAM Talent Management official site status",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Official JAM site identifies itself as JAM Talent Management and displays 'Website coming soon' with a general contact and social links. The public page does not establish current Toronto representation categories or accept applications; keep route unknown."
+    },
+    {
+      "id": "haute-agency-official-site-scope-20261206",
+      "url": "https://www.hauteagency.net/",
+      "title": "Haute Agency official site scope check",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:52:00+00:00",
+      "summary": "Live Toronto-labeled site describes a full-service creative and talent agency bridging brands and talent for fashion, beauty and lifestyle campaigns. The reviewed public text focuses on brand campaigns and does not clearly publish individual actor/model representation or a submission path. Keep as an adjacent lead to classify, not a confirmed traditional modeling/acting agency."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "elmer-olsen-model-management-toronto-lead",
+      "name": "Elmer Olsen Model Management",
+      "kind": "agency",
+      "website": "https://elmerolsenmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "elmer-olsen-official-domain-access-20261206"],
+      "notes": "Historical Toronto model-agency lead surfaced by local directories; historical official domain inaccessible and no current official roster or intake was verified. Current activity and status remain unknown."
+    },
+    {
+      "id": "rainbow-international-modelling-toronto-lead",
+      "name": "Rainbow International Modelling and Talent Agency Inc.",
+      "kind": "agency",
+      "website": "https://find-open.ca/toronto/modeling-agencies-schools",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "rainbow-international-opengov-profile-20261206"],
+      "notes": "Toronto modeling/talent agency lead from third-party local directory plus historical corporation profile. Reported addresses conflict; no current agency-controlled page, activity or submission route verified."
+    },
+    {
+      "id": "kid-mgmt-toronto-lead",
+      "name": "Kid Mgmt",
+      "kind": "agency",
+      "website": "https://www.cylex-canada.ca/company/kid-mgmt-24169245.html",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["kid-mgmt-cylex-listing-20261206"],
+      "notes": "Toronto modeling-agency discovery lead listed by Cylex; current identity, agency-controlled presence, activity, roster and intake route unverified. Directory contact is not an application route."
+    },
+    {
+      "id": "grace-talent-management-toronto-lead",
+      "name": "Grace Talent Management",
+      "kind": "agency",
+      "website": "https://find-open.ca/toronto/modeling-agencies-schools",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["findopen-toronto-model-directory-20261206"],
+      "notes": "Toronto talent-management discovery lead surfaced in a third-party modeling-agencies directory. Whether it represents actors/models, is currently active, or has an official public route is unverified."
+    }
+  ],
+  "offices": [
+    {"id":"elmer-olsen-toronto-directory-office","organization_id":"elmer-olsen-model-management-toronto-lead","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["findopen-toronto-model-directory-20261206"]},
+    {"id":"rainbow-international-toronto-directory-office","organization_id":"rainbow-international-modelling-toronto-lead","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["findopen-toronto-model-directory-20261206"]},
+    {"id":"kid-mgmt-toronto-directory-office","organization_id":"kid-mgmt-toronto-lead","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["kid-mgmt-cylex-listing-20261206"]},
+    {"id":"grace-talent-management-toronto-directory-office","organization_id":"grace-talent-management-toronto-lead","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["findopen-toronto-model-directory-20261206"]}
+  ],
+  "routes": [
+    {"id":"elmer-olsen-application-route-unknown","organization_id":"elmer-olsen-model-management-toronto-lead","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://elmerolsenmodels.com/","email":"","requirements":"Historical agency domain is inaccessible and no current agency-owned instructions were found. No photos, profile fields, formats, limits or route verified.","source_ids":["elmer-olsen-official-domain-access-20261206","findopen-toronto-model-directory-20261206"]},
+    {"id":"rainbow-international-application-route-unknown","organization_id":"rainbow-international-modelling-toronto-lead","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://find-open.ca/toronto/modeling-agencies-schools","email":"","requirements":"Third-party local/corporate discovery only. No current official application route or requirements verified.","source_ids":["rainbow-international-opengov-profile-20261206","findopen-toronto-model-directory-20261206"]},
+    {"id":"kid-mgmt-application-route-unknown","organization_id":"kid-mgmt-toronto-lead","category":"commercial_modeling","channel":"unknown","status":"unknown","url":"https://www.cylex-canada.ca/company/kid-mgmt-24169245.html","email":"","requirements":"Directory listing only; no agency-controlled application instructions or materials verified.","source_ids":["kid-mgmt-cylex-listing-20261206"]},
+    {"id":"grace-talent-management-application-route-unknown","organization_id":"grace-talent-management-toronto-lead","category":"film_tv","channel":"unknown","status":"unknown","url":"https://find-open.ca/toronto/modeling-agencies-schools","email":"","requirements":"Directory discovery only. Whether this manager represents performers and any application route/material requirements remain unverified.","source_ids":["findopen-toronto-model-directory-20261206"]}
+  ],
+  "searches": [
+    {"id":"toronto-model-agency-directory-triangulation-20261206","query":"Cross-check Toronto and Ontario modeling agency directories against the existing master list; follow candidate names with official-source searches and exclude non-agency brand/program listings.","scope":"Toronto/GTA modeling and hybrid representation discovery.","performed_at":"2026-12-06T19:52:00+00:00","result":"Three directory sources mostly corroborated existing master records but surfaced four missing Toronto leads (Elmer Olsen, Rainbow International, Kid Mgmt, Grace Talent Management). These are preserved as unconfirmed leads. Models of Canada names with no Toronto/GTA presence were not imported.","source_ids":["findopen-toronto-model-directory-20261206","models-of-canada-agency-directory-20261206","cast-canada-ontario-model-directory-20261206","kid-mgmt-cylex-listing-20261206","rainbow-international-opengov-profile-20261206","elmer-olsen-official-domain-access-20261206"]},
+    {"id":"six-milne-agency-official-access-check-20261206","query":"Official-source access and current route check for Butler Ruston Bell, DLP Talent Management, JAM Talent, Lefeaver Talent, Parent Management and RGM Management.","scope":"Toronto agents and managers; identity, representation categories and submission requirements.","performed_at":"2026-12-06T19:52:00+00:00","result":"Tried public official-domain URLs for all six. JAM's official site is live but says website coming soon and exposes no application instructions. The other five agency domains could not be retrieved by the web reader. Current application routes and exact materials remain unresolved; no directory email was promoted to intake.","source_ids":["milne-toronto-agents-directory-recheck-20261206","jam-talent-official-site-status-20261206"]},
+    {"id":"haute-agency-toronto-classification-20261206","query":"Determine whether Haute Agency Toronto is individual model/actor representation or brand-side campaign talent services.","scope":"Toronto/GTA hybrid and modeling agency disambiguation.","performed_at":"2026-12-06T19:52:00+00:00","result":"Official site describes a brand-and-talent creative agency for fashion/beauty/lifestyle campaigns but reviewed copy does not clearly establish individual actor/model representation or an applicant route. Kept out of confirmed agency rows and added for classification follow-up.","source_ids":["haute-agency-official-site-scope-20261206"]}
+  ],
+  "jobs": [
+    {"id":"verify-new-toronto-directory-leads-20261206","kind":"verify","scope":"Verify Elmer Olsen, Rainbow International, Kid Mgmt and Grace Talent Management Toronto directory leads","instruction":"Use agency-owned sources or official records to determine current existence, performer/model representation categories, GTA office, public staff and explicit submission instructions. Elmer Olsen is a historical lead with an inaccessible old domain; Rainbow has conflicting directory addresses and only old corporation evidence; Kid Mgmt and Grace have directory-only listings. Preserve unknown status and routes if official evidence cannot be found. Do not contact or submit.","priority":2},
+    {"id":"classify-haute-agency-toronto-talent-20261206","kind":"verify","scope":"Classify Haute Agency Toronto as individual talent representation or brand-side creative service","instruction":"Review current official pages and linked official public profiles to determine whether Haute Agency represents individual models/actors or serves brands/influencer campaigns. Add only if it offers relevant individual representation; otherwise record the exclusion rationale in research notes. No outreach or submission."}
+  ]
+}

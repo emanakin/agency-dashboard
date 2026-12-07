@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-059-peel-york-lead-disposition",
+  "summary": "Completed a focused disposition of the remaining Peel/York directory leads in the queued slice. Checked accessible directory evidence and attempted the linked official domains for Sama and True Colours; both were inaccessible through the public reader. Moro and 3C's remain directory-only candidates without current first-party representation or applicant instructions. Combined with the prior 8th Wonder and OQ rechecks, all six candidates in this job have been reviewed, but agency status/routes remain unverified for unresolved records.",
+  "sources": [
+    {
+      "id": "sama-official-domain-access-check-20261206",
+      "url": "https://samamodels.com/",
+      "title": "Official-site pointer from Sama Models BBB profile",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "Sama's BBB profile links to samamodels.com. The linked site could not be opened by the public web reader; no current first-party roster, representation scope or applicant instructions were observed. BBB explicitly disclaims verification of profile details, so its phone, locations and named principal remain third-party leads."
+    },
+    {
+      "id": "true-colours-official-domain-access-check-20261206",
+      "url": "https://www.truecolourstalent.com/",
+      "title": "Official-domain access check for True Colours Model & Talent Agency",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "The domain linked from True Colours' LinkedIn company profile could not be opened by the public web reader. No current first-party roster, Toronto office, active representation lane or applicant instructions were verified. The LinkedIn self-description is third-party hosted and is not sufficient to verify current activity or intake."
+    },
+    {
+      "id": "moro-local-directory-recheck-20261206",
+      "url": "https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/",
+      "title": "AllPages Mississauga modeling and talent agencies category",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "The directory currently renders a three-business Mississauga category and lists Moro Talent Management Inc. at 33 City Centre Drive with phone 905-949-6789. The page is a third-party directory (copyright 2018; search crawl is stale) and supplies no official roster, representation details or application route. It does not establish current operation."
+    },
+    {
+      "id": "3cs-yellowpages-directory-recheck-20261206",
+      "url": "https://www.yellowpages.ca/search/si/1/Talent%2BAgencies/Burlington%2BON",
+      "title": "YellowPages GTA-area talent agencies results",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "YellowPages search results list 3C's Talents at 474 Iroquois Shore Road, Oakville, under theatrical and talent agencies, with phone 905-491-6878. No first-party source or current representation/submission detail was found in this pass."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "sama-models-talent-agency",
+      "name": "Sama Models & Talent Agency",
+      "kind": "agency",
+      "website": "https://www.bbb.org/ca/on/etobicoke/profile/talent-agencies/sama-models-talent-agency-0107-1085499",
+      "country": "CA",
+      "city": "Etobicoke",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["sama-bbb-business-profile-20261206", "sama-official-domain-access-check-20261206"],
+      "notes": "Directory-only lead. BBB links to samamodels.com, which could not be opened in this pass; BBB also lists Etobicoke, Mississauga and Richmond Hill locations and Mala Singh as president but disclaims verification. Current operation, representation scope, staff currency and submission channel remain unverified."
+    },
+    {
+      "id": "true-colours-model-talent-agency",
+      "name": "True Colours Model & Talent Agency",
+      "kind": "agency",
+      "website": "http://www.truecolourstalent.com",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "fashion", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["true-colours-linkedin-company-profile-20261206", "true-colours-official-domain-access-check-20261206"],
+      "notes": "LinkedIn self-description says the main roster is in Toronto and lists a model/talent roster, but its linked official domain could not be opened. Current identity/activity, roster, office and applicant route remain unverified."
+    },
+    {
+      "id": "moro-talent-management",
+      "name": "Moro Talent Management Inc.",
+      "kind": "agency",
+      "website": "https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["moro-talent-directory-lead-20261206", "moro-local-directory-recheck-20261206"],
+      "notes": "Third-party directory lead at a Mississauga address; the accessible category page is dated and gives no official roster or applicant route. Current representation and operation are unverified."
+    },
+    {
+      "id": "3cs-talents-oakville",
+      "name": "3C's Talents",
+      "kind": "agency",
+      "website": "https://www.canpages.ca/business/ON/mississauga/talent-agencies-and-casting-services/3453-834500.html",
+      "country": "CA",
+      "city": "Oakville",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206", "3cs-yellowpages-directory-recheck-20261206"],
+      "notes": "YellowPages lists 3C's Talents at an Oakville address under theatrical and talent agencies, but no first-party page, current representation activity, public staff or submission route was verified."
+    }
+  ],
+  "routes": [
+    {
+      "id": "sama-application-route-unknown",
+      "organization_id": "sama-models-talent-agency",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://samamodels.com/",
+      "email": "",
+      "requirements": "The directory-linked official domain could not be opened. No current agency-owned application channel or requested materials were verified; do not treat BBB contact information as a submission route.",
+      "source_ids": ["sama-bbb-business-profile-20261206", "sama-official-domain-access-check-20261206"]
+    },
+    {
+      "id": "moro-application-route-unknown",
+      "organization_id": "moro-talent-management",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://on.allpages.com/mississauga/business-services/staffing-support-services/modeling-talent-agencies/",
+      "email": "",
+      "requirements": "No current official submission route or requested materials verified; the accessible third-party listing is stale discovery evidence only.",
+      "source_ids": ["moro-talent-directory-lead-20261206", "moro-local-directory-recheck-20261206"]
+    },
+    {
+      "id": "3cs-application-route-unknown",
+      "organization_id": "3cs-talents-oakville",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.yellowpages.ca/search/si/1/Talent%2BAgencies/Burlington%2BON",
+      "email": "",
+      "requirements": "YellowPages is a third-party listing and no first-party submission instructions were located. Route and requested materials remain unknown.",
+      "source_ids": ["3cs-and-maks-directory-leads-20261206", "3cs-yellowpages-directory-recheck-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "peel-york-local-lead-disposition-20261206",
+      "query": "\"Sama Models & Talent Agency\" samamodels.com; \"True Colours Model & Talent Agency\" truecolourstalent.com; \"Moro Talent Management Inc\" Mississauga; \"3C's Talents\" Oakville",
+      "scope": "Reconcile the six local Peel/York modeling and talent-agency candidates named in census-peel-york-local-leads-20261206.",
+      "performed_at": "2026-12-06T15:31:00-05:00",
+      "result": "Sama and True Colours linked domains could not be opened. Sama's accessible BBB page links its domain but disclaims accuracy of its contact/location assertions. Moro is present on an old Mississauga category directory; 3C's is on a current-crawled YellowPages result. No first-party roster or submission requirements were verified for these four. Earlier batch 058 records blocked linked-site checks and unresolved identity/representation for 8th Wonder and OQ Models. All six leads were reviewed, but this does not complete regional coverage or establish that every lead is an active agency.",
+      "source_ids": ["sama-official-domain-access-check-20261206", "true-colours-official-domain-access-check-20261206", "moro-local-directory-recheck-20261206", "3cs-yellowpages-directory-recheck-20261206"]
+    }
+  ]
+}

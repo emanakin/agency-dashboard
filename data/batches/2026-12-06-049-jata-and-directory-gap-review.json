@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-049-jata-and-directory-gap-review",
+  "summary": "Added Jana Abrams Talent Agency as a currently active Toronto-area acting representation agency with a first-party email submission route and materials checklist. Added Faces and Places and Fountainhead Talent as directory-only review leads from a mixed Toronto business directory because their official sites could not be retrieved in the current browser session. Their identity, current activity, representation categories and routes require first-party verification; no third-party emails were promoted to submission routes. No outreach or forms were sent.",
+  "sources": [
+    {
+      "id": "jata-applications-official-20261206",
+      "url": "https://www.jata.ca/contact/",
+      "title": "Jana Abrams Talent Agency official applications and contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "Current agency page says JATA represents artists in film, television, theatre, print and voice-over and is accepting new submissions. It requests a cover letter, current headshots, resume and bio; a quality acting demo and/or voice reel is desirable; reviews and referral letters are optional. It directs all submissions by email to Jana@JATA.ca and publishes phone 416-784-1314. The page's general contact form is distinct from the published email submission route."
+    },
+    {
+      "id": "jata-official-homepage-20261206",
+      "url": "https://www.jata.ca/",
+      "title": "Jana Abrams Talent Agency official homepage and team page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "The agency homepage describes JATA as a Toronto talent agency, names Jana Abrams as president/founder, and lists agency associate Lina Scuralli. It describes film, television, theatre, print, commercial and voice-over representation."
+    },
+    {
+      "id": "allpages-toronto-agencies-directory-crosscheck-20261206",
+      "url": "https://on.allpages.com/toronto/business-services/general-business-services/talent-agents-managers/talent-agencies-casting-services/",
+      "title": "AllPages Toronto talent-agency and casting-services directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:56:00+00:00",
+      "summary": "A broad local-business directory page contains 75+ mixed listings, including candidate entries for Faces and Places and Fountainhead Talent. The list also includes casting providers and unrelated or stale businesses; it is used only for candidate discovery and not as proof of current agency activity or submission routes."
+    },
+    {
+      "id": "faces-places-official-site-retrieval-issue-20261206",
+      "url": "https://www.facesandplaces.ca/",
+      "title": "Faces and Places official website access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "The agency's official domain was identified during directory cross-checking, but its HTTPS page could not be retrieved in the current browser session. No organization or intake facts are promoted from search-index text alone."
+    },
+    {
+      "id": "fountainhead-official-site-retrieval-issue-20261206",
+      "url": "https://fountainheadtalent.com/",
+      "title": "Fountainhead Talent official website access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "The agency domain was listed by a third-party directory, but neither the browser extractor nor a direct DNS/HTTPS request retrieved the official website. Current identity, agency lane, Toronto office and any application route remain unverified."
+    },
+    {
+      "id": "jata-official-submission-discovery-search-20261206",
+      "url": "https://www.google.com/search?q=site%3Ajata.ca+applications+submissions+Toronto",
+      "title": "JATA current submission page discovery search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "Search located the official JATA applications page, which was then fetched directly from the agency domain and reviewed."
+    },
+    {
+      "id": "toronto-directory-gap-candidate-search-20261206",
+      "url": "https://www.google.com/search?q=Toronto+Faces+Places+Fountainhead+Talent+Agency",
+      "title": "Toronto directory gap candidate discovery search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:03:00+00:00",
+      "summary": "Search was used to locate candidate organizations and agency-owned domains for subsequent first-party verification. It did not establish current activity, eligibility, or a submission route for either directory-only lead."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "jana-abrams-talent-agency",
+      "name": "Jana Abrams Talent Agency (JATA)",
+      "kind": "agency",
+      "website": "https://www.jata.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv", "commercial_modeling"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["jata-applications-official-20261206", "jata-official-homepage-20261206"],
+      "notes": "Official site identifies JATA as a Toronto agency representing film, television, theatre, print and voice-over artists and states it is accepting new submissions. No physical office address was verified; direct representation intake is published by email."
+    },
+    {
+      "id": "faces-and-places-toronto-lead",
+      "name": "Faces and Places Talent Agency",
+      "kind": "agency",
+      "website": "https://www.facesandplaces.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "directory_only",
+      "activity_status": "unconfirmed",
+      "source_ids": ["allpages-toronto-agencies-directory-crosscheck-20261206", "faces-places-official-site-retrieval-issue-20261206"],
+      "notes": "Candidate from a mixed Toronto directory; official site retrieval failed this session. Its current identity, active talent representation and published intake remain unverified. The directory listing is not an endorsement or an application instruction."
+    },
+    {
+      "id": "fountainhead-talent-toronto-lead",
+      "name": "Fountainhead Talent Inc.",
+      "kind": "agency",
+      "website": "https://fountainheadtalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "directory_only",
+      "activity_status": "unconfirmed",
+      "source_ids": ["allpages-toronto-agencies-directory-crosscheck-20261206", "fountainhead-official-site-retrieval-issue-20261206"],
+      "notes": "Candidate from mixed Toronto talent-agency directories; official domain did not resolve during this session. Current representation lane, office and activity require first-party confirmation. Older secondary listings mention principal/voice representation but are not used as current facts or application instructions."
+    }
+  ],
+  "offices": [
+    {
+      "id": "jata-toronto-market-office-lead",
+      "organization_id": "jana-abrams-talent-agency",
+      "label": "Toronto agency market stated on official homepage; street address not captured",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "source_ids": ["jata-official-homepage-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "jata-jana-abrams-founder",
+      "organization_id": "jana-abrams-talent-agency",
+      "name": "Jana Abrams",
+      "role": "President and Founder",
+      "email": "JANA@JATA.CA",
+      "purpose": "submissions",
+      "source_ids": ["jata-applications-official-20261206", "jata-official-homepage-20261206"]
+    },
+    {
+      "id": "jata-lina-scuralli-associate",
+      "organization_id": "jana-abrams-talent-agency",
+      "name": "Lina Scuralli",
+      "role": "Agency Associate",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["jata-official-homepage-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "jata-new-client-email-submission",
+      "organization_id": "jana-abrams-talent-agency",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.jata.ca/contact/",
+      "email": "JANA@JATA.CA",
+      "requirements": "Official page states JATA is always accepting new submissions. Send a cover letter, current headshots, resume and bio. A quality acting demo reel and/or voice audio reel is desirable. Performance reviews and referral letters are optional. Published submission address: JANA@JATA.CA. No submission was sent.",
+      "source_ids": ["jata-applications-official-20261206"]
+    },
+    {
+      "id": "faces-places-submission-unknown",
+      "organization_id": "faces-and-places-toronto-lead",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://on.allpages.com/toronto/business-services/general-business-services/talent-agents-managers/talent-agencies-casting-services/",
+      "email": "",
+      "requirements": "Third-party directory candidate only. Official site could not be retrieved; verify current identity, representation categories and explicit talent submission channel before use. Do not treat directory information or general contact addresses as an application route.",
+      "source_ids": ["allpages-toronto-agencies-directory-crosscheck-20261206", "faces-places-official-site-retrieval-issue-20261206"]
+    },
+    {
+      "id": "fountainhead-submission-unknown",
+      "organization_id": "fountainhead-talent-toronto-lead",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://on.allpages.com/toronto/business-services/general-business-services/talent-agents-managers/talent-agencies-casting-services/",
+      "email": "",
+      "requirements": "Third-party directory candidate only. Official domain could not be retrieved. Verify current representation lane and explicit actor submission requirements using a current official source; do not use directory emails as applicant routes.",
+      "source_ids": ["allpages-toronto-agencies-directory-crosscheck-20261206", "fountainhead-official-site-retrieval-issue-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "toronto-acting-agency-directory-gap-review-20261206",
+      "query": "Cross-check Toronto talent-agency directories for missing principal film/TV/commercial representation organizations, then verify official domains and published submission routes before promoting any candidate.",
+      "scope": "Toronto/GTA commercial and film/TV acting agency discovery.",
+      "performed_at": "2026-12-06T20:03:00+00:00",
+      "result": "JATA was verified from its current official pages and direct submission instructions were confirmed. Faces and Places and Fountainhead were found as directory candidates, but official page access failed; both remain directory_only with unknown routes and follow-up jobs.",
+      "source_ids": ["allpages-toronto-agencies-directory-crosscheck-20261206", "jata-applications-official-20261206", "faces-places-official-site-retrieval-issue-20261206", "fountainhead-official-site-retrieval-issue-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-faces-and-places-talent-intake",
+      "kind": "verify",
+      "scope": "Faces and Places current Toronto talent-agency identity and new-performer route",
+      "instruction": "Recheck the agency-owned website and official public social pages using an alternate public access route. Confirm current Toronto commercial talent representation, public staff, and whether it explicitly accepts new talent; capture any exact photo/profile instructions. Do not use directory emails as application routes, contact the agency, or submit."
+    },
+    {
+      "id": "verify-fountainhead-talent-current-agency-and-intake",
+      "kind": "verify",
+      "scope": "Fountainhead Talent current Toronto representation lane and submissions",
+      "instruction": "Use an alternate browser or current agency-controlled source to confirm whether Fountainhead Talent is currently operating in Toronto, which performer categories it represents, public staff and exact applicant submission instructions. Keep unknown routes and directory_only status if official access remains unavailable. Do not contact or submit."
+    }
+  ]
+}

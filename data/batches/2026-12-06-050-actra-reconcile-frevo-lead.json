@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-050-actra-reconcile-frevo-lead",
+  "summary": "Reconciled all 71 entries in the ACTRA Toronto agent directory (dated March 3, 2026) against the master; all in-scope GTA names were already represented, and regional/out-of-area listings remain identified by locality. Added Frevo Models as an unresolved Toronto fashion/commercial modeling lead based on its own site. Its Apply page contains an uninspectable form state and its 2023 footer/contact details identify Vision Models, so no current application route or fresh activity is claimed. No outreach or applicant data entry occurred.",
+  "sources": [
+    {
+      "id": "actra-toronto-agents-directory-page1-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto Agents Directory, page 1",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "ACTRA says its 71-entry agent list was accurate as of March 3, 2026 and explicitly says it does not regulate, endorse or recommend agencies. Page 1 was reconciled against the export; all in-scope entries were already present under exact, abbreviated or alias records. The listing is a cross-check, not proof of current activity or legitimacy."
+    },
+    {
+      "id": "actra-toronto-agents-directory-page2-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=2",
+      "title": "ACTRA Toronto Agents Directory, page 2",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "Page 2 of ACTRA's 71-entry directory was reconciled against the export. Listed Toronto principal, commercial, voice and modeling representatives were already represented in the master; out-of-GTA agencies are retained with locality caveats. The directory is dated March 3, 2026 and is not an endorsement."
+    },
+    {
+      "id": "actra-toronto-agents-directory-page3-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=3",
+      "title": "ACTRA Toronto Agents Directory, page 3",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "Page 3 completed the 71-entry ACTRA directory reconciliation. All in-scope Greater Toronto acting/model representation leads were already present in the master; no new agency was promoted from this directory. The Casting Solution and background-only listings remain lane-labeled and do not count as equivalent to principal representation."
+    },
+    {
+      "id": "tamac-toronto-directory-reconcile-20261206",
+      "url": "https://tamac.ca/toronto/",
+      "title": "TAMAC Toronto agency directory cross-check",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "Current Toronto TAMAC directory was spot-checked against the existing agency and staff ledger, including Toronto talent firms and publicly named agents. It largely corroborated represented records; directory membership is not treated as universal coverage, endorsement, intake status or proof of current activity."
+    },
+    {
+      "id": "frevo-models-official-about-20261206",
+      "url": "https://brandvmarketing.wixstudio.com/frevo-models/about",
+      "title": "Frevo Models About page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "The self-published page claims a Toronto modeling agency and names Anne Goldberg as CEO/founder, with a 75 Terry Street Toronto address and info@visionmodels.com contact. Its footer says ©2023 and its stated '35 years' does not align with the claimed 1985 establishment date, so current identity/activity and whether Frevo is related to Vision Models remain uncertain."
+    },
+    {
+      "id": "frevo-models-official-apply-20261206",
+      "url": "https://brandvmarketing.wixstudio.com/frevo-models/apply",
+      "title": "Frevo Models Apply page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "The page says 'Be Discovered' and displays headings for contact details, basic information and apply, but no form fields, image instructions, confirmation path or explicit destination were readable. It also advertises calls Monday to Thursday 2–5 pm and repeats the Vision Models email/address, with a ©2023 footer. A working current submission route and requirements could not be verified."
+    },
+    {
+      "id": "frevo-models-official-contact-20261206",
+      "url": "https://brandvmarketing.wixstudio.com/frevo-models/contact",
+      "title": "Frevo Models Contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "The official site's contact page repeats a Toronto street address but its current text extraction did not expose a contact form or explicit representation-submission instructions. The site uses Vision Models contact details elsewhere; no email was treated as an application route."
+    },
+    {
+      "id": "toronto-agency-census-crosscheck-search-20261206-050",
+      "url": "https://www.google.com/search?q=Toronto+modeling+agencies+Toronto+acting+agents+ACTRA+TAMAC+2026",
+      "title": "Toronto agency census cross-check search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "Search helped locate ACTRA Toronto, TAMAC, and current mixed agency directories for cross-checking. Search output was used for lead discovery only; directory entries were checked against the existing ledger and official claims were recorded separately."
+    },
+    {
+      "id": "frevo-models-vision-identity-search-20261206",
+      "url": "https://www.google.com/search?q=%22Frevo+Models%22+Toronto+Vision+Models",
+      "title": "Frevo Models and Vision Models identity search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:08:00+00:00",
+      "summary": "A focused search did not surface independent current evidence resolving whether Frevo Models and Vision Models are the same operation. The observed identity conflict remains an explicit follow-up rather than an inferred alias."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "frevo-models-toronto-lead",
+      "name": "Frevo Models",
+      "kind": "agency",
+      "website": "https://brandvmarketing.wixstudio.com/frevo-models",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion_modeling", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["frevo-models-official-about-20261206", "frevo-models-official-apply-20261206", "frevo-models-official-contact-20261206"],
+      "notes": "Self-published pages claim a Toronto model agency and show a model roster, but the pages carry a 2023 footer and use Vision Models contact details. A focused search did not resolve the relationship. Preserve as a separate review lead until current identity and activity are verified; do not merge with Vision Models or use its inbox as an application channel."
+    }
+  ],
+  "offices": [
+    {
+      "id": "frevo-models-stated-toronto-address",
+      "organization_id": "frevo-models-toronto-lead",
+      "label": "Address stated on Frevo Models' own pages; current occupancy unverified",
+      "address": "75 Terry Street",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "source_ids": ["frevo-models-official-about-20261206", "frevo-models-official-contact-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "frevo-models-anne-goldberg-founder-lead",
+      "organization_id": "frevo-models-toronto-lead",
+      "name": "Anne Goldberg",
+      "role": "CEO and Founder (as stated on site; current association unverified)",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["frevo-models-official-about-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "frevo-models-application-route-unknown",
+      "organization_id": "frevo-models-toronto-lead",
+      "category": "fashion_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://brandvmarketing.wixstudio.com/frevo-models/apply",
+      "email": "",
+      "requirements": "The official page displays an application heading but no readable fields, upload requirements or explicit destination. Its contact details point to Vision Models and its footer is dated 2023. Verify current identity and intake before use. The published open-call hours are not treated as an application channel. No form was filled or submitted.",
+      "source_ids": ["frevo-models-official-apply-20261206", "frevo-models-official-about-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "actra-tamac-full-directory-reconciliation-20261206",
+      "query": "Reconcile all 71 current ACTRA Toronto agent-directory records and the TAMAC Toronto directory with the existing Toronto/GTA modeling, commercial and film/TV representation master; identify net-new in-scope names and separate out-of-area, casting and background-only lanes.",
+      "scope": "Toronto/GTA directory reconciliation for principal film/TV acting, fashion modeling, commercial modeling, agency staff and independent talent managers.",
+      "performed_at": "2026-12-06T20:08:00+00:00",
+      "result": "Reviewed all three ACTRA directory pages and spot-checked TAMAC. The 71-entry ACTRA list was stated accurate as of March 3, 2026 and all in-scope GTA agency names were already represented in the ledger under exact names or documented aliases; no net-new in-scope agencies were identified from these directory pages. These lists are cross-checks, not comprehensive or endorsements. Frevo Models was separately added as an unresolved own-site lead from focused modeling-agency search.",
+      "source_ids": ["actra-toronto-agents-directory-page1-20261206", "actra-toronto-agents-directory-page2-20261206", "actra-toronto-agents-directory-page3-20261206", "tamac-toronto-directory-reconcile-20261206", "toronto-agency-census-crosscheck-search-20261206-050"]
+    },
+    {
+      "id": "frevo-models-identity-and-route-search-20261206",
+      "query": "Verify current Toronto modeling agency identity and application route for Frevo Models; determine if it is related to Vision Models and whether the application page is still operational.",
+      "scope": "Official Frevo Models identity, Toronto location, fashion/commercial model representation and public application route.",
+      "performed_at": "2026-12-06T20:08:00+00:00",
+      "result": "Official Frevo pages were reviewed. They claim Toronto modeling representation and show an application page, but no form fields or requirements were readable; pages retain 2023 footer/contact details for Vision Models. Independent current evidence did not resolve the identity relationship, so Frevo remains needs_review with unknown route.",
+      "source_ids": ["frevo-models-official-about-20261206", "frevo-models-official-apply-20261206", "frevo-models-official-contact-20261206", "frevo-models-vision-identity-search-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-frevo-models-identity-and-intake",
+      "kind": "verify",
+      "scope": "Frevo Models and Vision Models identity, current Toronto activity and applicant route",
+      "instruction": "Use a current first-party or official public source to determine whether Frevo Models remains active, whether it is the same entity as Vision Models, whether the stated 75 Terry Street location is current, and whether the Apply form or open-call information is still operative. Capture exact model application requirements only if explicitly published. Keep unknown route and needs_review status if unresolved. Do not contact, fill out a form or submit."
+    }
+  ]
+}

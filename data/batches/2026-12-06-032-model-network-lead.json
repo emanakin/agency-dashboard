@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-032-model-network-lead",
+  "summary": "Cross-checked the current Ontario modeling-agency directory against the GTA ledger and added Meital Studios' MMND as a distinct Toronto model-network lead. Its public page invites models to leave contact information to learn more, but does not disclose formal representation terms or photo/application requirements.",
+  "sources": [
+    {
+      "id": "castcanada-ontario-model-directory-20261206",
+      "url": "https://castcanada.com/modelling-agencies/ontario",
+      "title": "Cast Canada Ontario modelling agency directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:20:00-05:00",
+      "summary": "Current directory displays 19 Ontario agency/service listings, including eight conventional Toronto model-agency entries plus Meital Studios MMND, which it labels a model agency. Cross-checking the Toronto entries against the ledger found MMND missing. Directory coverage is a discovery cross-check, not proof the Ontario/GTA universe is exhaustive or that listed routes accept applications."
+    },
+    {
+      "id": "meital-mmnd-official-20261206",
+      "url": "https://www.meitalstudios.com/mmnd/",
+      "title": "Meital's Model Network and Development in Toronto",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:20:00-05:00",
+      "summary": "Official page describes MMND as a Toronto local model network and development program with a roster and commercial/photo-shoot clients. It invites models to leave contact information to learn more about joining. Page shows a contact form for name, phone, email and message, plus 416-901-4801 and connect@meitalstudios.com. It does not specify formal representation terms, selection criteria, fees, required images, lighting, measurements, file limits or a full application route."
+    },
+    {
+      "id": "meital-studios-official-contact-20261206",
+      "url": "https://www.meitalstudios.com/contact/",
+      "title": "Meital Studios official contact and North York office",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:20:00-05:00",
+      "summary": "Official contact page gives the North York address 4401 Bathurst St. Unit 300, North York, ON M3H 3R9 and general email info@meitalstudios.com. It identifies the business as a Toronto creative photography studio; this general contact is not specifically labeled for representation applications."
+    },
+    {
+      "id": "castcanada-toronto-model-directory-20261206",
+      "url": "https://castcanada.com/modelling-agencies",
+      "title": "Cast Canada national modelling agency directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:20:00-05:00",
+      "summary": "National directory lists Toronto model agencies including Ciotti, Elite, LeDrew, MAX, Plutino and Sutherland, and distinguishes promo agencies, acting/talent agencies and model agencies. Used to compare GTA names and detect omissions; not treated as comprehensive or as evidence of official application requirements."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "meital-studios-mmnd",
+      "name": "Meital Studios MMND Model Network",
+      "kind": "agency",
+      "website": "https://www.meitalstudios.com/mmnd/",
+      "country": "CA",
+      "city": "North York",
+      "categories": ["commercial_modeling", "model_development"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "notes": "Official site presents a local roster and a model network/development program. Keep distinct from conventional agency representation until terms, contracting and selection process are verified. The 'join' form requests contact information to learn more, not a complete talent application.",
+      "source_ids": ["meital-mmnd-official-20261206", "meital-studios-official-contact-20261206"]
+    }
+  ],
+  "offices": [
+    {
+      "id": "meital-studios-mmnd-north-york-office",
+      "organization_id": "meital-studios-mmnd",
+      "city": "North York",
+      "country": "CA",
+      "address": "4401 Bathurst St. Unit 300, North York, ON M3H 3R9",
+      "source_ids": ["meital-studios-official-contact-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "meital-studios-general-contact",
+      "organization_id": "meital-studios-mmnd",
+      "name": "",
+      "role": "General studio contact",
+      "email": "info@meitalstudios.com",
+      "purpose": "general",
+      "source_ids": ["meital-studios-official-contact-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "meital-mmnd-join-interest-form",
+      "organization_id": "meital-studios-mmnd",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "unknown",
+      "url": "https://www.meitalstudios.com/mmnd/",
+      "email": "",
+      "requirements": "The official page invites models to provide name, phone, email and a message to learn more about joining MMND. Treat as an interest enquiry only; formal representation, terms, eligibility, photo count/style/lighting, measurements, file limits, fees and application process are not stated. The published general studio email is not labeled as an application route.",
+      "source_ids": ["meital-mmnd-official-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "toronto-model-agency-directory-crosscheck-20261206",
+      "query": "Toronto modeling agency official new faces modeling agency GTA; Ontario modelling agencies Cast Canada directory",
+      "scope": "Cross-check current Toronto/GTA fashion and commercial model-agency names against the existing master list; distinguish traditional representation, model-development networks, talent representation and promotional staffing.",
+      "performed_at": "2026-12-06T19:20:00-05:00",
+      "result": "Cast Canada's current Ontario modelling directory lists 19 agencies/services and its national directory separates conventional model agencies from promotional and talent agencies. Meital Studios MMND was a missing Toronto model-network lead; its official site verifies a local model roster and invitation to leave contact information to learn more. Formal representation and application details remain unknown. The source list is only one discovery cross-check, not evidence of total coverage.",
+      "source_ids": ["castcanada-ontario-model-directory-20261206", "meital-mmnd-official-20261206", "meital-studios-official-contact-20261206", "castcanada-toronto-model-directory-20261206"]
+    }
+  ]
+}

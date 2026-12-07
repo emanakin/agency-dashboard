@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T19:40:24+00:00",
+  "counts": {
+    "sources": 261,
+    "organizations": 128,
+    "offices": 117,
+    "contacts": 211,
+    "routes": 137,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 46
+  },
+  "organization_verification": {
+    "official_verified": 89,
+    "needs_review": 39
+  },
+  "route_status": {
+    "open": 83,
+    "unknown": 49,
+    "closed": 5
+  },
+  "route_channels": {
+    "manual": 6,
+    "email": 41,
+    "unknown": 41,
+    "form": 49
+  },
+  "batches": 40,
+  "jobs": {
+    "blocked": 1,
+    "done": 6,
+    "in_progress": 3,
+    "pending": 56
+  },
+  "next_jobs": [
+    {
+      "id": "retry-dwm-management-official-site",
+      "kind": "verify",
+      "scope": "Verify DWM Management current model/commercial representation and application route",
+      "status": "pending",
+      "instruction": "Try an alternate public-browser path to dwmmanagement.com or a verified official social profile. Confirm Toronto/Etobicoke address, active roster, model/commercial scope and applicant channel. Until direct current evidence is readable, preserve needs_review and route unknown; do not contact."
+    },
+    {
+      "id": "verify-current-gta-model-hybrid-sites-followup-20261206",
+      "kind": "verify",
+      "scope": "Official-site verification of unresolved GTA model and hybrid ACTRA leads",
+      "status": "pending",
+      "instruction": "Continue direct official-source checks for model or hybrid leads still needs_review after the completed 71-name directory crosswalk. Prioritize Velocci, DWM, Swaye Talent Management, The Porter Group, Gorbett Talent locality and current activity, and any other model/print-category leads with unknown official status. Do not use ACTRA or third-party directory emails as applicant routes. Preserve no-site/access blockers, non-GTA offices and route unknown states. No contact or submission."
+    },
+    {
+      "id": "verify-toronto-leads-mnl-actorsartists-sg",
+      "kind": "verify",
+      "scope": "Confirm current agency-owned identity and submissions for Actors & Artists Management, The MNL Agency and Toronto SG Management",
+      "status": "pending",
+      "instruction": "Use public official pages or verified official social accounts to verify whether the ACTRA/Milne directory leads are currently active in Toronto and accept representation submissions. Do not use unrelated web properties, similarly named entities, or directory emails as applicant instructions. Locate exact routes and photo/profile requirements; if unresolved, retain needs_review and route unknown. Do not contact or submit."
+    },
+    {
+      "id": "verify-colin-mcmurray-official-intake",
+      "kind": "verify",
+      "scope": "Confirm official application route and materials for Colin McMurray & Associates",
+      "status": "pending",
+      "instruction": "Review the current official Colin McMurray & Associates site/contact pages or official linked public social accounts to find direct representation submission instructions. The third-party eBOSS entry suggests headshot, resume, demo; current official site only establishes general email and contact. Keep application route unknown if no explicit official intake language is found. Do not email or submit."
+    },
+    {
+      "id": "verify-marquee-model-management",
+      "kind": "verify",
+      "scope": "Marquee Model Management Toronto",
+      "status": "pending",
+      "instruction": "Recheck the official domain and public official social links for current Toronto identity, model roster and applicant route. Until official evidence can be opened, retain needs_review/unconfirmed and do not use directory contact details as a route."
+    },
+    {
+      "id": "verify-na-management-model-route",
+      "kind": "verify",
+      "scope": "NA Management Brampton model application destination",
+      "status": "pending",
+      "instruction": "Using only public official materials, determine whether info@namanagement.co is for model representation submissions, agent/scout recruitment, or a consultation request. Do not contact the agency, book, or submit. Preserve unknown if official wording remains ambiguous."
+    },
+    {
+      "id": "verify-peel-agency-directory-leads",
+      "kind": "verify",
+      "scope": "Peel Region model and talent agency directory candidates",
+      "status": "pending",
+      "instruction": "Use official sites to verify whether 8th Wonder Model & Talent, OQ Models & Talent, and other Mississauga/Brampton candidates currently provide model representation; distinguish acting school, fashion-event casting, studios, and defunct pages. Preserve failed official-site access and unknown routes; never infer contact emails."
+    },
+    {
+      "id": "verify-soho-reopen-2027-02-01",
+      "kind": "verify",
+      "scope": "Recheck SoHo Management actor submissions after February 1, 2027",
+      "status": "pending",
+      "instruction": "After the published reopening date, check the current SoHo submit page for open/closed status, age/experience profile fields, exact materials and file/image requirements. Do not send, save a draft or enter applicant data. Replace the closed route only after public official page confirms the new flow."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

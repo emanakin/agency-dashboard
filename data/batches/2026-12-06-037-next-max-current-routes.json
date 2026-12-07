@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-037-next-max-current-routes",
+  "summary": "Refreshed the official Next Canada Toronto model application and MAX Agency Toronto open-call/application instructions. Next Canada currently has a direct conflict between its three-image Become a Model guidance and the linked four-slot submission form; the form lists headshot, profile, mid-length and full-length. The global Next Management site is a separate site and was not substituted for Next Canada. MAX's current FAQ lists weekly Wednesday open calls 2–6pm and says applicants should bring several photos to leave; its application form allows JPG/GIF/PSD email photos under 2 MB and one upload field, without framing or lighting specifications.",
+  "sources": [
+    {
+      "id": "next-canada-become-model-refresh-20261206",
+      "url": "https://www.nextmodels.ca/pages/become-a-model",
+      "title": "Next Canada Toronto Become a Model guidance",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Current official page identifies Toronto and Montreal offices. It lists the Toronto address as 77 Florence Street, Suite 305, Toronto, ON M6K 1P4 and Toronto open calls every Thursday 12–1pm. It invites applicants to send images through the page and says to wear simple form-fitting clothing; women should wear minimal makeup/no foundation. It says to include 3 images but does not identify their profiles in the extracted page. The current linked submission form is a separate official page and contradicts this count."
+    },
+    {
+      "id": "next-canada-submission-form-refresh-20261206",
+      "url": "https://www.nextmodels.ca/en/submission",
+      "title": "Next Canada current submission form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Linked official form asks first/last name, DOB, email, phone, address, city, province/state, postal code, gender, pronouns, Instagram, height, bust/chest, waist, inseam, hip, dress/suit/shoe sizes, hair/eye color, whether scouted, and status in Canada. It says to include 4 photos and exposes slots labeled Headshot, Profile, Mid Length and Full Length. No lighting, file format, file size or photo-editing guidance is displayed in the extracted form text. Copyright footer says 2026 Next Canada."
+    },
+    {
+      "id": "next-canada-office-refresh-20261206",
+      "url": "https://www.nextmodels.ca/pages/contact",
+      "title": "Next Canada current office locations",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Current official contact page lists Toronto at 77 Florence Street, Suite 305, Toronto, ON M6K 1P4 with phone 416-603-4807 and Montreal at 3575 Boul. Saint-Laurent Suite 517, Montréal, QC H2X 2T7 with phone 514-288-9216. Confirms Next Canada remains locally represented in both cities."
+    },
+    {
+      "id": "max-agency-faq-refresh-20261206",
+      "url": "https://www.maxagency.com/faq.php",
+      "title": "MAX Agency current Toronto FAQ",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Current FAQ says MAX holds walk-in open calls every Wednesday from 2–6pm without appointment and applicants should bring a few photos to leave; under-21 visitors must be accompanied by a parent/guardian. If invited to an evaluation, applicants should bring two recent photos, one headshot and one body shot; they need not be professional. FAQ asks for contact information, a recent photo, measurements, hair/eye color, experience and skills in applications. The page states no prior experience is required and age range begins at two years; runway height minimum is 5'7, with no height rule for commercial photography/print."
+    },
+    {
+      "id": "max-agency-application-refresh-20261206",
+      "url": "https://www.maxagency.com/application.php",
+      "title": "MAX Agency current online application form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Current official form requests contact/address details, age/DOB, height, weight, hair/eye color, bust/jacket, shoe, waist, dress, hips/collar, experience/training, special skills, social profiles and reference. It has one image upload field and says emailed photos are accepted as JPG, GIF or PSD up to 2 MB. It does not specify photo count, framing, lighting or style on the form. It provides the Toronto office at 2063 Yonge Street, Suite 202, Toronto, ON M4S 2A2 and says mailed photos are not returned."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "next-canada",
+      "name": "Next Canada",
+      "kind": "agency",
+      "website": "https://www.nextmodels.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["next-canada-become-model-refresh-20261206", "next-canada-submission-form-refresh-20261206", "next-canada-office-refresh-20261206"],
+      "notes": "Current official site identifies Toronto and Montreal modeling offices and a Toronto division. The Become a Model page says three images, while its linked current form asks for four labeled photos (headshot, profile, mid-length, full-length). Treat the photo-count conflict as unresolved and confirm the correct set before applying. Next Management (nextmanagement.com) is a separate global site and was not conflated with Next Canada."
+    },
+    {
+      "id": "max-agency",
+      "name": "MAX Agency",
+      "kind": "agency",
+      "website": "https://www.maxagency.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["max-agency-faq-refresh-20261206", "max-agency-application-refresh-20261206"],
+      "notes": "Current official FAQ still lists weekly Wednesday 2–6pm walk-in open calls with several photos to leave, and the linked application form accepts one upload or emailed JPG/GIF/PSD images up to 2 MB. The FAQ's evaluation-photo instructions are separate: one recent headshot and one body shot. Recheck the schedule before attending."
+    }
+  ],
+  "routes": [
+    {
+      "id": "next-canada-model-application",
+      "organization_id": "next-canada",
+      "category": "fashion",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.nextmodels.ca/en/submission",
+      "email": "",
+      "requirements": "The current linked submission form requests personal/contact data, DOB, city/province/postal code, gender, pronouns, Instagram, Canadian status, and model statistics (height, bust/chest, waist, inseam, hip, dress/suit/shoe, hair/eye color). The form says to include four photos: headshot, profile, mid-length and full-length. The separate Become a Model page says three images, with no image-profile list in its extracted text; this is a live conflict, so verify the count before applying. Become a Model guidance says simple form-fitting clothes and, for women, minimal makeup/no foundation. Neither page states a lighting preference, photo-file format/size or retouching requirement. Toronto open-call route is recorded separately.",
+      "source_ids": ["next-canada-become-model-refresh-20261206", "next-canada-submission-form-refresh-20261206", "next-canada-office-refresh-20261206"]
+    },
+    {
+      "id": "next-canada-toronto-open-call",
+      "organization_id": "next-canada",
+      "category": "fashion",
+      "channel": "manual",
+      "status": "open",
+      "url": "https://www.nextmodels.ca/pages/become-a-model",
+      "email": "",
+      "requirements": "The current official page lists Toronto walk-in open calls every Thursday from 12–1pm at 77 Florence Street, Suite 305. Wear simple form-fitting clothes; women should wear minimal makeup/no foundation. The page does not state what photos to bring for the in-person call; its online form has the separate unresolved 3-versus-4 photo conflict. Recheck the schedule before attending.",
+      "source_ids": ["next-canada-become-model-refresh-20261206", "next-canada-office-refresh-20261206"]
+    },
+    {
+      "id": "max-model-actor-application",
+      "organization_id": "max-agency",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.maxagency.com/application.php",
+      "email": "",
+      "requirements": "Application requests contact/address details, age/DOB, height, weight, hair/eye color, bust/jacket, shoe, waist, dress, hips/collar, experience/training, skills, social profiles and reference. One image upload field is visible; form accepts emailed photos as JPG/GIF/PSD up to 2 MB. No framing, photo count, lighting or style requirements are stated on the form. FAQ separately says a recent photo and measurements are part of applications and selected candidates should bring two recent nonprofessional photos (headshot and body shot) to evaluation. Parent/guardian must complete applications for applicants under 18. No prior experience required according to FAQ. Recheck all application instructions before use.",
+      "source_ids": ["max-agency-application-refresh-20261206", "max-agency-faq-refresh-20261206"]
+    },
+    {
+      "id": "max-agency-wednesday-open-call",
+      "organization_id": "max-agency",
+      "category": "commercial_modeling",
+      "channel": "manual",
+      "status": "open",
+      "url": "https://www.maxagency.com/faq.php",
+      "email": "",
+      "requirements": "Current FAQ lists walk-in open calls every Wednesday from 2–6pm without appointment. Applicants should bring a few photos to leave; under-21 visitors must be accompanied by a parent or legal guardian. If invited to a formal evaluation, bring two recent photos (one headshot and one body shot); the FAQ says these need not be professional. Toronto office address and phone are listed on the current form and FAQ. Recheck the schedule before attending.",
+      "source_ids": ["max-agency-faq-refresh-20261206", "max-agency-application-refresh-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "next-max-form-and-open-call-recheck-20261206",
+      "query": "Next Canada current Become a Model page linked submission form photo count Toronto open call; MAX Agency current FAQ Wednesday open call and application form",
+      "scope": "Reconcile the current official Next Canada three-image page and linked form, and verify MAX Agency's current open-call schedule, photo instructions and form requirements without submitting.",
+      "performed_at": "2026-12-06T14:27:00-05:00",
+      "result": "Next Canada remains current in Toronto and Montreal. Its Become a Model page says three images, but the linked current form asks for four labeled images (headshot, profile, mid-length, full-length); current application photo-count conflict remains unresolved. Toronto Thursday 12–1pm open call and fitted-clothing/minimal-makeup guidance are published. MAX's current FAQ says weekly Wednesday 2–6pm walk-ins with a few photos; evaluation requests headshot and body shot, recent and nonprofessional accepted. The current form allows one image upload and emailed JPG/GIF/PSD up to 2 MB but gives no framing or lighting details. Created distinct manual open-call routes for both Toronto agencies.",
+      "source_ids": ["next-canada-become-model-refresh-20261206", "next-canada-submission-form-refresh-20261206", "next-canada-office-refresh-20261206", "max-agency-faq-refresh-20261206", "max-agency-application-refresh-20261206"]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-056-kontakt-enrique-directory-leads",
+  "summary": "Added two further Toronto/GTA model/talent leads with unresolved current status: Kontakt Model and Talent Management (Woodbridge/Concord) and Enrique Modeling Agency (conflicting Toronto/Mississauga addresses). BBB and a third-party social-business listing provide discovery evidence, not official intake. CIPO records the Kontakt trademark as expunged April 9, 2026; this alone does not establish whether the agency continues operating. Enrique's third-party page describes natural snapshots but the email is masked and not verified, so the route remains unknown.",
+  "sources": [
+    {
+      "id": "kontakt-bbb-profile-20261206",
+      "url": "https://www.bbb.org/ca/on/concord/profile/talent-agencies/kontakt-model-and-talent-management-0107-1194543",
+      "title": "BBB profile and locations for Kontakt Model and Talent Management",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:27:00-05:00",
+      "summary": "BBB lists Kontakt as a talent agency and gives current profile locations in Concord and Woodbridge; names Frenco Lucente and Tonia Lucente as owners and lists several public phone numbers. BBB disclaims verification and endorsement; no email destination or applicant directions are exposed."
+    },
+    {
+      "id": "kontakt-cipo-trademark-record-20261206",
+      "url": "https://ised-isde.canada.ca/cipo/trademark-search/1416698?lang=eng&wbdisable=true",
+      "title": "Canadian Intellectual Property Office record for Kontakt Model and Talent Management",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:27:00-05:00",
+      "summary": "CIPO shows the Kontakt Model and Talent Management trademark was expunged April 9, 2026 after failure to renew. Its historical description concerns model and acting employment services; the trademark status does not establish whether the business remains active or inactive."
+    },
+    {
+      "id": "enrique-business-directory-profile-20261206",
+      "url": "https://www.businesses10.com/CA/Toronto/226089397423719/Enrique-Modeling-Agency",
+      "title": "Enrique Modeling Agency third-party profile and applicant-information lead",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:27:00-05:00",
+      "summary": "A third-party business profile describes Enrique as a Toronto fashion/commercial/glamour modeling agency and says it prefers unprofessionalized snapshots with no makeup, smiling and unsmiling headshots and body photos in bathing suit or shorts. It directs applicants to an email that is masked in the listing and cannot be independently verified. The linked enriquemodels.info domain did not load; the listing address (17 Carlaw Avenue) conflicts with BBB's Mississauga and Toronto locations. Treat all applicant guidance as unconfirmed historical lead, not current official policy."
+    },
+    {
+      "id": "enrique-bbb-talent-agency-profile-20261206",
+      "url": "https://www.bbb.org/ca/on/mississauga/profile/talent-agencies/enrique-modeling-agency-0107-1351045",
+      "title": "BBB profile for Enrique Modeling Agency",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:27:00-05:00",
+      "summary": "BBB lists Enrique Modeling Agency as a talent agency, with an address at 6740 Davand Drive Units 4-5 in Mississauga and a second Toronto address at 1303 Danforth Avenue; names Samuel Enrique Piedrahita as owner. BBB says it does not verify profile information and the business is not rated. These locations conflict with the third-party Carlaw Avenue listing."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "kontakt-model-talent-management",
+      "name": "Kontakt Model and Talent Management",
+      "kind": "agency",
+      "website": "https://www.bbb.org/ca/on/concord/profile/talent-agencies/kontakt-model-and-talent-management-0107-1194543",
+      "country": "CA",
+      "city": "Woodbridge",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["kontakt-bbb-profile-20261206", "kontakt-cipo-trademark-record-20261206"],
+      "notes": "GTA talent/model agency lead from BBB, which lists Concord and Woodbridge locations and two owners; BBB data is not verified. The historical CIPO trademark is expunged as of 2026-04-09, but that does not prove the business has ceased. No official site or submission route verified."
+    },
+    {
+      "id": "enrique-modeling-agency",
+      "name": "Enrique Modeling Agency",
+      "kind": "agency",
+      "website": "https://www.businesses10.com/CA/Toronto/226089397423719/Enrique-Modeling-Agency",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["enrique-business-directory-profile-20261206", "enrique-bbb-talent-agency-profile-20261206"],
+      "notes": "Directory-only candidate; the named domain enriquemodels.info was inaccessible. Third-party sources conflict on address (17 Carlaw Avenue versus BBB's Davand Drive and Danforth Avenue) and neither establishes current activity. A directory gives snapshot guidance but masks the email and is not an official route."
+    }
+  ],
+  "offices": [
+    {
+      "id": "kontakt-concord-bbb-location",
+      "organization_id": "kontakt-model-talent-management",
+      "city": "Concord",
+      "province": "ON",
+      "country": "CA",
+      "address": "100-400 Applewood Crescent, Concord, ON L4K 0C3",
+      "source_ids": ["kontakt-bbb-profile-20261206"]
+    },
+    {
+      "id": "kontakt-woodbridge-bbb-location",
+      "organization_id": "kontakt-model-talent-management",
+      "city": "Woodbridge",
+      "province": "ON",
+      "country": "CA",
+      "address": "Unit CL1, 140 Woodbridge Avenue, Woodbridge, ON L4L 4K9",
+      "source_ids": ["kontakt-bbb-profile-20261206"]
+    },
+    {
+      "id": "enrique-mississauga-bbb-location",
+      "organization_id": "enrique-modeling-agency",
+      "city": "Mississauga",
+      "province": "ON",
+      "country": "CA",
+      "address": "6740 Davand Drive, Units 4-5, Mississauga, ON L5T 2K9",
+      "source_ids": ["enrique-bbb-talent-agency-profile-20261206"]
+    },
+    {
+      "id": "enrique-toronto-bbb-location",
+      "organization_id": "enrique-modeling-agency",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "1303 Danforth Avenue, Toronto, ON M4J 1M8",
+      "source_ids": ["enrique-bbb-talent-agency-profile-20261206"]
+    },
+    {
+      "id": "enrique-carlaw-directory-location",
+      "organization_id": "enrique-modeling-agency",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "17 Carlaw Avenue, Toronto, ON M4M 2R6 (conflicting third-party listing)",
+      "source_ids": ["enrique-business-directory-profile-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "kontakt-frenco-lucente-directory-contact",
+      "organization_id": "kontakt-model-talent-management",
+      "name": "Frenco Lucente",
+      "role": "Owner (BBB listing; not independently verified)",
+      "email": "",
+      "phone": "905-258-0286",
+      "purpose": "agency_staff",
+      "source_ids": ["kontakt-bbb-profile-20261206"]
+    },
+    {
+      "id": "kontakt-tonia-lucente-directory-contact",
+      "organization_id": "kontakt-model-talent-management",
+      "name": "Tonia Lucente",
+      "role": "Owner (BBB listing; not independently verified)",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["kontakt-bbb-profile-20261206"]
+    },
+    {
+      "id": "enrique-samuel-piedrahita-directory-contact",
+      "organization_id": "enrique-modeling-agency",
+      "name": "Samuel Enrique Piedrahita",
+      "role": "Owner (BBB listing; not independently verified)",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["enrique-bbb-talent-agency-profile-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "kontakt-model-application-route-unknown",
+      "organization_id": "kontakt-model-talent-management",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.bbb.org/ca/on/concord/profile/talent-agencies/kontakt-model-and-talent-management-0107-1194543",
+      "email": "",
+      "requirements": "No current agency-owned site or public application directions verified. BBB's 'Email this Business' widget and directory phone numbers are not treated as candidate submission routes. Trademark record is historical and expunged; it does not answer intake status.",
+      "source_ids": ["kontakt-bbb-profile-20261206", "kontakt-cipo-trademark-record-20261206"]
+    },
+    {
+      "id": "enrique-model-application-route-unknown",
+      "organization_id": "enrique-modeling-agency",
+      "category": "fashion",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.businesses10.com/CA/Toronto/226089397423719/Enrique-Modeling-Agency",
+      "email": "",
+      "requirements": "Third-party directory text says the agency preferred unprofessionalized snapshots without makeup, including smiling/unsmiling headshots and body photos in swimwear or shorts. It refers to an email masked from view; the linked domain was inaccessible and current policy could not be verified. Do not use the masked/general email or treat this directory page as an application route.",
+      "source_ids": ["enrique-business-directory-profile-20261206", "enrique-bbb-talent-agency-profile-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "kontakt-enrique-local-agency-search-20261206",
+      "query": "Kontakt Model and Talent Management Woodbridge official; Enrique Modeling Agency Toronto Mississauga official; current official modeling agency pages",
+      "scope": "Verify local lead identity, addresses, current official presence, and submission evidence",
+      "performed_at": "2026-12-06T15:27:00-05:00",
+      "result": "BBB lists Kontakt at Concord and Woodbridge with two owners; its CIPO trademark was expunged in 2026, but current business status is unresolved. Enrique is listed by BBB at Mississauga and Toronto addresses while a second third-party directory gives a different Toronto address and unverified snapshot guidance. Its linked official domain did not load. Curvalicious Canada surfaced only as a 2016 event/community initiative rather than a currently verified talent representation agency, so it was not added as an active agency record.",
+      "source_ids": ["kontakt-bbb-profile-20261206", "kontakt-cipo-trademark-record-20261206", "enrique-business-directory-profile-20261206", "enrique-bbb-talent-agency-profile-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-kontakt-enrique-current-agencies-20261206",
+      "kind": "verify",
+      "priority": 3,
+      "scope": "Verify current operations and applicant routes for Kontakt and Enrique Model Agency",
+      "instruction": "Use new public access paths, agency-owned sources or official linked public profiles to determine whether Kontakt Model and Talent Management and Enrique Modeling Agency currently operate as GTA talent/model representation agencies. Resolve contradictory addresses, record only publicly stated staff/contact roles, and verify any application route and exact materials. Existing leads are third-party listings only. Do not contact or submit."
+    }
+  ]
+}

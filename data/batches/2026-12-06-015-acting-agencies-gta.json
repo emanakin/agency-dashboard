@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-015-acting-agencies-gta",
+  "summary": "Added two official-source verified GTA film/TV and commercial talent agencies discovered through ACTRA/TAMAC: The Agency Talent Management and M2 Talent Agency, with their stated email submission materials and Toronto/GTA locality.",
+  "sources": [
+    {
+      "id": "agency-talent-home-20261206",
+      "url": "https://www.theagencytalentmanagement.com/",
+      "title": "The Agency Talent Management official home page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:01:00-05:00",
+      "summary": "Agency describes itself as a Greater Toronto Area boutique agency representing adults and children for television, film, commercials and voice-over work, and says it guides both new and experienced actors."
+    },
+    {
+      "id": "agency-talent-submissions-20261206",
+      "url": "https://www.theagencytalentmanagement.com/submissions",
+      "title": "The Agency Talent Management submission guidelines",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:01:00-05:00",
+      "summary": "Official guidelines accept submissions for TV/Film, Commercial, Theatre and Voice-over by email to submissions@theagencytalentinc.com. They request a concise personal introduction, professional headshot, resume detailing credits/special skills/training, and demo reel or acting-class scene samples. The agency says it contacts applicants who align with current needs; no photo lighting, format, file-size, or measurement rules are stated."
+    },
+    {
+      "id": "m2-home-20261206",
+      "url": "https://www.m2talentagency.com/",
+      "title": "M2 Talent Agency official home page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:01:00-05:00",
+      "summary": "Official site identifies M2 Talent Agency Inc. and current/recent bookings, with a Toronto address at 35 Golden Ave, Suite 107, Toronto, Ontario M6R 2J5."
+    },
+    {
+      "id": "m2-contact-submissions-20261206",
+      "url": "https://www.m2talentagency.com/contact.html",
+      "title": "M2 Talent Agency contact and representation page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:01:00-05:00",
+      "summary": "Official page says it is always looking for new talent and asks representation applicants to email a resume, headshot and demo to info@m2talentagency.com. It publishes 35 Golden Ave, Suite 107, Toronto, Ontario and phone 647-880-9641. No specific image style, lighting, count, format or file-size requirements are stated."
+    },
+    {
+      "id": "tamac-toronto-directory-20261206",
+      "url": "https://tamac.ca/toronto/",
+      "title": "TAMAC Toronto agency directory",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:01:00-05:00",
+      "summary": "TAMAC's Toronto directory lists talent agencies, office locations, agent names, public professional emails, websites and represented categories. Used as an official discovery/contact-role reference, not as proof of an individual applicant route; submission channels were cross-checked against each agency's own site before recording."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "the-agency-talent-management",
+      "name": "The Agency Talent Management Inc.",
+      "kind": "agency",
+      "website": "https://www.theagencytalentmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["agency-talent-home-20261206", "agency-talent-submissions-20261206", "actra-agents-directory-20261206"],
+      "notes": "Current official site describes a Greater Toronto Area boutique representing adults and children for film, television, commercials and voice-over. ACTRA directory names Aleksandra Vujicic, Marilyn Misaljevic and Stephanie Webster as agency agents. The agency focuses on acting talent; no fashion-model division was found."
+    },
+    {
+      "id": "m2-talent-agency",
+      "name": "M2 Talent Agency Inc.",
+      "kind": "agency",
+      "website": "https://www.m2talentagency.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["m2-home-20261206", "m2-contact-submissions-20261206", "actra-agents-directory-20261206"],
+      "notes": "Official site identifies a Toronto acting/talent agency with recent bookings; ACTRA/TAMAC listings categorize it for film, television, theatre, commercials and children. No fashion-model division was established from reviewed official material."
+    }
+  ],
+  "offices": [
+    {"id":"the-agency-talent-gta-office","organization_id":"the-agency-talent-management","city":"Toronto","country":"CA","source_ids":["agency-talent-home-20261206","actra-agents-directory-20261206"]},
+    {"id":"m2-talent-toronto-office","organization_id":"m2-talent-agency","city":"Toronto","country":"CA","source_ids":["m2-contact-submissions-20261206"]}
+  ],
+  "contacts": [
+    {"id":"the-agency-submissions-contact","organization_id":"the-agency-talent-management","name":"The Agency submissions","role":"Public representation submissions","email":"submissions@theagencytalentinc.com","phone":"905-220-1288","purpose":"submissions","source_ids":["agency-talent-submissions-20261206","actra-agents-directory-20261206"]},
+    {"id":"the-agency-aleksandra-vujicic","organization_id":"the-agency-talent-management","name":"Aleksandra Vujicic","role":"Agent listed by ACTRA Toronto","email":"","purpose":"agency_staff","source_ids":["actra-agents-directory-20261206"]},
+    {"id":"the-agency-marilyn-misaljevic","organization_id":"the-agency-talent-management","name":"Marilyn Misaljevic","role":"Agent listed by ACTRA Toronto","email":"","purpose":"agency_staff","source_ids":["actra-agents-directory-20261206"]},
+    {"id":"the-agency-stephanie-webster","organization_id":"the-agency-talent-management","name":"Stephanie Webster","role":"Agent listed by ACTRA Toronto","email":"","purpose":"agency_staff","source_ids":["actra-agents-directory-20261206"]},
+    {"id":"m2-michael-rubinstein","organization_id":"m2-talent-agency","name":"Michael Rubinstein","role":"Agent listed by ACTRA Toronto and TAMAC","email":"info@m2talentagency.com","phone":"647-880-9641","purpose":"agency_staff","source_ids":["m2-contact-submissions-20261206","tamac-toronto-directory-20261206"]},
+    {"id":"m2-submissions-contact","organization_id":"m2-talent-agency","name":"M2 Talent Agency submissions","role":"Public representation submissions","email":"info@m2talentagency.com","phone":"647-880-9641","purpose":"submissions","source_ids":["m2-contact-submissions-20261206"]}
+  ],
+  "routes": [
+    {
+      "id": "the-agency-talent-submissions-email",
+      "organization_id": "the-agency-talent-management",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.theagencytalentmanagement.com/submissions",
+      "email": "submissions@theagencytalentinc.com",
+      "requirements": "Email a concise introduction, professional headshot, resume with acting credits, special skills and relevant training, and a demo reel or acting-class scene samples. Published route covers TV/Film, Commercial, Theatre and Voice-over. No lighting, image format, file-size, measurement or social-link requirements are stated. The Agency says it will contact applicants who match current needs.",
+      "source_ids": ["agency-talent-submissions-20261206"]
+    },
+    {
+      "id": "m2-talent-submissions-email",
+      "organization_id": "m2-talent-agency",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.m2talentagency.com/contact.html",
+      "email": "info@m2talentagency.com",
+      "requirements": "Official representation instructions ask applicants to email a resume, headshot and demo. No exact photo count, lighting, crop, file type/size, measurements or other profile fields are specified on the reviewed page.",
+      "source_ids": ["m2-contact-submissions-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "gta-acting-agencies-agency-m2-20261206",
+      "query": "The Agency Talent Management Toronto submissions official; M2 Talent Agency Toronto submissions official",
+      "scope": "ACTRA/TAMAC Toronto acting and hybrid-agency directory reconciliation; verify local status and applicant materials",
+      "performed_at": "2026-12-06T19:01:00-05:00",
+      "result": "Verified two additional GTA acting/talent agencies through official sites. The Agency serves the Greater Toronto Area and requests a short introduction, professional headshot, acting resume and reel/class-scene sample via its submissions email. M2 lists a Toronto office and requests resume, headshot and demo by email. No fashion-specific digitals requirements were published.",
+      "source_ids": ["agency-talent-home-20261206", "agency-talent-submissions-20261206", "m2-home-20261206", "m2-contact-submissions-20261206", "tamac-toronto-directory-20261206"]
+    }
+  ]
+}

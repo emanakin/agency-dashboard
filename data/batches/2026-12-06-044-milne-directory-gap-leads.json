@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-044-milne-directory-gap-leads",
+  "summary": "Cross-checked the current Milne Studio Toronto agents directory against the master list. Added six Toronto-area agency leads missing from the list as directory-only and needs_review, with unknown routes and follow-up tasks; no directory email was treated as application permission. The current official Primary Artist Management site says it was established as Kamera Talent and identifies the current brand, staff and selective submissions policy; the linked submission page was inaccessible, so its route remains unknown. No agencies were contacted.",
+  "sources": [
+    {
+      "id": "milne-toronto-agents-directory-recheck-20261206",
+      "url": "https://milnestudio.ca/agents-managers/",
+      "title": "Milne Studio current Toronto agents and managers directory",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "Current public Toronto agents/managers page lists representatives, categories, some public contacts and candidate websites. Cross-checking its Toronto-focused entries exposed six agency names absent from the current master list: Butler Ruston Bell Talent, DLP Talent Management, JAM Talent, Lefeaver Talent, Parent Management and RGM Management. These are discovery leads only; the directory does not establish their current agency-owned identities or applicant routes. It also lists existing leads including DWM (commercial/models), Gorbett (commercial print), The Porter Group (commercials/children/print), Swaye (specialty/voice/print), Velocci (models) and historical Kamera Talent."
+    },
+    {
+      "id": "primary-artist-official-home-20261206",
+      "url": "https://www.primaryartistmanagement.com/",
+      "title": "Primary Artist Management official about and home page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "The current site says Primary Artist Management was established in 1995 as Kamera Talent and represents actors for film, television, commercial and voiceover work. It says it seeks compelling talent through selective inquiries, accepts union and non-union performers ages 5+, charges commission rather than joining fees, and reviews submissions on a rolling basis. The linked Submissions page did not open in the research reader; its exact form fields, files and photo requirements remain unverified."
+    },
+    {
+      "id": "primary-artist-official-contact-20261206",
+      "url": "https://www.primaryartistmanagement.com/contact",
+      "title": "Primary Artist Management official contact and team page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "Official page names Carole Reynolds (President), Marian Meschino and Magda Prusaczyk (Talent Agents/Managers), and Jason Adeney (Accounting), with agency-domain email addresses and a public phone/general inbox. These are staff or general contact listings, not the applicant route."
+    },
+    {
+      "id": "primary-artist-official-submission-link-20261206",
+      "url": "https://www.primaryartistmanagement.com/join",
+      "title": "Primary Artist Management official submissions link access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "The official site links its Submissions page to this URL, but the public reader could not retrieve it. Do not infer the form fields, accepted assets or route status; preserve route unknown pending an accessible official page."
+    },
+    {
+      "id": "velocci-official-site-access-followup-20261206",
+      "url": "https://velocci.ca/",
+      "title": "Velocci official site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "The official-domain URL listed by public agency directories was not accessible through the web reader. A focused search surfaced directory entries and a personal LinkedIn profile but no verified current agency-controlled page. Current agency activity and application route remain unconfirmed."
+    },
+    {
+      "id": "porter-official-site-access-followup-20261206",
+      "url": "https://www.theportergroupagency.com/",
+      "title": "The Porter Group official site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "The official-domain URL listed by public agency directories was not accessible through the web reader. Current activity and applicant instructions remain unverified. The Milne directory points to a Wix-hosted destination but that directory link also did not expose a verified official page."
+    },
+    {
+      "id": "swaye-entertainment-official-booking-pages-20261206",
+      "url": "https://swayeentertainment.com/gamebook.html",
+      "title": "Swaye Entertainment official booking and performer pages",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:46:00-05:00",
+      "summary": "Public site identifies Adam Swaye as executive agent and publishes booking contact information for event entertainment. Its roster page centers on entertainers such as magicians, comedians, hosts and novelty performers. It does not publish acting/model representation submissions; do not treat the booking email as an applicant route for Swaye Talent Management."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "primary-artist-management-toronto-lead",
+      "name": "Primary Artist Management",
+      "kind": "agency",
+      "website": "https://www.primaryartistmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["actra-directory-page2-20261206", "primary-artist-official-home-20261206", "primary-artist-official-contact-20261206", "primary-artist-official-submission-link-20261206"],
+      "notes": "Current brand is Primary Artist Management; the official page says the company was established in 1995 as Kamera Talent. Use this canonical record rather than a duplicate Kamera Talent row. Represents actors in film, TV, commercial and voiceover; the official submission page was inaccessible, so route remains unknown."
+    },
+    {
+      "id": "butler-ruston-bell-talent-toronto",
+      "name": "Butler Ruston Bell Talent Associates",
+      "kind": "agency",
+      "website": "https://www.brbtalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto acting representation lead. The directory lists film, TV, commercial, theatre, voice and children representation; current official identity, locality, activity and intake must be checked."
+    },
+    {
+      "id": "dlp-talent-management-toronto",
+      "name": "DLP Talent Management",
+      "kind": "agency",
+      "website": "https://milnestudio.ca/agents-managers/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto talent agency lead. The website field temporarily points to the discovery directory because no agency domain is listed there. Categories say commercials and theatre; film/TV and current official presence were not established. The listed email is not verified as an application address."
+    },
+    {
+      "id": "jam-talent-toronto",
+      "name": "JAM Talent",
+      "kind": "agency",
+      "website": "https://jamtalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto representation lead. The directory lists general, children and voice categories and names Richard Menich and Lisa Alliston; current official identity, activity and submissions require direct verification."
+    },
+    {
+      "id": "lefeaver-talent-toronto",
+      "name": "Lefeaver Talent",
+      "kind": "agency",
+      "website": "https://lefeavertalent.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto talent agency lead. The listing identifies voice, commercials and theatre; its official site could not be retrieved during the current check. No intake route verified."
+    },
+    {
+      "id": "parent-management-toronto",
+      "name": "Parent Management Inc.",
+      "kind": "agency",
+      "website": "https://milnestudio.ca/agents-managers/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto performer management lead. The website field temporarily points to the discovery directory because no agency domain is listed there. The directory says principal representation and referral-preferred submissions; verify through a current official source before using that as policy."
+    },
+    {
+      "id": "rgm-management-toronto",
+      "name": "RGM Management Inc.",
+      "kind": "agency",
+      "website": "https://rgmtalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["milne-toronto-agents-directory-recheck-20261206"],
+      "notes": "Directory-only Toronto representation lead. The directory lists film, TV, commercials, print, theatre, musical theatre and voice; current official identity, model/print division and application instructions require verification."
+    }
+  ],
+  "offices": [
+    {"id":"butler-ruston-bell-toronto-office","organization_id":"butler-ruston-bell-talent-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"dlp-toronto-office","organization_id":"dlp-talent-management-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"jam-talent-toronto-office","organization_id":"jam-talent-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"lefeaver-talent-toronto-office","organization_id":"lefeaver-talent-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"parent-management-toronto-office","organization_id":"parent-management-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"rgm-management-toronto-office","organization_id":"rgm-management-toronto","label":"Toronto directory listing","city":"Toronto","province":"ON","country":"CA","source_ids":["milne-toronto-agents-directory-recheck-20261206"]}
+  ],
+  "contacts": [
+    {"id":"primary-artist-carole-reynolds","organization_id":"primary-artist-management-toronto-lead","name":"Carole Reynolds","role":"President","email":"carole.reynolds@primaryartistmanagement.com","purpose":"agency_staff","source_ids":["primary-artist-official-contact-20261206"]},
+    {"id":"primary-artist-marian-meschino","organization_id":"primary-artist-management-toronto-lead","name":"Marian Meschino","role":"Talent Agent/Manager","email":"marian@primaryartistmanagement.com","purpose":"agency_staff","source_ids":["primary-artist-official-contact-20261206"]},
+    {"id":"primary-artist-magda-prusaczyk","organization_id":"primary-artist-management-toronto-lead","name":"Magda Prusaczyk","role":"Talent Agent/Manager","email":"magda@primaryartistmanagement.com","purpose":"agency_staff","source_ids":["primary-artist-official-contact-20261206"]},
+    {"id":"primary-artist-general-inbox","organization_id":"primary-artist-management-toronto-lead","name":"","role":"General inquiries","email":"info@primaryartistmanagement.com","purpose":"general","source_ids":["primary-artist-official-contact-20261206"]},
+    {"id":"jam-talent-richard-menich","organization_id":"jam-talent-toronto","name":"Richard Menich","role":"Agent listed by Milne Studio","email":"","purpose":"agency_staff","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"jam-talent-lisa-alliston","organization_id":"jam-talent-toronto","name":"Lisa Alliston","role":"Agent listed by Milne Studio","email":"","purpose":"agency_staff","source_ids":["milne-toronto-agents-directory-recheck-20261206"]}
+  ],
+  "routes": [
+    {"id":"primary-artist-submission-route-unknown","organization_id":"primary-artist-management-toronto-lead","category":"film_tv","channel":"unknown","status":"unknown","url":"https://www.primaryartistmanagement.com/join","email":"","requirements":"Official site says representation inquiries are selective and rolling, but the linked submissions page could not be accessed. No current fields, photo/headshot requirements, résumé/reel requirements or file limits verified.","source_ids":["primary-artist-official-home-20261206","primary-artist-official-submission-link-20261206"]},
+    {"id":"butler-ruston-bell-route-unknown","organization_id":"butler-ruston-bell-talent-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://www.brbtalent.com/","email":"","requirements":"Directory listing is discovery evidence only. No current agency-owned submission route, photos, résumé/reel or profile requirements verified.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"dlp-talent-route-unknown","organization_id":"dlp-talent-management-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://milnestudio.ca/agents-managers/","email":"","requirements":"Directory listing is discovery evidence only. It names commercials and theatre but gives no verified applicant route, photos, résumé/reel or profile requirements.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"jam-talent-route-unknown","organization_id":"jam-talent-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://jamtalent.com/","email":"","requirements":"Directory listing is discovery evidence only. No current official submission route or applicant materials verified.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"lefeaver-talent-route-unknown","organization_id":"lefeaver-talent-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://lefeavertalent.ca/","email":"","requirements":"Directory listing is discovery evidence only. The official website could not be accessed; no applicant route or materials verified.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"parent-management-route-unknown","organization_id":"parent-management-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://milnestudio.ca/agents-managers/","email":"","requirements":"Directory listing mentions referral-preferred representation only; verify this through a current official source before treating it as an applicant policy. No profile or asset requirements verified.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]},
+    {"id":"rgm-management-route-unknown","organization_id":"rgm-management-toronto","category":"film_tv","channel":"unknown","status":"unknown","url":"https://rgmtalent.com/","email":"","requirements":"Directory listing is discovery evidence only. Official site could not be accessed. No current submission route, print/model division or applicant materials verified.","source_ids":["milne-toronto-agents-directory-recheck-20261206"]}
+  ],
+  "searches": [
+    {"id":"milne-directory-master-list-crosswalk-20261206","query":"Cross-match the current Milne Studio Toronto Agents & Managers directory against agency-research master records; follow only official agency domains for new applicants routes.","scope":"Toronto/GTA acting, commercial and modeling representation directory discovery.","performed_at":"2026-12-06T14:46:00-05:00","result":"Six Toronto-area leads were absent from the master list and were added needs_review with unknown routes: Butler Ruston Bell, DLP Talent Management, JAM Talent, Lefeaver Talent, Parent Management, RGM Management. The directory also surfaced Kamera Talent, which the current official Primary Artist site describes as its former name; updated the existing canonical Primary Artist Management record instead of duplicating it. DWM, Swaye, Porter, Velocci and Gorbett remain unresolved under the existing research records; no general contact was promoted to a submission route.","source_ids":["milne-toronto-agents-directory-recheck-20261206","primary-artist-official-home-20261206","primary-artist-official-contact-20261206","primary-artist-official-submission-link-20261206","velocci-official-site-access-followup-20261206","porter-official-site-access-followup-20261206","swaye-entertainment-official-booking-pages-20261206"]}
+  ],
+  "jobs": [
+    {"id":"verify-six-milne-directory-gap-agencies-20261206","kind":"verify","scope":"Verify six newly found Toronto talent agency leads from Milne directory","instruction":"For Butler Ruston Bell Talent, DLP Talent Management, JAM Talent, Lefeaver Talent, Parent Management and RGM Management, verify current identity, Toronto/GTA office and representation categories on official agency pages or agency-controlled profiles. Find exact intake route and photo/headshot/reel/resume/profile fields, limits and restrictions only from current official instructions. Preserve inaccessible sites, directory-only claims and route unknown status; do not infer routes from emails, contact, or directory listings. No contact or submission.","priority":2},
+    {"id":"verify-primary-artist-current-submission-form-20261206","kind":"verify","scope":"Open Primary Artist Management's official submissions page and capture actor application details","instruction":"The current official site says Primary Artist Management was established as Kamera Talent and links its Submissions page to https://www.primaryartistmanagement.com/join. Reopen using a public browser if available. Record form fields, required headshot/photos, resume/reel/demo, formats, file sizes, eligibility, and explicit intake route. Do not fill or submit. Keep route unknown until accessible official instructions are read.","priority":2}
+  ]
+}

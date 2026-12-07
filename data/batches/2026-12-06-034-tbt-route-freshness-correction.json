@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-034-tbt-route-freshness-correction",
+  "summary": "Corrected TBT Management's actor email route to unknown because the official contact page still cannot be opened directly. Its official-domain search result shows old published content and a crawl two months ago, which is insufficient to treat the email and 2 MB photo guidance as current published instructions.",
+  "sources": [
+    {
+      "id": "tbt-contact-direct-access-recheck-20261206",
+      "url": "https://tbtmanagement.ca/contact-tbt/",
+      "title": "TBT Management contact-page direct access recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:22:00-05:00",
+      "summary": "The public web reader returned an accessibility error for the current official contact URL. No page contents could be confirmed through direct access in this pass."
+    },
+    {
+      "id": "tbt-official-search-index-recheck-20261206",
+      "url": "https://tbtmanagement.ca/contact-tbt/",
+      "title": "TBT Management official-domain indexed contact result",
+      "source_type": "search",
+      "checked_at": "2026-12-06T14:22:00-05:00",
+      "summary": "A search result from TBT's official contact page displays info@tbtmanagement.ca and text about headshot, resume, demo reel and a 2 MB photo limit; the page is marked published 12.1 years ago and crawled two months ago. This is discovery evidence only; current instructions, operation of the inbox and exact applicant policy were not directly verified."
+    },
+    {
+      "id": "tbt-official-about-search-recheck-20261206",
+      "url": "https://tbtmanagement.ca/about/",
+      "title": "TBT Management official-domain about result",
+      "source_type": "search",
+      "checked_at": "2026-12-06T14:22:00-05:00",
+      "summary": "The official-domain result names Josh Kimmel as the head of TBT Management. Because direct page access failed, retain this as indexed discovery evidence and use the ACTRA listing as the current directory cross-check, not as proof of an active office."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "tbt-management",
+      "name": "TBT Management",
+      "kind": "agency",
+      "website": "https://tbtmanagement.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": ["tbt-official-contact-20261206", "tbt-official-scope-20261206", "actra-directory-reconcile-20261206b", "tbt-contact-direct-access-recheck-20261206", "tbt-official-search-index-recheck-20261206", "tbt-official-about-search-recheck-20261206"],
+      "notes": "Official site and ACTRA Toronto directory identify TBT Management as an acting agency associated with Toronto; current operating status and office are not established by the directory. The official contact URL cannot be opened directly in this pass; indexed text alone is not enough to rely on its submission email or 2 MB photo note."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "tbt-submissions-general",
+      "organization_id": "tbt-management",
+      "name": "TBT Management submissions (indexed detail, recheck required)",
+      "role": "Potential applicant email shown in an old official-domain search result; not directly confirmed",
+      "email": "info@tbtmanagement.ca",
+      "purpose": "unknown",
+      "source_ids": ["tbt-official-contact-20261206", "tbt-contact-direct-access-recheck-20261206", "tbt-official-search-index-recheck-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "tbt-actor-email",
+      "organization_id": "tbt-management",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://tbtmanagement.ca/contact-tbt/",
+      "email": "",
+      "requirements": "The official contact page is inaccessible through the current public reader. Old official-domain search-index text displayed a possible email and requests for headshot, resume and demo reel, with demo links only and photo sizes under 2 MB; do not rely on these details until direct current page or verified official social content confirms them. No lighting, framing, file format or profile fields are verified.",
+      "source_ids": ["tbt-contact-direct-access-recheck-20261206", "tbt-official-search-index-recheck-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "tbt-route-freshness-recheck-20261206",
+      "query": "site:tbtmanagement.ca/contact-tbt TBT Management headshot resume demo reel 2MB; TBT Management submissions Toronto actors 2026",
+      "scope": "Recheck the official TBT actor submission page and current freshness of the email, requested materials and 2 MB image note without contacting or submitting.",
+      "performed_at": "2026-12-06T14:22:00-05:00",
+      "result": "Direct opens of the official contact page and homepage failed in the public reader. Official-domain search text continues to show the potential email and image guidance but dates the page to 12.1 years ago and a crawl two months ago. The route has been downgraded from open to unknown; photo specifics and current acceptance are unresolved. Official ACTRA lists Josh Kimmel and principal film/TV/commercial/voice/theatre categories but explicitly does not endorse agencies.",
+      "source_ids": ["tbt-contact-direct-access-recheck-20261206", "tbt-official-search-index-recheck-20261206", "tbt-official-about-search-recheck-20261206", "actra-directory-reconcile-20261206b"]
+    }
+  ]
+}

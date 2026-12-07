@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T20:19:07+00:00",
+  "counts": {
+    "sources": 329,
+    "organizations": 146,
+    "offices": 133,
+    "contacts": 225,
+    "routes": 157,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 63
+  },
+  "organization_verification": {
+    "official_verified": 93,
+    "needs_review": 51,
+    "directory_only": 2
+  },
+  "route_status": {
+    "open": 85,
+    "unknown": 66,
+    "closed": 5,
+    "referral_only": 1
+  },
+  "route_channels": {
+    "manual": 6,
+    "email": 41,
+    "unknown": 58,
+    "form": 52
+  },
+  "batches": 52,
+  "jobs": {
+    "blocked": 4,
+    "done": 13,
+    "in_progress": 3,
+    "pending": 61
+  },
+  "next_jobs": [
+    {
+      "id": "verify-marquee-model-management",
+      "kind": "verify",
+      "scope": "Marquee Model Management Toronto",
+      "status": "pending",
+      "instruction": "Recheck the official domain and public official social links for current Toronto identity, model roster and applicant route. Until official evidence can be opened, retain needs_review/unconfirmed and do not use directory contact details as a route."
+    },
+    {
+      "id": "verify-movie-magic-principal-roster-intake-20261206",
+      "kind": "verify",
+      "scope": "Movie Magic Talent Agency Pickering principal-roster intake details",
+      "status": "pending",
+      "instruction": "Review additional official public pages or official-linked public profiles for the actual Movie Magic Talent Agency principal-roster submission destination and requested materials. The official homepage says it is accepting talent but does not show an intake method. Do not contact, submit, or infer a route from general information."
+    },
+    {
+      "id": "verify-na-management-model-route",
+      "kind": "verify",
+      "scope": "NA Management Brampton model application destination",
+      "status": "pending",
+      "instruction": "Using only public official materials, determine whether info@namanagement.co is for model representation submissions, agent/scout recruitment, or a consultation request. Do not contact the agency, book, or submit. Preserve unknown if official wording remains ambiguous."
+    },
+    {
+      "id": "verify-peel-agency-directory-leads",
+      "kind": "verify",
+      "scope": "Peel Region model and talent agency directory candidates",
+      "status": "pending",
+      "instruction": "Use official sites to verify whether 8th Wonder Model & Talent, OQ Models & Talent, and other Mississauga/Brampton candidates currently provide model representation; distinguish acting school, fashion-event casting, studios, and defunct pages. Preserve failed official-site access and unknown routes; never infer contact emails."
+    },
+    {
+      "id": "verify-soho-reopen-2027-02-01",
+      "kind": "verify",
+      "scope": "Recheck SoHo Management actor submissions after February 1, 2027",
+      "status": "pending",
+      "instruction": "After the published reopening date, check the current SoHo submit page for open/closed status, age/experience profile fields, exact materials and file/image requirements. Do not send, save a draft or enter applicant data. Replace the closed route only after public official page confirms the new flow."
+    },
+    {
+      "id": "verify-stargo-freshness-20261206",
+      "kind": "verify",
+      "scope": "Stargo Model & Talent Agency Markham current intake and activity",
+      "status": "pending",
+      "instruction": "Recheck current official roster/social links and whether the Be Discovered form and model@stargo.ca remain active intake channels. The official site's latest identifiable news is a December 2022 audition notice. Do not contact or submit; retain the current published requirements with a freshness caveat until evidence is more recent."
+    },
+    {
+      "id": "verify-velocci-submission-route",
+      "kind": "verify",
+      "scope": "Velocci Model & Talent Management Toronto current representation, site and applicant requirements",
+      "status": "pending",
+      "instruction": "Find direct current public official web/social evidence for Velocci's Toronto model/talent representation, active roster and applicant channel. ACTRA and TAMAC list Mario Velocci and Rupa Aggarawal; TAMAC lists info@velocci.ca and phone but this is not marked as an application route. Do not contact or submit. Record exact current photo/profile requirements only if published; otherwise retain route unknown and needs_review."
+    },
+    {
+      "id": "census-peel-york-local-leads-20261206",
+      "kind": "verify",
+      "scope": "Resolve remaining Peel and York modeling agency directory leads",
+      "status": "pending",
+      "instruction": "Continue checking Mississauga, Brampton, Vaughan, Richmond Hill, Markham and nearby local model-agency candidates including 8th Wonder, OQ Models, Sama, True Colours, Moro and 3C's. Verify official representation and current identity where possible; separate training, fashion-event and promotional operations from representation. Record sources and unknown routes; no outreach."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "retry-dwm-management-official-site",
+      "scope": "Verify DWM Management current model/commercial representation and application route",
+      "result": "Tried the HTTPS root and legacy HTTP about page with the public browser and web reader; official pages remained inaccessible (SSL/client block). Focused search found no verified agency-controlled social profile. Third-party directory evidence is insufficient to promote current identity/activity/routes; preserve needs_review and route unknown. Do not repeat without a new access path."
+    },
+    {
+      "id": "verify-primary-artist-current-submission-form-20261206",
+      "scope": "Open Primary Artist Management's official submissions page and capture actor application details",
+      "result": "Read the official /join link in a public browser; it displays 'Seems like this page does not exist.' No application fields or requirements exist at that URL. Kept the route unknown and did not use the general inbox. Reopen only if the agency publishes a working link."
+    },
+    {
+      "id": "verify-six-milne-directory-gap-agencies-20261206",
+      "scope": "Verify six newly found Toronto talent agency leads from Milne directory",
+      "result": "Official-domain checks were attempted for all six leads. JAM's official site is live but says website coming soon; the other five official URLs could not be retrieved via the web reader. No exact submission requirements could be verified. Directory evidence remains useful but insufficient to complete this official verification task; preserve all six leads and their unknown routes."
+    },
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

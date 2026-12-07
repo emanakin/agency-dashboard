@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "20261206T184404Z-3d13b75079",
+  "created_at": "2026-12-06T18:44:05+00:00",
+  "directory": "exports/snapshots/20261206T184404Z-3d13b75079",
+  "files": [
+    {
+      "path": "sources.csv",
+      "rows": 135,
+      "sha256": "dc466001ce9ba440cddf9c4b649655ef813d766988dddd9f925bfc69dbcfc85f"
+    },
+    {
+      "path": "organizations.csv",
+      "rows": 67,
+      "sha256": "df71ef69ac269610bb5271d6c1c5d261d0299c015beade02c036f8a9117e1adf"
+    },
+    {
+      "path": "offices.csv",
+      "rows": 56,
+      "sha256": "d18f2d54bbe96065854bcc699d551b3b7513913ae423b6538e3260c1cf47a71c"
+    },
+    {
+      "path": "contacts.csv",
+      "rows": 83,
+      "sha256": "fd58a681206c75fff1b6210e295b98be31e78cd647daaa3f484452bb11287324"
+    },
+    {
+      "path": "routes.csv",
+      "rows": 71,
+      "sha256": "484bfc59d98e73095467bbf9edc06d253a689c34ea2d86d24d1ae6865a6d9465"
+    },
+    {
+      "path": "applicants.csv",
+      "rows": 2,
+      "sha256": "26b62de3e86a8fdf43a35fa5e79d2c99b6635626dcb911c401777410aa31e9e3"
+    },
+    {
+      "path": "shortlists.csv",
+      "rows": 30,
+      "sha256": "611ef1014cc31348825c50e60cd26776ae948afd4f0dea35aa286547c6ba09e3"
+    },
+    {
+      "path": "searches.csv",
+      "rows": 22,
+      "sha256": "0387335c8e527f1169e23e519e7197ddc69db45e819458f080f1d87787793f7c"
+    },
+    {
+      "path": "jobs.csv",
+      "rows": 55,
+      "sha256": "8fcdec008e762c365ba4a6b17c87e995d386d61fe20902094323701dfb2a174a"
+    }
+  ],
+  "counts": {
+    "sources": 135,
+    "organizations": 67,
+    "offices": 56,
+    "contacts": 83,
+    "routes": 71,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 22
+  }
+}

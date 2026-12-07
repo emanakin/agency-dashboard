@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-058-peel-site-pointer-rechecks",
+  "summary": "Rechecked 8th Wonder and OQ Models through newly surfaced public-site paths. Canpages links 8th Wonder to 8wonder.orangepineco.com, but that linked subdomain could not be opened and the page is still only a directory pointer; the accessible listing emphasizes acting classes and audition training. OQ's listed oqmodels.ca domain also could not be opened; searches found no matching agency-controlled profile or current submission evidence. Keep both as needs_review leads with unknown routes. Other similar results, including OQ Vision Amsterdam, were not assumed to be the same organization.",
+  "sources": [
+    {
+      "id": "8th-wonder-directory-website-pointer-recheck-20261206",
+      "url": "https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069",
+      "title": "Canpages 8th Wonder listing and linked website pointer",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:30:00-05:00",
+      "summary": "The Canpages listing exposes a website hyperlink to https://8wonder.orangepineco.com/. Following the pointer returned an access error; the domain's connection to the listed business and any current representation are not verified. The directory's readable service description emphasizes monologues, audition technique, cold reads, scene study and improv training."
+    },
+    {
+      "id": "oq-models-official-domain-access-recheck-20261206",
+      "url": "https://www.oqmodels.ca/",
+      "title": "Access check for OQ Models & Talent's directory-listed domain",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:30:00-05:00",
+      "summary": "The domain stated in an OQ Models directory profile could not be opened in this pass. Search returned no readable agency-owned page or current official social profile. A similarly named OQ Vision profile describes an Amsterdam photography/creative account and was not treated as OQ Models & Talent. The existing OQ identity, current operation and intake remain unresolved."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "8th-wonder-model-talent",
+      "name": "8th Wonder Model and Talent and Agency Inc.",
+      "kind": "agency",
+      "website": "https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["8th-wonder-directory-lead-20261206", "8th-wonder-directory-website-pointer-recheck-20261206"],
+      "notes": "Directory-listed under modeling agencies at 858 Fourth St, Mississauga. The readable directory description primarily advertises acting classes and audition training. Canpages links to 8wonder.orangepineco.com, which could not be opened and is not verified as an agency-owned site. Current representation remains unresolved."
+    },
+    {
+      "id": "oq-models-talent",
+      "name": "OQ Models & Talent",
+      "kind": "agency",
+      "website": "http://www.oqmodels.ca/",
+      "country": "CA",
+      "city": "Mississauga",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["oq-models-directory-lead-20261206", "oq-models-official-domain-access-recheck-20261206"],
+      "notes": "Third-party directory lead claiming model/talent management and an IFFT association. Its listed oqmodels.ca domain could not be opened and focused search found no current agency-controlled page. Listing shows conflicting historic locations; current representation, activity and route remain unverified."
+    }
+  ],
+  "routes": [
+    {
+      "id": "8th-wonder-application-route-unknown",
+      "organization_id": "8th-wonder-model-talent",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.canpages.ca/page/ON/mississauga/8th-wonder-model-and-talent-and-agency-inc/3400069",
+      "email": "",
+      "requirements": "No official representation or applicant route verified. Canpages links a subdomain that could not be opened; its readable description emphasizes acting training. Do not treat a directory listing or general phone as a submission route.",
+      "source_ids": ["8th-wonder-directory-lead-20261206", "8th-wonder-directory-website-pointer-recheck-20261206"]
+    },
+    {
+      "id": "oq-models-application-route-unknown",
+      "organization_id": "oq-models-talent",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "http://www.oqmodels.ca/",
+      "email": "",
+      "requirements": "The directory-listed domain could not be opened and no readable agency-owned application page or current official social route was found. The third-party directory does not verify an application destination or materials.",
+      "source_ids": ["oq-models-directory-lead-20261206", "oq-models-official-domain-access-recheck-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "peel-eight-wonder-oq-models-current-route-search-20261206",
+      "query": "8wonder.orangepineco.com; OQ Models & Talent 905 Mississauga IFFT; OQ Models Mississauga current official model talent agency",
+      "scope": "Find an alternative current official source for 8th Wonder and OQ Models, clarify modeling representation versus training and distinguish unrelated same-name profiles",
+      "performed_at": "2026-12-06T15:30:00-05:00",
+      "result": "8th Wonder's Canpages entry links to a subdomain, but that destination could not be opened; readable copy emphasizes acting training. OQ's listed domain also could not be opened and no current agency-owned page surfaced. The similarly named OQ Vision profile describes Amsterdam photography, so no identity merge was made. Neither candidate has a verified submission channel.",
+      "source_ids": ["8th-wonder-directory-website-pointer-recheck-20261206", "oq-models-official-domain-access-recheck-20261206"]
+    }
+  ]
+}

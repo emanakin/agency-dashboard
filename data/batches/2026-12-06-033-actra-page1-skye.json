@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-033-actra-page1-skye",
+  "summary": "Refined the ACTRA Toronto page-one reconciliation and added Skye Management as a directory lead with current identity and submission details left unverified. Ruth Gravity Artists and TBT Management were already represented in the ledger; Twins Talent is background-oriented and Y-H Acting Division is background-only, so neither is treated as a core principal/model representation target.",
+  "sources": [
+    {
+      "id": "actra-directory-page1-recheck-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto agents directory page 1 recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:18:00-05:00",
+      "summary": "Current page displays entries 1–25 of 71 and states the list was accurate as of March 3, 2026. ACTRA says it does not regulate, endorse or recommend listed agencies. Page 1 identifies Skye Management, agent Deborah Anthony, categories general/principal/film/TV/commercials; Ruth Gravity Artists and TBT Management are also listed. Twins Talent is described as background (all ages) plus children/teens/adults and twins/triplets; Y-H Acting Division is listed as background. This directory is a discovery/cross-check source, not proof of current operation or an open application route."
+    },
+    {
+      "id": "milne-skye-directory-lead-20261206",
+      "url": "https://milnestudio.ca/agents-managers/",
+      "title": "Milne Studio listing for Skye Management",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:18:00-05:00",
+      "summary": "Milne Studio's Toronto agents and managers directory search result associates Skye Management with Deborah Anthony and displays skyemgmt@hotmail.com. This is secondary directory data only; it does not verify an agency-owned site, present activity or an applicant contact route."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "skye-management-toronto-lead",
+      "name": "Skye Management",
+      "kind": "agency",
+      "website": "https://actratoronto.com/agents-directory/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["actra-directory-page1-recheck-20261206", "milne-skye-directory-lead-20261206"],
+      "notes": "ACTRA Toronto's directory lists Deborah Anthony and general/principal film, TV and commercial representation. A secondary Toronto directory supplies a possible contact address, but no current agency-owned site, operation status or official applicant route has been verified. Keep the route unknown and do not use the secondary email as an application address."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "skye-management-deborah-anthony",
+      "organization_id": "skye-management-toronto-lead",
+      "name": "Deborah Anthony",
+      "role": "Agent listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page1-recheck-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "skye-management-route-unknown",
+      "organization_id": "skye-management-toronto-lead",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://actratoronto.com/agents-directory/",
+      "email": "",
+      "requirements": "No current official agency-owned submission route or requirements verified. ACTRA listing and secondary directory contact are not treated as applicant instructions. Photo, reel, resume, profile, format and file-size requirements are unknown.",
+      "source_ids": ["actra-directory-page1-recheck-20261206", "milne-skye-directory-lead-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "actra-page1-lead-recheck-20261206",
+      "query": "ACTRA Toronto agents directory page 1 Skye Management Ruth Gravity TBT Twins Talent Y-H Acting Division",
+      "scope": "Reconcile page-one agency and staff leads against the GTA ledger; distinguish principal representation from background-only services and verify exact official routes where possible.",
+      "performed_at": "2026-12-06T14:18:00-05:00",
+      "result": "Ruth Gravity Artists and TBT Management were already in the ledger. Skye Management was missing and is now added as a needs_review Toronto acting-agency lead with Deborah Anthony listed by ACTRA and an unknown application route. Twins Talent's mixed listing is background-oriented; Y-H Acting Division is background-only. Neither is presented as a confirmed principal/model representation target. The page-one cross-check does not complete the 71-entry, three-page ACTRA reconciliation or the broader GTA modeling census.",
+      "source_ids": ["actra-directory-page1-recheck-20261206", "milne-skye-directory-lead-20261206"]
+    }
+  ]
+}

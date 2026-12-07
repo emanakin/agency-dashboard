@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-051-rainbow-and-kid-mgmt-verification",
+  "summary": "Verified Rainbow International Modelling and Talent Agency from its own pages as a Toronto/GTA-facing modeling and talent operation and captured its applicant requirements. Its form requires a tracking number provided by a referring person, so the route is referral_only; the site's self-promotion, personal-reference and income claims are retained for owner review. A similarly named Kidz Management official site is current but identifies its location as Amsterdam; it is not merged with the Toronto directory-only Kid Mgmt lead. Elmer Olsen and Grace Talent Management remain unresolved because no current first-party agency source was verified. No form was filled, no one was contacted, and no application was sent.",
+  "sources": [
+    {
+      "id": "rainbow-official-home-20261206",
+      "url": "https://rainbowmodellingagency.ca/",
+      "title": "Rainbow International Modelling and Talent Agency official homepage",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The agency's own site calls itself Rainbow International Modelling and Talent Agency (RIMATA), describes male and female modeling/talent representation and says it is a division of Negotiate on Demand. The current footer is ©2026. This is first-party identity evidence, not an endorsement or independent assessment."
+    },
+    {
+      "id": "rainbow-official-about-20261206",
+      "url": "https://rainbowmodellingagency.ca/about/",
+      "title": "Rainbow International Modelling and Talent Agency About page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The page identifies RIMATA as founded in 2014, a division of Negotiate on Demand, and Toronto-based. Footer is ©2025."
+    },
+    {
+      "id": "rainbow-official-services-20261206",
+      "url": "https://rainbowmodellingagency.ca/services/",
+      "title": "Rainbow International Modelling and Talent Agency Services page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The page says the operation manages, promotes, finds work and negotiates contracts for actors, musicians, models, athletes and others. It makes a claim that the agency can guarantee income opportunities, and separately lists a $1,000 beauty-pageant entry fee under promotional/events services; these are the site's own claims, not independently verified, and the fee is not described as an application fee. The page includes dated references, so current activities require care."
+    },
+    {
+      "id": "rainbow-official-applicant-form-20261206",
+      "url": "https://rainbowmodellingagency.ca/be-a-model-and-or-talent/",
+      "title": "Rainbow International Modelling and Talent Agency official model/talent application page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The official form says applicants must live in Toronto/GTA, focuses primarily on ages 18–25 while considering some people over 25, and asks for an updated resume plus six bright-light, white-background photos: close-up front/right/left and full-length front/right/left; photos need not be professional. The form also asks for extensive personal/contact/physical details and four personal references, and requires applicants to list five people who liked/followed agency social pages. A valid tracking number supplied by the person who directed the applicant to the site is required, so public visitors do not have a general open intake route. No form fields were completed."
+    },
+    {
+      "id": "rainbow-official-location-20261206",
+      "url": "https://rainbowmodellingagency.ca/where-we-are-located/",
+      "title": "Rainbow International Modelling and Talent Agency Location page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The agency's own location page publishes 100 King Street West, Toronto, ON M5X 1A9 and telephone 1-888-663-6602. This resolves the conflicting address for the official site's stated location, though current occupancy was not independently confirmed."
+    },
+    {
+      "id": "rainbow-official-contact-20261206",
+      "url": "https://rainbowmodellingagency.ca/contact-us/",
+      "title": "Rainbow International Modelling and Talent Agency Contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The general contact page exposes a message form and business hours but does not identify it as an applicant submission route; it is therefore not recorded as the application channel. Footer is ©2025."
+    },
+    {
+      "id": "kidz-management-official-home-20261206",
+      "url": "https://kidzmanagement.com/",
+      "title": "Kidz Management official home page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "A currently updated official site titled Kidz Management describes a kids modeling agency, shows recent model publications and roster activity, and links to its scouting form. This alone does not establish that it is the Toronto directory listing called Kid Mgmt."
+    },
+    {
+      "id": "kidz-management-official-contact-20261206",
+      "url": "https://kidzmanagement.com/contact",
+      "title": "Kidz Management official contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The official contact page gives an Amsterdam office address and Amsterdam contact language. No Toronto office or connection to the similarly named Toronto directory lead was found. Do not merge entities based on name alone."
+    },
+    {
+      "id": "kidz-management-official-scouting-20261206",
+      "url": "https://kidzmanagement.com/get-scouted",
+      "title": "Kidz Management official Get Scouted form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "The current official Kids-modeling scouting form asks for name, birthdate, gender, clothing/shoe sizes, height, base location, serious and happy portraits, upper-body and full-body shots, experience, guardian status and contact/address information. Since the associated agency is identified in Amsterdam and no Toronto connection is established, these instructions are not assigned to the Toronto Kid Mgmt lead. The form was not filled."
+    },
+    {
+      "id": "elmer-olsen-current-first-party-search-20261206",
+      "url": "https://www.google.com/search?q=%22Elmer+Olsen+Model+Management%22+Toronto+official",
+      "title": "Elmer Olsen current official-source search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "Search returned historical/third-party directory information and the known official domain, which remained inaccessible. No current first-party roster or submission instructions were located; directory contact claims were not promoted."
+    },
+    {
+      "id": "grace-talent-current-first-party-search-20261206",
+      "url": "https://www.google.com/search?q=%22Grace+Talent+Management%22+Toronto+agency",
+      "title": "Grace Talent Management current official-source search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "Search surfaced only third-party directory/company-index records and an inaccessible candidate official domain. No current agency-owned identity, category, office, staff or applicant route was confirmed."
+    },
+    {
+      "id": "toronto-directory-lead-official-verification-search-20261206-051",
+      "url": "https://www.google.com/search?q=Toronto+model+agency+Rainbow+International+Kid+Mgmt+Grace+Talent+Management+Elmer+Olsen",
+      "title": "Toronto directory lead first-party verification search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T20:10:00+00:00",
+      "summary": "Search cross-check was used to locate official pages for Rainbow International, the similarly named Kidz Management, and first-party domains for Elmer Olsen and Grace Talent Management. Only Rainbow produced relevant Toronto agency-owned identity and applicant information; the other Toronto leads remain unresolved."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "rainbow-international-modelling-toronto-lead",
+      "name": "Rainbow International Modelling and Talent Agency Inc. (RIMATA)",
+      "kind": "agency",
+      "website": "https://rainbowmodellingagency.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion_modeling", "commercial_modeling", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "rainbow-international-opengov-profile-20261206", "rainbow-official-home-20261206", "rainbow-official-about-20261206", "rainbow-official-services-20261206", "rainbow-official-applicant-form-20261206", "rainbow-official-location-20261206"],
+      "notes": "First-party site confirms a Toronto/GTA-facing model and talent operation and publishes an application page. The form requires a referrer-issued tracking number and asks applicants for six headshot/full-body angle photos plus a resume and extensive profile/reference/social-promotion information. Its services page makes income-guarantee claims and separately advertises a $1,000 pageant entry fee; these are reproduced as the agency's own claims and merit manual review, not treated as application fees or independently substantiated facts. Official address is stated as 100 King Street West; current occupancy is unverified."
+    },
+    {
+      "id": "kid-mgmt-toronto-lead",
+      "name": "Kid Mgmt (Toronto directory lead; identity unresolved)",
+      "kind": "agency",
+      "website": "https://www.cylex-canada.ca/company/kid-mgmt-24169245.html",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["kid-mgmt-cylex-listing-20261206", "kidz-management-official-home-20261206", "kidz-management-official-contact-20261206", "kidz-management-official-scouting-20261206"],
+      "notes": "The Toronto Cylex lead remains unidentified. A similarly named active official Kidz Management site describes children's modeling and provides Amsterdam contact details, but no evidence links it to the Toronto listing; do not merge or apply using that form. The Toronto lead's identity, activity, locality and route are unknown."
+    },
+    {
+      "id": "elmer-olsen-model-management-toronto-lead",
+      "name": "Elmer Olsen Model Management",
+      "kind": "agency",
+      "website": "https://elmerolsenmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "elmer-olsen-official-domain-access-20261206", "elmer-olsen-current-first-party-search-20261206"],
+      "notes": "Historical Toronto fashion-model agency lead. The known official domain remains inaccessible; new search surfaced directory/business-index claims but no current agency-owned evidence. Do not use listed third-party emails, address or open-call claims as verified facts or an application route."
+    },
+    {
+      "id": "grace-talent-management-toronto-lead",
+      "name": "Grace Talent Management",
+      "kind": "agency",
+      "website": "https://www.gracetalentmanagement.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "grace-talent-current-first-party-search-20261206"],
+      "notes": "Third-party Toronto listing only. The candidate official domain could not be opened and focused search yielded no agency-owned confirmation. Whether it represents principal performers/models, is active, or accepts submissions remains unknown."
+    }
+  ],
+  "offices": [
+    {
+      "id": "rainbow-international-toronto-stated-office",
+      "organization_id": "rainbow-international-modelling-toronto-lead",
+      "label": "Address published on the agency's own location page; occupancy unverified",
+      "address": "100 King Street West",
+      "city": "Toronto",
+      "province": "ON",
+      "postal_code": "M5X 1A9",
+      "country": "CA",
+      "source_ids": ["rainbow-official-location-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "rainbow-international-model-talent-submission",
+      "organization_id": "rainbow-international-modelling-toronto-lead",
+      "category": "fashion_modeling",
+      "channel": "form",
+      "status": "referral_only",
+      "url": "https://rainbowmodellingagency.ca/be-a-model-and-or-talent/",
+      "email": "",
+      "requirements": "Official form states applicants must live in Toronto/GTA and targets mainly ages 18–25, with some consideration of special applicants over 25. Requires an updated resume and six bright-light, white-background photos: close-up front, right and left; full-length front, right and left. Photos need not be professional. It asks for identity/contact/location, age/birthdate, physical measurements, experience, work/availability, four personal references with contact information, and five named supporters who followed/liked agency social accounts. A valid tracking number supplied by the person who directed the applicant to the site is required. The agency site also publishes claims about income opportunities and a separate pageant-entry fee; these are not independently verified. No form was filled or submitted.",
+      "restrictions": "Toronto/GTA residence required; majority focus 18–25; valid referral tracking number required. Official page collects extensive personal details and third-party reference/supporter information.",
+      "source_ids": ["rainbow-official-applicant-form-20261206", "rainbow-official-about-20261206", "rainbow-official-services-20261206"]
+    },
+    {
+      "id": "elmer-olsen-application-route-unknown",
+      "organization_id": "elmer-olsen-model-management-toronto-lead",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://elmerolsenmodels.com/",
+      "email": "",
+      "requirements": "No current first-party submission instructions verified. Official domain inaccessible; third-party listings are not used as routes or application requirements.",
+      "source_ids": ["elmer-olsen-official-domain-access-20261206", "elmer-olsen-current-first-party-search-20261206"]
+    },
+    {
+      "id": "kid-mgmt-application-route-unknown",
+      "organization_id": "kid-mgmt-toronto-lead",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.cylex-canada.ca/company/kid-mgmt-24169245.html",
+      "email": "",
+      "requirements": "No Toronto agency-owned submission route verified. Do not substitute the similarly named Amsterdam-based Kidz Management scouting form.",
+      "source_ids": ["kid-mgmt-cylex-listing-20261206", "kidz-management-official-contact-20261206"]
+    },
+    {
+      "id": "grace-talent-management-application-route-unknown",
+      "organization_id": "grace-talent-management-toronto-lead",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.gracetalentmanagement.ca/",
+      "email": "",
+      "requirements": "No current official application instructions verified. Candidate site was inaccessible and directory listings are not application evidence.",
+      "source_ids": ["findopen-toronto-model-directory-20261206", "grace-talent-current-first-party-search-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "rainbow-kid-mgmt-official-site-verification-20261206",
+      "query": "Verify Rainbow International Modelling and Talent Agency's official identity, Toronto office and application requirements; distinguish the Toronto Kid Mgmt listing from similar Kidz Management entities.",
+      "scope": "Toronto/GTA model/talent representation leads from local directories.",
+      "performed_at": "2026-12-06T20:10:00+00:00",
+      "result": "Rainbow's own site confirms Toronto and posts explicit model/talent instructions, including a tracking-number requirement; its application route is referral_only. Kidz Management is a live Amsterdam-based kids-model agency with a separate form and no verified Toronto connection, so it is not merged with Kid Mgmt.",
+      "source_ids": ["rainbow-official-home-20261206", "rainbow-official-about-20261206", "rainbow-official-applicant-form-20261206", "rainbow-official-location-20261206", "kidz-management-official-home-20261206", "kidz-management-official-contact-20261206", "kidz-management-official-scouting-20261206"]
+    },
+    {
+      "id": "elmer-grace-first-party-verification-search-20261206",
+      "query": "Find current agency-owned identity, staff and submission pages for Elmer Olsen Model Management and Grace Talent Management in Toronto; exclude third-party directory details from application routes.",
+      "scope": "Toronto fashion modeling and film/TV talent-management directory leads.",
+      "performed_at": "2026-12-06T20:10:00+00:00",
+      "result": "Official candidate domains were inaccessible and focused searches surfaced directory/business-index claims only. The records remain needs_review with unknown submission routes; no staff, activity or intake facts were promoted from third-party listings.",
+      "source_ids": ["elmer-olsen-current-first-party-search-20261206", "grace-talent-current-first-party-search-20261206", "toronto-directory-lead-official-verification-search-20261206-051"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-elmer-olsen-current-official-roster-intake",
+      "kind": "verify",
+      "scope": "Elmer Olsen Model Management current Toronto identity, roster and model submission route",
+      "instruction": "Recheck only if a new agency-controlled access path becomes available (official linked social account, current domain, or reliable first-party archived redirect). Verify current agency identity/activity, Toronto office, public staff, and explicit submission photo/profile requirements. Keep status and route unknown if only third-party sources remain. Do not use listed directory emails, contact or submit."
+    },
+    {
+      "id": "verify-kid-mgmt-toronto-entity-identity",
+      "kind": "verify",
+      "scope": "Identify the Toronto directory lead named Kid Mgmt without conflating it with Amsterdam-based Kidz Management",
+      "instruction": "Look for a current agency-controlled Toronto page or reliable official corporate record for the Toronto Kid Mgmt lead. Do not merge it with Kidz Management (Amsterdam) based on name similarity, and do not assign the Amsterdam scouting form or requirements. Keep the Toronto listing unresolved and route unknown if no matching official identity is found. Do not contact or submit."
+    },
+    {
+      "id": "verify-grace-talent-management-toronto-official-route",
+      "kind": "verify",
+      "scope": "Grace Talent Management Toronto current identity, representation lane and submission route",
+      "instruction": "Look for a current agency-controlled Toronto site, official social account or official record confirming Grace Talent Management's identity, performer/model categories, public staff and exact applicant intake. Keep needs_review and route unknown if only third-party directory records remain. Do not contact or submit."
+    }
+  ]
+}

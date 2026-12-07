@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-053-colin-mcmurray-intake-refinement",
+  "summary": "Rechecked Colin McMurray & Associates' current official about/contact content. Its published site confirms an active Toronto acting agency and general contact details, but contains no representation application instructions or applicant materials. Keep the route unknown; the earlier third-party headshot/resume/reel suggestion remains unconfirmed.",
+  "sources": [
+    {
+      "id": "colin-mcmurray-current-about-intake-review-20261206",
+      "url": "https://www.colinmcmurrayinc.com/about/",
+      "title": "Colin McMurray & Associates official about and contact content",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:17:00-05:00",
+      "summary": "Current official page describes the Toronto agency's acting, singing and dance representation, names principal Colin McMurray and team member Kate Peters, gives public contact details and says office visits are by appointment. No submissions procedure, applicant photo requirements, or applicant email destination is published on this page."
+    },
+    {
+      "id": "colin-mcmurray-official-submission-path-search-20261206",
+      "url": "https://www.colinmcmurrayinc.com/",
+      "title": "Search of Colin McMurray & Associates official site for applicant intake",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:17:00-05:00",
+      "summary": "Reviewed the official site's navigation and searched official-domain content for submission instructions. The site links to home, roster, news, events, about and contact; no application page or explicit actor submission route was found."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "colin-mcmurray-associates",
+      "name": "Colin McMurray & Associates Inc.",
+      "kind": "agency",
+      "website": "https://www.colinmcmurrayinc.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["colin-mcmurray-current-official-home-20261206", "colin-mcmurray-about-current-20261206", "colin-mcmurray-submission-directory-lead-20261206", "actra-agents-directory-20261206", "colin-mcmurray-current-about-intake-review-20261206", "colin-mcmurray-official-submission-path-search-20261206"],
+      "notes": "Official site currently presents a Toronto boutique agency representing actors, singers and dancers for film, television, voice-over, commercials and theatre, with active 2026 roster/news content and public staff/general contacts. A focused recheck found no official applicant intake instructions or requirements. A third-party directory's suggested headshot/resume/reel package remains unconfirmed and is not treated as an official route."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "colin-mcmurray-agent",
+      "organization_id": "colin-mcmurray-associates",
+      "name": "Colin McMurray",
+      "role": "Principal / owner / agent",
+      "email": "colin@colinmcmurrayinc.com",
+      "phone": "416-899-8898",
+      "purpose": "agency_staff",
+      "source_ids": ["colin-mcmurray-about-current-20261206", "actra-agents-directory-20261206", "colin-mcmurray-current-about-intake-review-20261206"]
+    },
+    {
+      "id": "colin-mcmurray-general-contact",
+      "organization_id": "colin-mcmurray-associates",
+      "name": "Colin McMurray & Associates general contact",
+      "role": "Official general contact; no official evidence that it is an application destination",
+      "email": "info@colinmcmurrayinc.com",
+      "phone": "416-899-8898",
+      "purpose": "general",
+      "source_ids": ["colin-mcmurray-current-official-home-20261206", "colin-mcmurray-submission-directory-lead-20261206", "colin-mcmurray-current-about-intake-review-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "colin-mcmurray-actor-submission-lead",
+      "organization_id": "colin-mcmurray-associates",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.colinmcmurrayinc.com/about/",
+      "email": "",
+      "requirements": "The official site confirms the agency's Toronto identity and general contacts but does not publish an actor-application route or materials. An industry directory suggests headshot, resume and demo reel if available, but this was not verified on an official agency page. No photo count, lighting, size or file-format instructions found. Do not treat the general inbox as an application route without later confirmation.",
+      "source_ids": ["colin-mcmurray-current-official-home-20261206", "colin-mcmurray-submission-directory-lead-20261206", "colin-mcmurray-current-about-intake-review-20261206", "colin-mcmurray-official-submission-path-search-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "colin-mcmurray-intake-review-search-20261206",
+      "query": "site:colinmcmurrayinc.com submissions actors Toronto agency; Colin McMurray Associates talent submissions official Toronto",
+      "scope": "Verify official actor application route and materials for Colin McMurray & Associates",
+      "performed_at": "2026-12-06T15:17:00-05:00",
+      "result": "Opened the current official about page and reviewed its content/navigation; no explicit submission route or applicant requirements found. Official address and contacts are general only. Third-party headshot/resume/reel guidance remains unverified.",
+      "source_ids": ["colin-mcmurray-current-about-intake-review-20261206", "colin-mcmurray-official-submission-path-search-20261206", "colin-mcmurray-submission-directory-lead-20261206"]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-042-actra-crosswalk-and-sutherland-refresh",
+  "summary": "Re-opened all three ACTRA Toronto agents-directory pages and reconciled the full 71-entry discovery list against existing organization records; no new organization names were missing. ACTRA says its list was accurate as of March 3, 2026 and does not endorse or regulate agencies. Refreshed Sutherland Models' current official application instructions and staff page. No form was filled and no agency was contacted.",
+  "sources": [
+    {
+      "id": "actra-directory-full-review-p1-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto agents directory, entries 1–25 of 71",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:40:00-05:00",
+      "summary": "The official page displays entries 1–25 of 71 and says the list was accurate as of March 3, 2026. ACTRA explicitly says it does not regulate, endorse or recommend the agencies. Its names, agents and categories were cross-checked against the local organization ledger; all entries were already represented, so this review created no new organization records. Directory categories remain discovery evidence, not current application guidance."
+    },
+    {
+      "id": "actra-directory-full-review-p2-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=2",
+      "title": "ACTRA Toronto agents directory, entries 26–50 of 71",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:40:00-05:00",
+      "summary": "The official page displays entries 26–50 of 71. It includes model, commercial print and hybrid representation leads such as Minor Details Models & Talent, Hines Management, Gorbett Talent and The Porter Group. All entries were matched to existing organization records. ACTRA's March 3, 2026 date and no-endorsement warning apply; email fields are not application instructions."
+    },
+    {
+      "id": "actra-directory-full-review-p3-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=3",
+      "title": "ACTRA Toronto agents directory, entries 51–71 of 71",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:40:00-05:00",
+      "summary": "The official page displays entries 51–71 of 71 and includes DWM Management and Applause Bickerton among mixed commercial/model leads. All entries were matched to existing organization records. ACTRA's March 3, 2026 date and no-endorsement warning apply; listed categories are not proof of current activity or submission routes."
+    },
+    {
+      "id": "sutherland-apply-live-refresh-20261206",
+      "url": "https://www.sutherlandmodels.com/apply/",
+      "title": "Sutherland Models official submissions page, live recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:40:00-05:00",
+      "summary": "Current official form is for model or creator consideration and identifies the agency as Toronto-based. Modeling instructions request two fresh natural-daylight photos: a smiling face close-up with minimal/no makeup and a full-length image in swimwear or fitted clothes. Model fields required: first/last name, birthdate, gender, height, cell phone, city, postal code and email; parent email if under 18. Social handles and a short bio are optional. Two image upload slots accept JPG, PNG, GIF or BMP under 10 MB each. Page states age 14+ and publishes category height ranges: women and non-binary 5 ft 7 in–5 ft 11 in; men 6 ft–6 ft 3 in. Form was inspected only; no fields or files were entered."
+    },
+    {
+      "id": "sutherland-team-live-refresh-20261206",
+      "url": "https://www.sutherlandmodels.com/contact-sutherland-models/",
+      "title": "Sutherland Models official contact and team page, live recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:40:00-05:00",
+      "summary": "Official page lists Toronto phone and general inbox, and publicly names Carole Reynolds (President), Daisy Chew and Brandon Hall (Agency Directors), TJ Lim (Creator Management), and Marian Meschino and Magda Prusaczyk (Primary Artist Management). Contact roles and general contact are not substitutes for the separate model application form."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "sutherland",
+      "name": "Sutherland Models",
+      "kind": "agency",
+      "website": "https://www.sutherlandmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["sutherland-apply-20261206", "sutherland-contact-20261206", "sutherland-apply-live-refresh-20261206", "sutherland-team-live-refresh-20261206"],
+      "notes": "Toronto model agency with a current public model/creator form. Current natural-light photo, profile-field, upload-format and file-size requirements are recorded on route sutherland-modeling-form. Website presence does not independently guarantee trading, applicant fit, or form delivery."
+    }
+  ],
+  "routes": [
+    {
+      "id": "sutherland-modeling-form",
+      "organization_id": "sutherland",
+      "category": "modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.sutherlandmodels.com/apply/",
+      "email": "",
+      "requirements": "Official Toronto-based agency form for model or creator consideration. Model applicants are asked for two fresh natural-daylight photos: a smiling face close-up with minimal/no makeup and a full-length image in swimwear or fitted clothes. Two upload slots accept JPG, PNG, GIF or BMP, under 10 MB per file. Required: first and last name, birthdate, gender, height, cell phone, city, postal code and email; parent email if under 18. Optional: Instagram, TikTok and a short about-you response. The page states age 14+ and height ranges of 5 ft 7 in–5 ft 11 in for women and non-binary applicants, and 6 ft–6 ft 3 in for men. No follow-up time stated. Form was read only; nothing was entered, uploaded or sent.",
+      "restrictions": "Use natural daylight and unretouched/natural appearance as directed. Published age/height criteria are the agency's stated criteria and do not imply applicant fit.",
+      "follow_up_policy": "Not stated.",
+      "source_ids": ["sutherland-apply-live-refresh-20261206", "sutherland-team-live-refresh-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "actra-crosswalk-sutherland-recheck-search-20261206",
+      "query": "Review ACTRA Toronto agents directory pages 1-3 in full, cross-match all 71 listings to the current ledger, then re-open official Sutherland Models application and staff pages",
+      "scope": "GTA ACTRA-directory reconciliation and official refresh of a model agency route; research only.",
+      "performed_at": "2026-12-06T14:40:00-05:00",
+      "result": "All three current directory pages loaded and displayed entries 1–25, 26–50 and 51–71. All 71 entries were already represented in the master organization ledger; no missing organization names were found in this directory. ACTRA dates the directory March 3, 2026 and disclaims endorsement/regulation. Sutherland's official form and contact page were re-opened; current photo and profile requirements were refreshed in the ledger.",
+      "source_ids": ["actra-directory-full-review-p1-20261206", "actra-directory-full-review-p2-20261206", "actra-directory-full-review-p3-20261206", "sutherland-apply-live-refresh-20261206", "sutherland-team-live-refresh-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-current-gta-model-hybrid-sites-followup-20261206",
+      "kind": "verify",
+      "scope": "Official-site verification of unresolved GTA model and hybrid ACTRA leads",
+      "instruction": "Continue direct official-source checks for model or hybrid leads still needs_review after the completed 71-name directory crosswalk. Prioritize Velocci, DWM, Swaye Talent Management, The Porter Group, Gorbett Talent locality and current activity, and any other model/print-category leads with unknown official status. Do not use ACTRA or third-party directory emails as applicant routes. Preserve no-site/access blockers, non-GTA offices and route unknown states. No contact or submission.",
+      "priority": 2
+    }
+  ]
+}

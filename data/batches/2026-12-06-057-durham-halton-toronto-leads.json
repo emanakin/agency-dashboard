@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-057-durham-halton-toronto-leads",
+  "summary": "Added two fresh GTA census leads for follow-up. Splash Model Marketing is listed in a Durham Regional filming guide at a Pickering address as a modeling-marketing agency; its named domain currently failed to open and the listing is dated. Mannhattan Models and Talent Agency Inc. appears in a third-party federal-corporation data mirror as incorporated in Toronto in 2026, but no agency-owned brand, roster or activity evidence was found. Both remain needs_review with unknown routes.",
+  "sources": [
+    {
+      "id": "splash-model-marketing-durham-filming-guide-20261206",
+      "url": "https://www.durham.ca/en/economic-development/resources/PDF/Guide-to-Filming-in-Durham-2020---2021.pdf#page=30",
+      "title": "Durham Region filming guide: Splash Model Marketing",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "Durham Region's filming guide lists Splash Model Marketing in Pickering as a modeling marketing agency and publishes a Bayly Street address, phone, email and splashmm.com. The guide is dated 2020/2021; the named domain could not be opened during this check. This does not establish current operation or a model representation route."
+    },
+    {
+      "id": "mannhattan-models-corporate-directory-lead-20261206",
+      "url": "https://opengovca.com/corporation/17751915",
+      "title": "Third-party mirror of Corporations Canada entry for Mannhattan Models and Talent Agency Inc.",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "OpenGovCA identifies a federal corporation with the legal name Mannhattan Models and Talent Agency Inc., corporation number 17751915, incorporated March 6, 2026, with a Toronto registered-office location. It names two directors. This is a mirror, not the official registry source and not evidence the company has begun operating a talent agency; no agency website, roster, intake or direct official corroboration was found in this search."
+    },
+    {
+      "id": "durham-halton-model-agency-search-20261206",
+      "url": "https://www.durham.ca/en/economic-development/resources/PDF/Guide-to-Filming-in-Durham-2020---2021.pdf#page=30",
+      "title": "Durham and Halton model agency candidate discovery search",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T15:31:00-05:00",
+      "summary": "Searches for model/talent agencies in Oakville, Burlington, Pickering and Durham surfaced Studio Willis regional open-casting pages (not agency representation), the Durham Regional filming guide's Splash Model Marketing listing, and a corporate-data mirror for the newly named Mannhattan Models and Talent Agency. A casting submission page was not treated as an agency relationship."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "splash-model-marketing",
+      "name": "Splash Model Marketing",
+      "kind": "agency",
+      "website": "https://www.splashmm.com/",
+      "country": "CA",
+      "city": "Pickering",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["splash-model-marketing-durham-filming-guide-20261206"],
+      "notes": "Listed in a Durham Regional 2020/2021 filming guide as a modeling marketing agency in Pickering, with a public phone and email. Official domain could not be opened during this pass; current services and whether it represents models for advertising work remain unverified."
+    },
+    {
+      "id": "mannhattan-models-talent-agency",
+      "name": "Mannhattan Models and Talent Agency Inc.",
+      "kind": "agency",
+      "website": "https://opengovca.com/corporation/17751915",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["mannhattan-models-corporate-directory-lead-20261206"],
+      "notes": "New corporate-name lead from a third-party registry mirror: the name and Toronto registration suggest a model/talent company, but no official-facing site, roster, submissions or actual agency activity were located. Its relationship, if any, to Toronto's existing M Models & Talent was not established and the two records have not been merged."
+    }
+  ],
+  "offices": [
+    {
+      "id": "splash-model-marketing-pickering-listing",
+      "organization_id": "splash-model-marketing",
+      "city": "Pickering",
+      "province": "ON",
+      "country": "CA",
+      "address": "1400 Bayly Street, Pickering, ON",
+      "source_ids": ["splash-model-marketing-durham-filming-guide-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "splash-model-marketing-public-listing-contact",
+      "organization_id": "splash-model-marketing",
+      "name": "Splash Model Marketing public listing",
+      "role": "Third-party regional-guide contact; not verified as applicant intake",
+      "email": "jenn@splashmm.com",
+      "phone": "905-686-9841",
+      "purpose": "general",
+      "source_ids": ["splash-model-marketing-durham-filming-guide-20261206"]
+    },
+    {
+      "id": "mannhattan-harjeet-mann-corporate-director-lead",
+      "organization_id": "mannhattan-models-talent-agency",
+      "name": "Harjeet Mann",
+      "role": "Director named in third-party corporate registry mirror; not verified as agency staff/contact",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["mannhattan-models-corporate-directory-lead-20261206"]
+    },
+    {
+      "id": "mannhattan-shahzah-zaidi-corporate-director-lead",
+      "organization_id": "mannhattan-models-talent-agency",
+      "name": "Shahzah Zaidi",
+      "role": "Director named in third-party corporate registry mirror; not verified as agency staff/contact",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["mannhattan-models-corporate-directory-lead-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "splash-model-marketing-application-route-unknown",
+      "organization_id": "splash-model-marketing",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.splashmm.com/",
+      "email": "",
+      "requirements": "No current agency-owned page or submission instructions verified; the Durham Regional guide publishes a historical general contact but does not call it a model application route. Do not use that address as applicant intake without first-party confirmation.",
+      "source_ids": ["splash-model-marketing-durham-filming-guide-20261206"]
+    },
+    {
+      "id": "mannhattan-models-application-route-unknown",
+      "organization_id": "mannhattan-models-talent-agency",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://opengovca.com/corporation/17751915",
+      "email": "",
+      "requirements": "No company-owned agency site or application channel located. Corporate registration alone does not establish that a roster or intake process exists.",
+      "source_ids": ["mannhattan-models-corporate-directory-lead-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "durham-halton-and-new-corporate-name-search-20261206",
+      "query": "model talent agency Halton Oakville Burlington Ontario; Splash Model Marketing Pickering; Mannhattan Models and Talent Agency Inc Toronto",
+      "scope": "Check Halton/Durham for current representation agencies and new corporate names that may be model agencies",
+      "performed_at": "2026-12-06T15:31:00-05:00",
+      "result": "No new official agency intake pages found in the sampled Oakville/Burlington searches. Studio Willis' pages are open casting and photography, not agency representation. Splash Model Marketing is a regional-guide candidate whose site did not load. Mannhattan Models and Talent Agency is a fresh corporate-name lead, but its operation and relation to M Models are unresolved.",
+      "source_ids": ["splash-model-marketing-durham-filming-guide-20261206", "mannhattan-models-corporate-directory-lead-20261206", "durham-halton-model-agency-search-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-splash-mannhattan-current-representation-20261206",
+      "kind": "verify",
+      "priority": 3,
+      "scope": "Verify Splash Model Marketing and Mannhattan Models agency activity",
+      "instruction": "Find new direct public access to splashmm.com or an agency-controlled profile to confirm whether Splash Model Marketing currently books or represents models. For Mannhattan Models and Talent Agency Inc., seek official registry or company-owned evidence of actual talent representation, roster, public staff and application route, and determine whether it is distinct from M Models & Talent. Do not contact or submit."
+    }
+  ]
+}

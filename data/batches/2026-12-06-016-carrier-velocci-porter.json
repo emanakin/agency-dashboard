@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-016-carrier-velocci-porter",
+  "summary": "Added Carrier Talent's current Toronto branch, 2026 official open call and exact actor submission materials; captured Velocci Model & Talent as an official-directory-listed model agency with route still unknown; retained The Porter Group as a Vaughan candidate whose official site could not be opened.",
+  "sources": [
+    {
+      "id": "carrier-site-submissions-20261206",
+      "url": "https://carriertalent.com/",
+      "title": "Carrier Talent official site, departments and submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:13:00-05:00",
+      "summary": "Official site confirms a Toronto branch and represents Film & TV, Commercial, Youth and Voice. A current 2026 open-call post says it is expanding its Toronto/Vancouver roster and requests resume, headshot, demo/class work and a quick introductory slate; it does not state a lighting/file-size specification. General representation instructions accept candidates age 3+ and request a digital JPEG headshot or photo plus resume and/or cover letter; interviews by appointment only. The site identifies Darren Boidman as Senior Talent Agent/Manager and publishes carriertalent@gmail.com; Toronto office address 455 Avenue Road, Suite 300, Toronto, ON M4V 2J2, phone 416-217-1000."
+    },
+    {
+      "id": "velocci-official-directory-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto directory listing for Velocci Model & Talent Management",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:13:00-05:00",
+      "summary": "ACTRA Toronto's directory lists Velocci Model & Talent Management and names Mario Velocci and Rupa Aggarawal; represented categories include commercials, children, infants, models and voice. ACTRA explicitly does not endorse or recommend directory entries. This is identity/staff/category discovery evidence, not proof of a current submission route."
+    },
+    {
+      "id": "velocci-tamac-listing-20261206",
+      "url": "https://tamac.ca/toronto/",
+      "title": "TAMAC Toronto listing for Velocci Model & Talent Management",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:13:00-05:00",
+      "summary": "TAMAC's Toronto list identifies Velocci as a model and talent agency with public contact info@velocci.ca and phone 416-595-9855 and names Mario Velocci and Rupa Aggarawal. No submission instruction was found in the listing; do not infer that this public general contact is an applicant route."
+    },
+    {
+      "id": "porter-agency-site-attempt-20261206",
+      "url": "https://www.theportergroupagency.com/",
+      "title": "The Porter Group official-site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:13:00-05:00",
+      "summary": "The published official domain could not be opened by the web research tool in this pass. Official ACTRA directory and secondary EIC/TAMAC-era directory references identify The Porter Group as a GTA/Vaughan actor agency, but current roster, operating status and route remain unconfirmed."
+    },
+    {
+      "id": "porter-actra-directory-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto directory listing for The Porter Group",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:13:00-05:00",
+      "summary": "ACTRA Toronto directory lists The Porter Group and principal Stephanie Porter with representation categories principals, commercials, children and print. ACTRA says its directory was accurate as of March 3, 2026 and explicitly does not endorse agencies."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "carrier-talent",
+      "name": "Carrier Talent Management Inc.",
+      "kind": "agency",
+      "website": "https://carriertalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["carrier-site-submissions-20261206", "actra-agents-directory-20261206"],
+      "notes": "Official site has active 2026 bookings and says the agency is expanding its Toronto roster. Toronto branch, appointment-only meetings, age 3+ and official application materials are published. Departments include film/TV, commercial, youth and voice; current official pages do not describe fashion-model representation."
+    },
+    {
+      "id": "velocci-model-talent",
+      "name": "Velocci Model & Talent Management",
+      "kind": "agency",
+      "website": "https://tamac.ca/toronto/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["velocci-official-directory-20261206", "velocci-tamac-listing-20261206"],
+      "notes": "ACTRA/TAMAC directory listings identify the Toronto model and talent agency and named associates Mario Velocci and Rupa Aggarawal. No direct agency-owned website, current roster evidence, or applicant instructions were found in this pass; retain needs_review and do not use the general listing email as a submission route."
+    },
+    {
+      "id": "porter-group-talent-agency",
+      "name": "The Porter Group",
+      "kind": "agency",
+      "website": "https://www.theportergroupagency.com/",
+      "country": "CA",
+      "city": "Vaughan",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["porter-agency-site-attempt-20261206", "porter-actra-directory-20261206"],
+      "notes": "ACTRA Toronto directory lists Stephanie Porter and principals/commercials/children/print representation; older EIC-era listing gives a Vaughan address. Official domain could not be opened. Current operations, exact GTA office, model scope, and submission details need direct verification; route remains unknown."
+    }
+  ],
+  "offices": [
+    {"id":"carrier-toronto-office","organization_id":"carrier-talent","city":"Toronto","country":"CA","source_ids":["carrier-site-submissions-20261206"]},
+    {"id":"velocci-toronto-listing","organization_id":"velocci-model-talent","city":"Toronto","country":"CA","source_ids":["velocci-tamac-listing-20261206"]},
+    {"id":"porter-vaughan-listing","organization_id":"porter-group-talent-agency","city":"Vaughan","country":"CA","source_ids":["porter-actra-directory-20261206"]}
+  ],
+  "contacts": [
+    {"id":"carrier-darren-boidman","organization_id":"carrier-talent","name":"Darren Boidman","role":"Senior Talent Agent / Manager; public representation contact","email":"carriertalent@gmail.com","phone":"416-217-1000","purpose":"submissions","source_ids":["carrier-site-submissions-20261206"]},
+    {"id":"velocci-mario-velocci","organization_id":"velocci-model-talent","name":"Mario Velocci","role":"Agency principal listed by ACTRA and TAMAC","email":"info@velocci.ca","phone":"416-595-9855","purpose":"agency_staff","source_ids":["velocci-official-directory-20261206","velocci-tamac-listing-20261206"]},
+    {"id":"velocci-rupa-aggarawal","organization_id":"velocci-model-talent","name":"Rupa Aggarawal","role":"Agency associate listed by ACTRA and TAMAC","email":"","purpose":"agency_staff","source_ids":["velocci-official-directory-20261206","velocci-tamac-listing-20261206"]},
+    {"id":"porter-stephanie-porter","organization_id":"porter-group-talent-agency","name":"Stephanie Porter","role":"Principal listed by ACTRA Toronto","email":"","purpose":"agency_staff","source_ids":["porter-actra-directory-20261206"]}
+  ],
+  "routes": [
+    {
+      "id": "carrier-toronto-representation-email",
+      "organization_id": "carrier-talent",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://carriertalent.com/",
+      "email": "carriertalent@gmail.com",
+      "requirements": "Official current open-call post says it is expanding the Toronto/Vancouver roster and requests a resume, headshot, demo/class work and quick introductory slate. General official representation instructions say digital headshot or photo in JPEG format plus resume and/or cover letter; candidates age 3+ are considered and interviews are by appointment. No lighting, photo count, resolution or file-size rules are stated. Toronto office is listed at 455 Avenue Road, Suite 300, Toronto, ON M4V 2J2; 416-217-1000. A 2024 Toronto event-specific post used ctmtalentsubmissions@gmail.com and date-limited availability instructions; the current general route lists carriertalent@gmail.com, so use the general official instructions as the current route record.",
+      "source_ids": ["carrier-site-submissions-20261206"]
+    },
+    {
+      "id": "velocci-route-unknown",
+      "organization_id": "velocci-model-talent",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://tamac.ca/toronto/",
+      "email": "",
+      "requirements": "The official directories publish general contact information, but no applicant-specific route or instructions were verified. Do not infer an application route from info@velocci.ca.",
+      "source_ids": ["velocci-tamac-listing-20261206"]
+    },
+    {
+      "id": "porter-group-route-unknown",
+      "organization_id": "porter-group-talent-agency",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.theportergroupagency.com/",
+      "email": "",
+      "requirements": "Official website could not be opened. No current public application route or materials verified; do not infer route from third-party directory contacts.",
+      "source_ids": ["porter-agency-site-attempt-20261206", "porter-actra-directory-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "carrier-velocci-porter-search-20261206",
+      "query": "Carrier Talent Toronto official submission requirements; Velocci Model & Talent Management Toronto; The Porter Group Vaughan submissions",
+      "scope": "ACTRA/TAMAC Toronto directory reconciliation with focus on GTA acting and model/talent agencies",
+      "performed_at": "2026-12-06T19:13:00-05:00",
+      "result": "Carrier Talent's current site verifies a Toronto branch and a 2026 open call; general submission instructions request a JPEG headshot/photo plus resume and/or cover letter, while its current post asks for resume, headshot, demo/class work and a quick slate. Official ACTRA/TAMAC listings identify Velocci as a Toronto model/talent agency with staff but no application route. The Porter Group is listed by ACTRA and older EIC-era sources with Vaughan ties, but its official domain could not be opened; keep both unresolved routes unknown.",
+      "source_ids": ["carrier-site-submissions-20261206", "velocci-official-directory-20261206", "velocci-tamac-listing-20261206", "porter-agency-site-attempt-20261206", "porter-actra-directory-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-velocci-submission-route",
+      "kind": "verify",
+      "priority": 3,
+      "scope": "Velocci Model & Talent Management Toronto current representation, site and applicant requirements",
+      "instruction": "Find direct current public official web/social evidence for Velocci's Toronto model/talent representation, active roster and applicant channel. ACTRA and TAMAC list Mario Velocci and Rupa Aggarawal; TAMAC lists info@velocci.ca and phone but this is not marked as an application route. Do not contact or submit. Record exact current photo/profile requirements only if published; otherwise retain route unknown and needs_review."
+    },
+    {
+      "id": "verify-porter-group-current",
+      "kind": "verify",
+      "priority": 4,
+      "scope": "The Porter Group Vaughan agency current operations, official site and submissions",
+      "instruction": "Find the accessible official site or verified public official social profile for The Porter Group. ACTRA Toronto directory lists principal Stephanie Porter and principals/commercials/children/print; the official domain currently failed extraction and an older EIC-era listing locates it in Vaughan. Verify current locality/activity, model scope, staff, route and exact materials. No contact or submission."
+    }
+  ]
+}

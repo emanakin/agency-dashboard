@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-035-oaz-actra-directory",
+  "summary": "Resolved the previously queued Oscars Abrams Zimel lead from the current official Toronto site and reconciled its ACTRA-listed staff. Added the Toronto talent and literary management company with general talent contact only; no official submission instructions were found in the reviewed official page, so the actor route stays unknown. The page-two and page-three ACTRA listings were also rechecked, with background-only Y-H explicitly excluded from the representation target set.",
+  "sources": [
+    {
+      "id": "oaz-official-home-20261206",
+      "url": "https://oazinc.com/",
+      "title": "Oscars Abrams Zimel + Associates official site",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:24:00-05:00",
+      "summary": "Official site identifies Oscars Abrams Zimel + Associates as a talent and literary management company and lists Talent, Literary, Voiceover and Location areas. It gives talent@oazinc.com, phone 416-860-1790, Jason Thomas with jason@oazinc.com and phone 416-860-9933, and a Toronto office at 438 Queen Street East, Toronto, ON M5A 1T4. No application or unsolicited-submission instruction is visible on the reviewed home page."
+    },
+    {
+      "id": "actra-directory-page2-recheck-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=2",
+      "title": "ACTRA Toronto agents directory page 2 recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:24:00-05:00",
+      "summary": "Current page displays entries 26–50 of 71 and repeats the March 3, 2026 accuracy date and no-endorsement warning. It lists OAZ with named talent, literary and voice managers, principal and commercial categories, and Toronto agency entries including Minor Details Models & Talent. Directory data is used for discovery/staff cross-check only, not as proof of current application routes or endorsement."
+    },
+    {
+      "id": "actra-directory-page3-recheck-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=3",
+      "title": "ACTRA Toronto agents directory page 3 recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:24:00-05:00",
+      "summary": "Current page displays entries 51–71 of 71 and repeats ACTRA's March 3, 2026 accuracy date and no-endorsement warning. It includes DWM Management (commercials/models) and Applause Bickerton Model & Talent (models and other talent); both are already represented in the ledger. Y-H appears only on page 1, but the latest official ACTRA listing identifies it as background-only and it remains excluded from the requested principal/model representation directory."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "oaz-toronto",
+      "name": "Oscars Abrams Zimel + Associates Inc.",
+      "kind": "agency",
+      "website": "https://oazinc.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv", "voice", "literary_management"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["oaz-official-home-20261206", "actra-directory-page2-recheck-20261206"],
+      "notes": "Official site identifies a Toronto talent and literary management company with Talent, Literary, Voiceover and Location areas. ACTRA lists talent managers and principal/commercial categories. No application instructions are published on the reviewed home page; the general talent email is not treated as an application route."
+    }
+  ],
+  "offices": [
+    {
+      "id": "oaz-toronto-office",
+      "organization_id": "oaz-toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "438 Queen Street East, Toronto, ON M5A 1T4",
+      "source_ids": ["oaz-official-home-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "oaz-general-talent-contact",
+      "organization_id": "oaz-toronto",
+      "name": "Talent department",
+      "role": "General talent contact shown on official website; not labeled as a submission destination",
+      "email": "talent@oazinc.com",
+      "phone": "416-860-1790",
+      "purpose": "general",
+      "source_ids": ["oaz-official-home-20261206"]
+    },
+    {
+      "id": "oaz-jason-thomas",
+      "organization_id": "oaz-toronto",
+      "name": "Jason Thomas",
+      "role": "Voice manager listed by ACTRA; official site publishes direct email and phone",
+      "email": "jason@oazinc.com",
+      "phone": "416-860-9933",
+      "purpose": "agency_staff",
+      "source_ids": ["oaz-official-home-20261206", "actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-gayle-abrams",
+      "organization_id": "oaz-toronto",
+      "name": "Gayle Abrams",
+      "role": "Talent manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-perry-zimel",
+      "organization_id": "oaz-toronto",
+      "name": "Perry Zimel",
+      "role": "Talent manager and literary manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-daniel-abrams",
+      "organization_id": "oaz-toronto",
+      "name": "Daniel Abrams",
+      "role": "Talent manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-nick-saites",
+      "organization_id": "oaz-toronto",
+      "name": "Nick Saites",
+      "role": "Talent manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-larissa-giroux",
+      "organization_id": "oaz-toronto",
+      "name": "Larissa Giroux",
+      "role": "Talent manager and literary manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-amy-parker",
+      "organization_id": "oaz-toronto",
+      "name": "Amy Parker",
+      "role": "Talent manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    },
+    {
+      "id": "oaz-stefan-morris-hogan",
+      "organization_id": "oaz-toronto",
+      "name": "Stefan Morris Hogan",
+      "role": "Literary manager listed by ACTRA Toronto",
+      "email": "",
+      "purpose": "agency_staff",
+      "source_ids": ["actra-directory-page2-recheck-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "oaz-talent-submission-route-unknown",
+      "organization_id": "oaz-toronto",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://oazinc.com/",
+      "email": "",
+      "requirements": "The official home page lists a general talent department email but does not state that it accepts unsolicited representation applications. No official submission procedure, photo/headshot requirements, image count, lighting/framing, resume/reel fields, formats or file-size limits were identified on the reviewed page. Keep the route unknown pending a direct official instruction.",
+      "source_ids": ["oaz-official-home-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "actra-full-directory-crosscheck-page2-page3-20261206",
+      "query": "ACTRA Toronto agent directory pages 2 and 3 compare organizations and GTA modeling representation records; Oscars Abrams Zimel official Toronto site submissions",
+      "scope": "Cross-check all ACTRA directory pages against the GTA representation ledger, identify missing in-scope agencies, verify current official identities/routes, and explicitly disposition background-only entries without conflating them with model/principal representation.",
+      "performed_at": "2026-12-06T14:24:00-05:00",
+      "result": "Pages 2 and 3 were inspected; the previously queued OAZ lead was missing from the ledger and is now added based on its official Toronto talent-management site and staff/category cross-check from ACTRA. The same pages confirm already-recorded modeling/hybrid agencies Minor Details, DWM Management and Applause Bickerton. ACTRA's 71-entry directory is not a complete universe; records remain subject to individual current-source verification. Y-H remains explicitly out of the target directory because ACTRA identifies it as background-only. Remaining official-source review work continues in the queue.",
+      "source_ids": ["oaz-official-home-20261206", "actra-directory-page2-recheck-20261206", "actra-directory-page3-recheck-20261206"]
+    }
+  ]
+}

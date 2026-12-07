@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-002-initial-batch-ledger",
+  "summary": "Add a completed-scope job for the actual initial research batch; all broader directory/search tasks remain unfinished.",
+  "jobs": [
+    {
+      "id": "batch-001-toronto-starter",
+      "kind": "research_batch",
+      "scope": "Initial Toronto starter batch",
+      "priority": 1,
+      "instruction": "Save the 15-organization starter batch, official-source observations, contact/route details, explicit review gaps, and applicant placeholders; validate and export. This scope does not mean comprehensive Toronto coverage."
+    }
+  ]
+}

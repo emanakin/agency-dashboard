@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-054-gta-model-route-census",
+  "summary": "Refined three GTA model/talent submission records and added Pickering's Movie Magic Talent Agency as an official-site lead. CaptivateX's public application asks for profile details but no photo upload; B&CO directs candidates to an external profile portal without exposing requirements. Applause Bickerton's contact form is general consultation contact, not a dedicated application. Movie Magic says it is accepting principal-roster talent but publishes no readable application instructions.",
+  "sources": [
+    {
+      "id": "captivatex-official-application-review-20261206",
+      "url": "https://captivatexmodel.com/",
+      "title": "CaptivateX official model application and agency overview",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:20:00-05:00",
+      "summary": "Current site says it is accepting new talent applications with no experience required, describes model management/representation for fashion and commercial work, and presents a form for name, email, phone, city/province, main interest, portfolio or Instagram URL, and about-you text. No photo upload, image count, lighting or file-size requirements are visible. Site gives info@captivatexmodel.com and 647-700-8693 and identifies Toronto/GTA, but no physical office or staff identities were found in the reviewed content; self-description is not independent validation."
+    },
+    {
+      "id": "bco-current-official-profile-guidelines-review-20261206",
+      "url": "https://www.bcotalent.com/",
+      "title": "B&CO Talent official roster/profile invitation and company description",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:20:00-05:00",
+      "summary": "Current official site calls B&CO a Toronto booking agency for actors, models and brand ambassadors and invites prospective talent to create a talent profile at app.bcotalent.com. The portal's public extraction exposes no form fields or photo requirements. Several portfolio sections on the current site contain placeholder text; retain a quality/freshness caveat and do not infer suitability or requirements."
+    },
+    {
+      "id": "applause-bickerton-current-contact-form-review-20261206",
+      "url": "https://www.bickertonmodels.ca/contact-us",
+      "title": "Applause Bickerton official contact form and agency location",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:20:00-05:00",
+      "summary": "Current official page gives 499 Main St S Suite 208, Brampton, phone 905-457-7571 and two public emails. Its general contact form asks name, phone, email and comment. The agency home says new faces may contact it to learn more or schedule a personal consultation, but no dedicated application process or photo requirements are published."
+    },
+    {
+      "id": "movie-magic-official-pickering-agency-20261206",
+      "url": "https://www.moviemagictalent.com/",
+      "title": "Movie Magic Talent Agency official site",
+      "source_type": "official",
+      "checked_at": "2026-12-06T15:20:00-05:00",
+      "summary": "Official page identifies Movie Magic Talent Agency Inc. as operating in Pickering, Ontario, describes representation for feature film, television, commercials and print ads, and says it is accepting new talent for its principal roster. The reviewed page exposes no application method, contact details, or applicant materials."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "captivatex",
+      "name": "CaptivateX Model & Creative Agency",
+      "kind": "agency",
+      "website": "https://captivatexmodel.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["captivatex-apply-20261206b", "captivatex-official-application-review-20261206"],
+      "notes": "Official site self-describes a Toronto model and creative agency for fashion/commercial work and says applications are open. Reviewed public page exposes no physical office or staff identities; independent corroboration and public photo requirements not established."
+    },
+    {
+      "id": "bco-talent",
+      "name": "B&CO Talent",
+      "kind": "agency",
+      "website": "https://www.bcotalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["bco-home-20261206", "bco-roster-20261206", "bco-current-official-profile-guidelines-review-20261206"],
+      "notes": "Official site describes a Toronto booking agency for actors, models and brand ambassadors and invites roster profiles. Current site has visible placeholder portfolio content, so review the current presentation and portal details before any later application review."
+    },
+    {
+      "id": "applause-bickerton",
+      "name": "Applause Bickerton Model and Talent",
+      "kind": "agency",
+      "website": "https://www.bickertonmodels.ca/",
+      "country": "CA",
+      "city": "Brampton",
+      "categories": ["commercial_modeling", "fashion", "film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["bickerton-home-20261206", "bickerton-contact-20261206", "applause-bickerton-current-contact-form-review-20261206"]
+    },
+    {
+      "id": "movie-magic-talent-agency",
+      "name": "Movie Magic Talent Agency Inc.",
+      "kind": "agency",
+      "website": "https://www.moviemagictalent.com/",
+      "country": "CA",
+      "city": "Pickering",
+      "categories": ["film_tv", "commercial_modeling"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["movie-magic-official-pickering-agency-20261206"],
+      "notes": "Official site says the agency represents actors for film, television, commercials and print ads and is accepting new talent to its principal roster. No submission route or requested materials verified; current identity/activity claims are based on its own site."
+    }
+  ],
+  "offices": [
+    {
+      "id": "movie-magic-pickering-office",
+      "organization_id": "movie-magic-talent-agency",
+      "city": "Pickering",
+      "province": "ON",
+      "country": "CA",
+      "source_ids": ["movie-magic-official-pickering-agency-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "captivatex-general-contact",
+      "organization_id": "captivatex",
+      "name": "CaptivateX general contact",
+      "role": "Published general email and phone; application route is the model form",
+      "email": "info@captivatexmodel.com",
+      "phone": "+1 647-700-8693",
+      "purpose": "general",
+      "source_ids": ["captivatex-official-application-review-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "captivatex-model-form",
+      "organization_id": "captivatex",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://captivatexmodel.com/",
+      "email": "",
+      "requirements": "Official site says it is accepting new talent applications and presents a visible form asking for full name, email, city/province and about-you (required), plus phone, main interest and portfolio or Instagram URL. The public form does not show an image upload field. No photo count, lighting, image size, file format, measurements, age, or eligibility requirements are stated on the reviewed page. The site lists info@captivatexmodel.com and 647-700-8693 as general contacts; these are not substituted for the form.",
+      "source_ids": ["captivatex-official-application-review-20261206"]
+    },
+    {
+      "id": "bco-join-roster",
+      "organization_id": "bco-talent",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://app.bcotalent.com/",
+      "email": "",
+      "requirements": "Official site invites aspiring talent to create a talent profile using the linked B&CO portal. Public extraction exposes no profile fields or submission/photo requirements. Verify the current portal instructions during a later batch review before preparing an application. The current marketing page contains placeholder portfolio text.",
+      "source_ids": ["bco-home-20261206", "bco-roster-20261206", "bco-current-official-profile-guidelines-review-20261206"]
+    },
+    {
+      "id": "applause-bickerton-consultation",
+      "organization_id": "applause-bickerton",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "unknown",
+      "url": "https://www.bickertonmodels.ca/contact-us",
+      "email": "",
+      "requirements": "Official site invites new faces to contact the agency to learn more or schedule a personal consultation. The visible general contact form requests name, phone, email and comment. It is not a dedicated application form, and no applicant photo or profile requirements are published.",
+      "source_ids": ["bickerton-home-20261206", "bickerton-contact-20261206", "applause-bickerton-current-contact-form-review-20261206"]
+    },
+    {
+      "id": "movie-magic-principal-roster-submission",
+      "organization_id": "movie-magic-talent-agency",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.moviemagictalent.com/",
+      "email": "",
+      "requirements": "The official home page says Movie Magic is accepting new talent for its principal roster and represents actors for film, TV, commercials and print ads. No submission form, email, contact information, photos, resume or other applicant requirements were visible on the reviewed page.",
+      "source_ids": ["movie-magic-official-pickering-agency-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "peel-york-halton-durham-official-search-20261206b",
+      "query": "modeling agency Brampton Mississauga official; Richmond Hill Markham Vaughan modeling agency talent models official submissions; Pickering Ajax Whitby Oshawa modeling talent agency; GTA modeling agencies",
+      "scope": "Identify current model/model-talent agencies in Peel, York, Durham and Halton; separate agency representation from studios, event casting, and training",
+      "performed_at": "2026-12-06T15:20:00-05:00",
+      "result": "Official sites surfaced Applause Bickerton (Brampton), CaptivateX (Toronto/GTA), B&CO Talent (Toronto), and Movie Magic (Pickering). Applause explicitly represents models but its form is general contact; CaptivateX presents a specific model application; B&CO routes talent to a profile portal with unreadable requirements; Movie Magic says new principal-roster talent is accepted but method is not exposed. Other search results included photography/open-casting pages and were not treated as representation agencies.",
+      "source_ids": ["applause-bickerton-current-contact-form-review-20261206", "captivatex-official-application-review-20261206", "bco-current-official-profile-guidelines-review-20261206", "movie-magic-official-pickering-agency-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-movie-magic-principal-roster-intake-20261206",
+      "kind": "verify",
+      "priority": 3,
+      "scope": "Movie Magic Talent Agency Pickering principal-roster intake details",
+      "instruction": "Review additional official public pages or official-linked public profiles for the actual Movie Magic Talent Agency principal-roster submission destination and requested materials. The official homepage says it is accepting talent but does not show an intake method. Do not contact, submit, or infer a route from general information."
+    },
+    {
+      "id": "census-peel-york-local-leads-20261206",
+      "kind": "verify",
+      "priority": 4,
+      "scope": "Resolve remaining Peel and York modeling agency directory leads",
+      "instruction": "Continue checking Mississauga, Brampton, Vaughan, Richmond Hill, Markham and nearby local model-agency candidates including 8th Wonder, OQ Models, Sama, True Colours, Moro and 3C's. Verify official representation and current identity where possible; separate training, fashion-event and promotional operations from representation. Record sources and unknown routes; no outreach."
+    }
+  ]
+}

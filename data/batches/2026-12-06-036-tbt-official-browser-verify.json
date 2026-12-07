@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-036-tbt-official-browser-verify",
+  "summary": "The alternate public browser opened TBT Management's official contact page and verified its current actor submission instructions directly. Restored the email route to open and replaced the earlier search-index-only evidence with a direct official-page observation. Photo framing and lighting remain unspecified.",
+  "sources": [
+    {
+      "id": "tbt-contact-official-browser-20261206",
+      "url": "https://tbtmanagement.ca/contact-tbt/",
+      "title": "TBT Management official contact page read in public browser",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:27:00-05:00",
+      "summary": "Direct public-browser inspection displays an Actor Submissions section. Applicants may submit a headshot, resume and demo reel to info@tbtmanagement.ca; demo reels must be links and photo files must be under 2 MB. The page says high submission volume means the agency cannot reply to everyone and will respond if interested. The site footer shows copyright 2014–2024. No framing, lighting, photo count or file format details are stated."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "tbt-management",
+      "name": "TBT Management",
+      "kind": "agency",
+      "website": "https://tbtmanagement.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["tbt-official-contact-20261206", "tbt-official-scope-20261206", "actra-directory-reconcile-20261206b", "tbt-contact-official-browser-20261206"],
+      "notes": "Official site describes film, TV, commercials, video games and voice actor representation and currently publishes an actor submission route. ACTRA Toronto lists TBT and principal Josh Kimmel, but the official contact page displays Montreal-area phone (514) 270-0655 and does not establish a Toronto street address; Toronto locality comes from ACTRA's directory/listing and should not be treated as a verified physical office."
+    }
+  ],
+  "contacts": [
+    {
+      "id": "tbt-submissions-general",
+      "organization_id": "tbt-management",
+      "name": "TBT Management actor submissions",
+      "role": "Official page explicitly directs actor submissions to this email",
+      "email": "info@tbtmanagement.ca",
+      "phone": "514-270-0655",
+      "purpose": "submissions",
+      "source_ids": ["tbt-contact-official-browser-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "tbt-actor-email",
+      "organization_id": "tbt-management",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://tbtmanagement.ca/contact-tbt/",
+      "email": "info@tbtmanagement.ca",
+      "requirements": "Official Actor Submissions instructions request a headshot, resume and demo reel. Send demo reels as links only; photo files must be under 2 MB. The agency says it receives high submission volume, cannot reply to everyone and will respond only if potentially interested. No required photo count, framing, lighting, file format or additional profile fields are stated. Toronto street address is not established by this contact page.",
+      "source_ids": ["tbt-contact-official-browser-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "tbt-official-page-browser-verification-20261206",
+      "query": "Open TBT Management contact page in regular public browser after web reader access error",
+      "scope": "Directly verify TBT Management's official actor submission email, materials, photo-size rules and route freshness. Do not submit or contact.",
+      "performed_at": "2026-12-06T14:27:00-05:00",
+      "result": "The official Contact Us page loaded in Opera. It confirms actor submissions to info@tbtmanagement.ca with headshot, resume and demo reel; demo must be a link, photos under 2 MB, and replies are selective. Photo count, framing, lighting and format remain unspecified. The route is restored to open based on directly observed current page text.",
+      "source_ids": ["tbt-contact-official-browser-20261206"]
+    }
+  ]
+}

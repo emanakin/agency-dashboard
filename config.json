@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "timezone": "America/Toronto",
+  "country": "CA",
+  "pilot_areas": ["Toronto", "Durham", "Halton", "Peel", "York"],
+  "research_families": ["fashion", "commercial_modeling", "film_tv", "talent_manager"],
+  "refresh_mode": "on_demand",
+  "max_jobs_per_batch": 5,
+  "max_external_pages_per_batch": 20,
+  "checkpoint_after_records": 5,
+  "max_fetch_attempts": 3,
+  "lease_minutes": 45,
+  "saturation_passes": 2,
+  "saturation_new_fraction": 0.05,
+  "new_paid_services_allowed": false,
+  "application_automation_enabled": false
+}

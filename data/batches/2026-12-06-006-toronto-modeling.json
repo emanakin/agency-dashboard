@@ -1,0 +1,35 @@
+{
+  "schema_version":1,
+  "batch_id":"2026-12-06-006-toronto-modeling",
+  "summary":"Verified official Toronto model agency/scout pages for Massardo, Vogue Models & Talent, and Peggi LePage. Captured current activity and submission details where public.",
+  "sources":[
+    {"id":"massardo-home-20261206","url":"https://www.massardomodelmanagement.com/","title":"Massardo Model Management official site","source_type":"official","checked_at":"2026-12-06T13:50:00-05:00","summary":"Official modeling management site has current editorial, campaign and show posts through December 2026. Site represents working models and has distinct latest/work sections. Specific new-model submission instructions were not located in the inspected homepage."},
+    {"id":"vmtm-get-started-20261206","url":"https://vmtm.com/get-started/","title":"Vogue Models & Talent Get Started","source_type":"official","checked_at":"2026-12-06T13:50:00-05:00","summary":"Official form asks first/last name, email, optional phone, country/city, interest (modeling/acting/voice), Instagram, height, age/DOB, prior representation and agency, about yourself, how heard. No photo upload slot/instructions visible. Toronto and Hamilton emails/phones are published separately."},
+    {"id":"vmtm-about-20261206","url":"https://vmtm.com/about/","title":"Vogue Models & Talent About","source_type":"official","checked_at":"2026-12-06T13:50:00-05:00","summary":"Official agency describes 400+ talent for print/editorial, advertising, commercials, film, promotions and related work; owner Sandra Krueger and manager Mike Gravina listed; Toronto and Hamilton offices."},
+    {"id":"peggi-about-20261206","url":"https://peggilepage.com/about/","title":"Peggi LePage About","source_type":"official","checked_at":"2026-12-06T13:50:00-05:00","summary":"Official site describes Peggi as a Toronto model scout who guides new faces and seasoned models, placing talent with Toronto and international agencies. No public apply form or submission instructions located."},
+    {"id":"peggi-contact-20261206","url":"https://peggilepage.com/","title":"Peggi LePage website","source_type":"official","checked_at":"2026-12-06T13:50:00-05:00","summary":"Official site is live and presents a model-search field; an application route or public email/contact details were not exposed in accessible page text."}
+  ],
+  "organizations":[
+    {"id":"massardo-model-management","name":"Massardo Model Management","kind":"agency","website":"https://www.massardomodelmanagement.com/","country":"CA","city":"Toronto","categories":["fashion","commercial_modeling"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["massardo-home-20261206"]},
+    {"id":"vogue-models-talent","name":"Vogue Models & Talent Management","kind":"agency","website":"https://vmtm.com/","country":"CA","city":"Toronto","categories":["fashion","commercial_modeling","film_tv"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["vmtm-get-started-20261206","vmtm-about-20261206"]},
+    {"id":"peggi-lepage","name":"Peggi LePage Model Scouting","kind":"talent_manager","website":"https://peggilepage.com/","country":"CA","city":"Toronto","categories":["fashion"],"verification_status":"official_verified","activity_status":"official_site_present","source_ids":["peggi-about-20261206","peggi-contact-20261206"]}
+  ],
+  "offices":[
+    {"id":"massardo-toronto","organization_id":"massardo-model-management","city":"Toronto","country":"CA","source_ids":["massardo-home-20261206"]},
+    {"id":"vmtm-toronto","organization_id":"vogue-models-talent","city":"Toronto","country":"CA","source_ids":["vmtm-get-started-20261206"]},
+    {"id":"vmtm-hamilton","organization_id":"vogue-models-talent","city":"Hamilton","country":"CA","source_ids":["vmtm-get-started-20261206"]},
+    {"id":"peggi-toronto","organization_id":"peggi-lepage","city":"Toronto","country":"CA","source_ids":["peggi-about-20261206"]}
+  ],
+  "contacts":[
+    {"id":"vmtm-toronto-contact","organization_id":"vogue-models-talent","name":"","role":"Toronto office","email":"toronto@vmtm.com","purpose":"general","source_ids":["vmtm-get-started-20261206"]},
+    {"id":"vmtm-hamilton-contact","organization_id":"vogue-models-talent","name":"","role":"Hamilton office","email":"hamilton@vmtm.com","purpose":"general","source_ids":["vmtm-get-started-20261206"]}
+  ],
+  "routes":[
+    {"id":"vmtm-get-started-form","organization_id":"vogue-models-talent","category":"commercial_modeling","channel":"form","status":"open","url":"https://vmtm.com/get-started/","email":"","requirements":"Form fields: name, email, optional phone, country/city, interest, Instagram, height, age/DOB, previous representation, personal introduction, referral source. No photo upload visible in inspected form. Toronto page lists toronto@vmtm.com; email not separately specified as the route.","source_ids":["vmtm-get-started-20261206"]},
+    {"id":"massardo-newface-route","organization_id":"massardo-model-management","category":"fashion","channel":"unknown","status":"unknown","url":"https://www.massardomodelmanagement.com/","email":"","requirements":"Official site active; submission/application instructions not found in reviewed page. Do not infer email or use booking route.","source_ids":["massardo-home-20261206"]},
+    {"id":"peggi-newface-route","organization_id":"peggi-lepage","category":"fashion","channel":"unknown","status":"unknown","url":"https://peggilepage.com/about/","email":"","requirements":"Model scout/mother agent verified; public application/contact route not located. Do not infer a submission address.","source_ids":["peggi-about-20261206","peggi-contact-20261206"]}
+  ],
+  "jobs":[
+    {"id":"verify-toronto-model-scouts-remaining-20261206","kind":"verify","scope":"Toronto model agencies and mother agents: Massardo, Peggi LePage, Chantale Nadeau, Vogue, Lang, Elmer Olsen, Ford, Plutino, Models Board","instruction":"Continue official-page review. Verify open/closed status and direct applicant route for each; distinguish agencies from mother agents, placement firms and scouts. Research male/commercial divisions and exact photo guidance where published. Preserve unavailable destinations as unknown.","priority":5}
+  ]
+}

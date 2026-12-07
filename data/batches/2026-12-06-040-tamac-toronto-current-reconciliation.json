@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-040-tamac-toronto-current-reconciliation",
+  "summary": "Reopened and reviewed the live TAMAC Toronto members directory after prior web extraction failures. Reconciled its current Toronto-area agency identities against the ledger: all in-scope Toronto firms are now present, including The Arthur Agency, previously present under the canonical arthur-agency-toronto ID. Members located outside the GTA remain clearly distinguished; the page is a discovery/cross-check source, not agency endorsement. Detailed public-staff reconciliation remains future work.",
+  "sources": [
+    {"id":"tamac-toronto-directory-refresh-20261206","url":"https://tamac.ca/toronto/","title":"TAMAC Toronto member directory, current extraction","source_type":"industry_directory","checked_at":"2026-12-06T14:33:00-05:00","summary":"Current Toronto-area listing shows member agency identities, office addresses, category tags and some named staff/contact details. Cross-check found in-scope Toronto agencies already present in the project ledger, including The Arthur Agency. Some entries are outside the GTA (for example Waterloo, Cobourg and Wasaga Beach). TAMAC disclaims warranties on accuracy/completeness and membership does not independently verify agency quality or applicant route. Staff-by-staff matching and official submission checks remain incomplete."}
+  ],
+  "searches": [
+    {"id":"tamac-toronto-live-crosscheck-20261206","query":"TAMAC Toronto member directory full current listing; compare Toronto/GTA agencies and public staff against current master ledger","scope":"Reopen the official TAMAC Toronto directory, reconcile in-scope member identities with the project ledger, and distinguish outside-GTA members. Do not infer application routes from directory contacts.","performed_at":"2026-12-06T14:33:00-05:00","result":"The live page is readable. No additional in-scope Toronto agency identity was found missing during this pass; The Arthur Agency was already in the ledger and is now refreshed as a canonical agency record. Outlying members remain separate. This resolves a directory-access blocker, but named-staff-by-staff reconciliation and current official route checks are not complete.","source_ids":["tamac-toronto-directory-refresh-20261206"]}
+  ]
+}

@@ -1,0 +1,18 @@
+Continue Canadian agency research in C:\Users\19053\Pictures\headshot-portfolio\agency-research.
+Read START_HERE.md, AGENTS.md, docs/RESEARCH_POLICY.md, and state/HANDOFF.md. Run the ledger status command.
+
+Use the existing queue and stable IDs. Work at most five queued jobs and twenty external pages in this batch.
+Choose a unique owner name and claim one task at a time. Research public official sources using available tools.
+Write new evidence to a new immutable JSON batch, ingest it, validate, and checkpoint/export after at most five
+reviewed organizations or sooner. Finish only tasks whose exact scope is completed. Release remaining leases
+and record an exact next action before stopping or when allowance/context is nearly exhausted.
+
+Toronto/GTA is first: fashion/commercial modeling, film/TV acting, public agency staff, and independent talent
+managers. Distinguish general business contact from a verified application route. Preserve contradictions,
+blocked pages, and unknowns. Do not infer applicant facts from photos. Existing applicants have no approved profile.
+
+Research only. Do not contact agencies, create external drafts, enter applicant data, upload files, submit forms,
+start recurring tasks, or add paid services. Use the current model/tools unless the user directs otherwise.
+If a required tool is unavailable, checkpoint the limitation instead of inventing evidence or declaring the task done.
+
+End by reporting actual record changes, coverage, blockers, and the saved handoff/export paths.

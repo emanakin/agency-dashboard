@@ -1,0 +1,61 @@
+# Applicant intake, measurements, photographs, packages, receipts, and dashboard state.
+# This folder stays on the local machine and must not be pushed.
+private/
+
+# Secrets and local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+service-account*.json
+**/cookies.json
+**/*storage-state*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# SQLite sidecars and writer locks. The research database itself is tracked.
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-journal
+state/.writer.lock
+**/.server.lock
+
+# Generated spreadsheet preview images
+outputs/*/previews/
+
+# Browser and test artifacts that can capture session or form data
+playwright-report/
+test-results/
+.playwright/
+blob-report/
+browser-data/
+user-data/
+
+# Logs
+*.log
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea/
+*.swp
+*.swo
+~$*

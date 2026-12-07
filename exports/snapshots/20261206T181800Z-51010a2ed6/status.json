@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T18:18:00+00:00",
+  "counts": {
+    "sources": 39,
+    "organizations": 25,
+    "offices": 14,
+    "contacts": 46,
+    "routes": 27,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 7
+  },
+  "organization_verification": {
+    "official_verified": 23,
+    "needs_review": 2
+  },
+  "route_status": {
+    "unknown": 4,
+    "open": 23
+  },
+  "route_channels": {
+    "email": 12,
+    "form": 14,
+    "unknown": 1
+  },
+  "batches": 3,
+  "jobs": {
+    "blocked": 2,
+    "done": 1,
+    "pending": 33
+  },
+  "next_jobs": [
+    {
+      "id": "review-ambition-destination",
+      "kind": "verify",
+      "scope": "Ambition Talent",
+      "status": "pending",
+      "instruction": "Open the official contact page in a browser and compare visible email with mailto target. Resolve or keep unknown; never contact agency to test."
+    },
+    {
+      "id": "review-model-agencies-photo-specs",
+      "kind": "verify",
+      "scope": "Toronto model agencies: AMTI, Ciotti, CaptivateX, Orange, ICON and existing entries",
+      "status": "pending",
+      "instruction": "Inspect every visible form field, downstream step labels and official photo instructions without entering applicant data. Record exact required stats, sizes, photo count, lighting, clothing, crop and route. Verify duplicate/overlapping records before merging."
+    },
+    {
+      "id": "review-acting-agencies-gta",
+      "kind": "verify",
+      "scope": "Toronto/GTA acting agents and talent managers",
+      "status": "pending",
+      "instruction": "Continue all existing ACTRA/TAMAC directory pages and cross-check nominations with official sites. Verify submissions, union/non-union scope, staff, headshot/reel/resume needs and direct contact destinations. Include more agencies discovered in the 2026-12-06 third batch."
+    },
+    {
+      "id": "review-campbell-current",
+      "kind": "verify",
+      "scope": "Campbell Model Agency",
+      "status": "pending",
+      "instruction": "Check current official operation, stale COVID notice, male-division restriction, and exposed conditional form markup. No applicant entry."
+    },
+    {
+      "id": "search-gta-agencies-saturation",
+      "kind": "discovery",
+      "scope": "GTA agency coverage saturation across Toronto, Peel, York, Durham and Halton",
+      "status": "pending",
+      "instruction": "Run remaining category/location queries, inspect official candidate sites, deduplicate and document exclusions. Continue until configured search saturation criteria are met; do not call the GTA comprehensive before then."
+    },
+    {
+      "id": "talenthouse-embedded-form",
+      "kind": "verify",
+      "scope": "The Talent House",
+      "status": "pending",
+      "instruction": "Inspect Canadian actor route and embedded form publicly without entering applicant data; record exact required fields and canonical form link if visible."
+    },
+    {
+      "id": "actra-page-1",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 1",
+      "status": "pending",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection."
+    },
+    {
+      "id": "actra-page-2",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 2",
+      "status": "pending",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/?pagenum=2. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    },
+    {
+      "id": "tamac-toronto",
+      "scope": "TAMAC Toronto",
+      "result": "Official Toronto member page failed on repeated web-tool opens. No members have been extracted or marked reviewed; try a public browser path before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

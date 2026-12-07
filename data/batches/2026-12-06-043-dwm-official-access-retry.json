@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-043-dwm-official-access-retry",
+  "summary": "Retried DWM Management's official domain through secure and legacy public-browser URLs and web extraction. The site remains inaccessible, and a focused search did not identify a verified agency-controlled social page. Third-party/industry-directory evidence still lists a Toronto Etobicoke office, Oronde Grier, and commercial/model categories, but this is not current official confirmation. No contact was made; organization remains needs_review and route unknown.",
+  "sources": [
+    {
+      "id": "dwm-official-access-retry-20261206",
+      "url": "https://dwmmanagement.com/",
+      "title": "DWM Management official domain access retry",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:43:00-05:00",
+      "summary": "The official DWM domain could not be read. A public browser attempt to the HTTPS root returned an SSL protocol/cipher error; the legacy HTTP about page was blocked by the browser, and the web reader also reported the official root and legacy page inaccessible. A focused search for an official DWM social profile did not surface a verifiable agency-controlled account. No current official page content or submission instructions were observed."
+    }
+  ],
+  "searches": [
+    {
+      "id": "dwm-official-access-retry-search-20261206",
+      "query": "DWM Management Toronto Oronde Grier official website and verified agency social profile",
+      "scope": "Retry access to the official Toronto model and commercial talent agency pages through an alternate public browser and locate only agency-controlled public profiles.",
+      "performed_at": "2026-12-06T14:43:00-05:00",
+      "result": "Official root, legacy about page and public-browser navigation were inaccessible. Search results repeated directory and third-party descriptions but no verified current agency-owned source. Preserve identity/model scope as needs_review, route unknown, and the browser blocker; do not infer that a directory email is a route.",
+      "source_ids": ["dwm-official-access-retry-20261206"]
+    }
+  ]
+}

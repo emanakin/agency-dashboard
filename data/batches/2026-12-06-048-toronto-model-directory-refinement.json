@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-048-toronto-model-directory-refinement",
+  "summary": "A current Toronto agents directory and focused modeling-agency search surfaced RE/TUNE Modeling and Human Models as additional Toronto-market leads. RE/TUNE's own pages identify a Toronto-based model agency and publish its founder/model manager contacts, but its agency-intake route and current activity need review. Human Models' official site offers a model form with explicit photo and profile requirements and lists Toronto among its markets, but no Toronto office address was established; it is retained as a regional-serving lead with a local-presence caveat. The broader Milne/EIC cross-check largely maps to existing records and is recorded as a discovery reconciliation, not proof of completeness or endorsement. No contact, form entry, or submission occurred.",
+  "sources": [
+    {
+      "id": "milne-toronto-agents-directory-crosscheck-20261206",
+      "url": "https://milnestudio.ca/agents-managers/",
+      "title": "Milne Studio Toronto Agents & Managers directory cross-check",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:58:00+00:00",
+      "summary": "A live Toronto agents/managers page lists EIC agency signatories, staff, broad representation lanes, emails and website links. Its rows were cross-matched against the current master list; most mapped to existing organizations. It is a discovery/cross-check directory, not official evidence for every row or a guarantee of current activity."
+    },
+    {
+      "id": "eic-signatory-disclaimer-aab-profile-20261206",
+      "url": "https://eictalentagents.ca/signatories/entry/7/",
+      "title": "EIC signatory profile and directory disclaimer",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:58:00+00:00",
+      "summary": "The EIC signatory profile identifies AAB Talent's Toronto address and representation lanes. The EIC explicitly describes signatory status as voluntary, says it does not endorse, recommend, certify or regulate agencies, and provides its list as-is."
+    },
+    {
+      "id": "retune-about-official-20261206",
+      "url": "https://retune.ca/m_about/",
+      "title": "RE/TUNE Modeling official about page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "The page describes RE/TUNE as Toronto-based and says it represents women, men, children and teens for model work, alongside scouting and model training. The page footer carries a 2016 copyright, so recent operation and submission availability still need review."
+    },
+    {
+      "id": "retune-contact-official-20261206",
+      "url": "https://retune.ca/m_about/contact.html",
+      "title": "RE/TUNE Modeling official contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "The public page names founder Mona Liu and model manager Christine Wang, publishes their work emails, a general info address and a Toronto phone contact. It does not state that any email or general contact form is a model application route."
+    },
+    {
+      "id": "retune-institute-official-about-20261206",
+      "url": "https://en.retunemodelingcloud.com/%E5%85%B3%E4%BA%8E%E6%88%91%E4%BB%AC",
+      "title": "RE/TUNE official institute page describing agency division",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "The linked RE/TUNE institute page says the organization is headquartered in Toronto, identifies an Agency division, states that models are signed with RE/TUNE Modeling Agency, and lists a Toronto address at 155 Consumers Road. These are self-published claims; the page does not explain new-model intake."
+    },
+    {
+      "id": "human-models-about-official-20261206",
+      "url": "https://www.humanmodels.com/about",
+      "title": "Human Models official about page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "The agency describes itself as operating in the United States and Canada and names Toronto among markets in which it works. The page does not establish a Toronto office or physical address; the local-presence classification remains a review item."
+    },
+    {
+      "id": "human-models-intake-official-20261206",
+      "url": "https://www.humanmodels.com/i-want-to-model",
+      "title": "Human Models official model application page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "The page asks applicants to use clear, well-lit photos and attach one headshot plus one full-body photo in swim or athletic wear; it says phone photos are acceptable and provides stated general height ranges. The form asks for contact details, date of birth, Instagram, sports, gender, height, body measurements, clothing/suit sizes, shoe size, hair and eye colour, and two required image uploads. The form was inspected only; no applicant information was entered."
+    },
+    {
+      "id": "human-models-toronto-booking-official-20261206",
+      "url": "https://www.humanmodels.com/request-a-package",
+      "title": "Human Models official booking package request page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "Search indexing of the official booking page publishes a Toronto-specific booking inbox. It is a client booking contact, not a model submission address."
+    },
+    {
+      "id": "retune-agency-discovery-search-20261206",
+      "url": "https://www.google.com/search?q=site%3Aretune.ca+model+submission+Toronto",
+      "title": "RE/TUNE agency identity and intake discovery search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "Focused search located RE/TUNE's official about and contact pages plus a linked official institute page. Search results were used only to find pages that were then opened directly."
+    },
+    {
+      "id": "human-models-toronto-market-search-20261206",
+      "url": "https://www.google.com/search?q=site%3Ahumanmodels.com+Toronto+model+agency+submissions",
+      "title": "Human Models Toronto market and application discovery search",
+      "source_type": "search",
+      "checked_at": "2026-12-06T19:59:00+00:00",
+      "summary": "Focused search located Human Models' official about, Toronto booking, and model application pages; factual requirements were confirmed from the opened official pages."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "retune-modeling-toronto",
+      "name": "RE/TUNE Modeling",
+      "kind": "agency",
+      "website": "https://retune.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": ["retune-about-official-20261206", "retune-contact-official-20261206", "retune-institute-official-about-20261206"],
+      "notes": "Official pages self-identify a Toronto modeling-agency division and model representation, and list founder Mona Liu and model manager Christine Wang. The main site's about/contact pages display a 2016 copyright and no explicit new-model submission instructions; verify recent agency activity and intake before any later application."
+    },
+    {
+      "id": "human-models-toronto-market-lead",
+      "name": "Human Models",
+      "kind": "agency",
+      "website": "https://www.humanmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": ["human-models-about-official-20261206", "human-models-intake-official-20261206", "human-models-toronto-booking-official-20261206"],
+      "notes": "The official website describes a US/Canada modeling agency, includes Toronto among its markets and exposes a Toronto-specific client booking email. No Toronto physical office was verified; this record is retained as a Toronto-serving regional lead pending local-office confirmation."
+    }
+  ],
+  "offices": [
+    {
+      "id": "retune-modeling-toronto-office",
+      "organization_id": "retune-modeling-toronto",
+      "label": "Toronto headquarters stated on linked official institute page",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "source_ids": ["retune-institute-official-about-20261206"]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "retune-mona-liu-founder",
+      "organization_id": "retune-modeling-toronto",
+      "name": "Mona Liu",
+      "role": "Founder",
+      "email": "mona@retune.ca",
+      "purpose": "agency_staff",
+      "source_ids": ["retune-contact-official-20261206"]
+    },
+    {
+      "id": "retune-christine-wang-model-manager",
+      "organization_id": "retune-modeling-toronto",
+      "name": "Christine Wang",
+      "role": "Model Manager",
+      "email": "christine.w@retune.ca",
+      "purpose": "agency_staff",
+      "source_ids": ["retune-contact-official-20261206"]
+    },
+    {
+      "id": "retune-info-general",
+      "organization_id": "retune-modeling-toronto",
+      "name": "RE/TUNE general contact",
+      "role": "General contact",
+      "email": "info@retune.ca",
+      "purpose": "general",
+      "source_ids": ["retune-contact-official-20261206"]
+    },
+    {
+      "id": "human-models-toronto-booking-contact",
+      "organization_id": "human-models-toronto-market-lead",
+      "name": "Toronto booking contact",
+      "role": "Toronto booking inbox",
+      "email": "toronto@humanmodels.com",
+      "purpose": "booking",
+      "source_ids": ["human-models-toronto-booking-official-20261206"]
+    }
+  ],
+  "routes": [
+    {
+      "id": "retune-models-submission-unknown",
+      "organization_id": "retune-modeling-toronto",
+      "category": "commercial_modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://retune.ca/m_about/contact.html",
+      "email": "",
+      "requirements": "Public page lists a founder, model manager and general contact but does not explicitly say how prospective models should apply. General contacts are not treated as an application route. Verify current agency activity and published intake before use.",
+      "source_ids": ["retune-contact-official-20261206", "retune-institute-official-about-20261206"]
+    },
+    {
+      "id": "human-models-model-application",
+      "organization_id": "human-models-toronto-market-lead",
+      "category": "commercial_modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.humanmodels.com/i-want-to-model",
+      "email": "",
+      "requirements": "Official page requests one headshot and one full-body photo in swim or athletic wear; photos must be clear and well lit but need not be professional, and phone photos are accepted. Published general height ranges: women 5 ft 7 in–6 ft; men 5 ft 11 in–6 ft 3 in. The form requires name, email, phone, address, city, state, date of birth, Instagram, sports proficiency, how the applicant heard about the agency, gender selection, height, waist, bust, hips, dress size, chest, collar, inseam, suit, sleeve, shoe size, hair colour, eye colour, headshot and body-shot uploads. It says no response within two business days means the agency is not interested. Toronto service is claimed, but no local office was verified. Form not entered or submitted.",
+      "source_ids": ["human-models-intake-official-20261206", "human-models-about-official-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "toronto-model-agency-directory-reconcile-20261206",
+      "query": "Reconcile the Milne Studio Toronto Agents & Managers directory and its EIC signatory cross-links against the current Toronto/GTA master list; retain only missing in-scope agencies or managers and keep out-of-scope/background-only lanes distinct.",
+      "scope": "Toronto/GTA agency census cross-check; identity discovery only, not completeness or endorsement.",
+      "performed_at": "2026-12-06T19:58:00+00:00",
+      "result": "The directory's Toronto performer/model agency rows were largely already represented. This pass added RE/TUNE Modeling and Human Models as new records; RE/TUNE's recent intake/activity and Human Models' Toronto physical office remain unresolved. EIC itself states signatory status is voluntary and is not an endorsement, recommendation, certification or regulation.",
+      "source_ids": ["milne-toronto-agents-directory-crosscheck-20261206", "eic-signatory-disclaimer-aab-profile-20261206"]
+    },
+    {
+      "id": "toronto-model-agency-search-round-20261206-2",
+      "query": "Search Toronto fashion and commercial modeling agencies and current Toronto-market model application pages; compare every plausible agency identity with the current ledger before adding it.",
+      "scope": "Toronto model-agency discovery and first-party submission requirements.",
+      "performed_at": "2026-12-06T19:59:00+00:00",
+      "result": "Opened official RE/TUNE and Human Models pages. RE/TUNE is a newly identified Toronto model-agency lead with no explicit public application instructions; Human Models is a Toronto-serving regional agency with a live model form but no physical Toronto office verified.",
+      "source_ids": ["retune-agency-discovery-search-20261206", "human-models-toronto-market-search-20261206", "retune-about-official-20261206", "human-models-about-official-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "verify-retune-recent-agency-activity-and-model-intake",
+      "kind": "verify",
+      "scope": "RE/TUNE Modeling recent Toronto agency activity and new-model submission instructions",
+      "instruction": "Review current official RE/TUNE roster/news/social links and the agency division's public intake. The main site shows old 2016 copyright text; linked institute content claims an agency division and Toronto base. Verify current model representation and any explicit application route. Do not contact or submit."
+    },
+    {
+      "id": "verify-human-models-toronto-office-and-intake-region",
+      "kind": "verify",
+      "scope": "Human Models Toronto office/service area and Canadian model application suitability",
+      "instruction": "Verify through official company pages whether Human Models has a current Toronto office or serves Toronto only as a market, and whether the published US-oriented model form accepts Canadian addresses/provinces. Preserve the route and local-presence caveat if the site remains ambiguous. Do not enter or submit applicant data and do not infer Canadian eligibility."
+    }
+  ]
+}

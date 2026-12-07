@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-047-elite-model-look-entity-review",
+  "summary": "A Toronto model-agency directory search surfaced a separate site calling itself Elite Model Look Canada. Its current site claims Toronto model representation and publishes a contact form with basic submission instructions, but its relationship to Elite Model Management Toronto and the authenticity/current operation of the separate entity are unresolved. Added as a separate needs_review discovery lead with an unknown route because the visible contact form has no photo attachment field. No form was filled or sent.",
+  "sources": [
+    {
+      "id": "elite-model-look-canada-official-services-20261206",
+      "url": "https://www.elitemodellookcanada.biz/our-services.php",
+      "title": "Elite Model Look Canada claimed Toronto model management services",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:55:00+00:00",
+      "summary": "The site describes model discovery/scouting, development, portfolio services and agency representation, says operations are in Toronto and accepts digital submissions through its contact form. This is a self-published claim; relationship to similarly named Elite Model Management and current organizational identity have not been independently established."
+    },
+    {
+      "id": "elite-model-look-canada-official-contact-20261206",
+      "url": "https://www.elitemodellookcanada.biz/contact.php",
+      "title": "Elite Model Look Canada claimed model application instructions and contact form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:55:00+00:00",
+      "summary": "The page says roster applicants should include 3–5 recent photos (professional shots not required), height, measurements and a brief experience note. Visible form fields are first name, last name, email, optional phone, inquiry type and message; no photo upload field is visible in the extracted form. It publishes a Toronto address and phone, but these claims and the separate entity's status remain unverified."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "elite-model-look-canada-toronto-lead",
+      "name": "Elite Model Look Canada",
+      "kind": "agency",
+      "website": "https://www.elitemodellookcanada.biz/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": ["elite-model-look-canada-official-services-20261206", "elite-model-look-canada-official-contact-20261206"],
+      "notes": "Separate self-published Toronto modeling-agency lead. The site claims representation and model applications, but its identity, current operation and relationship (if any) to Elite Model Management Toronto are unresolved. Do not treat this record as proof of affiliation or legitimacy."
+    }
+  ],
+  "offices": [
+    {"id":"elite-model-look-canada-toronto-office-claim","organization_id":"elite-model-look-canada-toronto-lead","label":"Toronto address stated on website; not independently verified","city":"Toronto","province":"ON","country":"CA","source_ids":["elite-model-look-canada-official-contact-20261206"]}
+  ],
+  "routes": [
+    {"id":"elite-model-look-canada-model-route-unclear","organization_id":"elite-model-look-canada-toronto-lead","category":"commercial_modeling","channel":"form","status":"unknown","url":"https://www.elitemodellookcanada.biz/contact.php","email":"","requirements":"The page states to include 3–5 recent photos (no professional shots required), height, measurements and a brief experience note. Visible fields are first/last name, email, optional phone, inquiry type and message; no photo-attachment field was visible, so a complete submission route is not established. Entity identity and relationship to Elite Model Management Toronto are unresolved. Do not enter applicant data.","source_ids":["elite-model-look-canada-official-services-20261206", "elite-model-look-canada-official-contact-20261206"]}
+  ],
+  "searches": [
+    {"id":"elite-model-look-canada-entity-disambiguation-20261206","query":"Check whether Elite Model Look Canada at elitemodellookcanada.biz is an independent Toronto modeling agency, affiliated with Elite Model Management Toronto, or an unverified lookalike entity; inspect its claimed model intake without entering data.","scope":"Toronto model-agency identity and intake disambiguation.","performed_at":"2026-12-06T19:55:00+00:00","result":"Current site claims Toronto model representation and accepts applications, but identity/affiliation not independently established. Its visible form has no photo upload field although the instructions request 3–5 photos, so the applicant route stays unknown pending clarification of how files are accepted.","source_ids":["elite-model-look-canada-official-services-20261206", "elite-model-look-canada-official-contact-20261206"]}
+  ],
+  "jobs": [
+    {"id":"resolve-elite-model-look-canada-identity-route","kind":"verify","scope":"Resolve Elite Model Look Canada identity, relation to Elite Models Toronto, and whether its model contact form can accept requested photos","instruction":"Use authoritative official-company records and agency-controlled public pages to determine whether Elite Model Look Canada is a distinct current Toronto model agency or an unrelated/unverified site. Confirm any relationship to Elite Model Management Toronto only with direct evidence. Inspect public contact form structure without entering data to see whether it accepts requested photo attachments or links. Keep the record needs_review and route unknown unless evidence resolves the questions; no contacting or submitting."}
+  ]
+}

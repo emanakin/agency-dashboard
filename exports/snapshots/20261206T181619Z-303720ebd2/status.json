@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T18:16:19+00:00",
+  "counts": {
+    "sources": 29,
+    "organizations": 15,
+    "offices": 14,
+    "contacts": 46,
+    "routes": 15,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 7
+  },
+  "organization_verification": {
+    "official_verified": 13,
+    "needs_review": 2
+  },
+  "route_status": {
+    "unknown": 3,
+    "open": 12
+  },
+  "route_channels": {
+    "email": 6,
+    "form": 8,
+    "unknown": 1
+  },
+  "batches": 2,
+  "jobs": {
+    "blocked": 2,
+    "done": 1,
+    "pending": 30
+  },
+  "next_jobs": [
+    {
+      "id": "review-ambition-destination",
+      "kind": "verify",
+      "scope": "Ambition Talent",
+      "status": "pending",
+      "instruction": "Open the official contact page in a browser and compare visible email with mailto target. Resolve or keep unknown; never contact agency to test."
+    },
+    {
+      "id": "review-campbell-current",
+      "kind": "verify",
+      "scope": "Campbell Model Agency",
+      "status": "pending",
+      "instruction": "Check current official operation, stale COVID notice, male-division restriction, and exposed conditional form markup. No applicant entry."
+    },
+    {
+      "id": "talenthouse-embedded-form",
+      "kind": "verify",
+      "scope": "The Talent House",
+      "status": "pending",
+      "instruction": "Inspect Canadian actor route and embedded form publicly without entering applicant data; record exact required fields and canonical form link if visible."
+    },
+    {
+      "id": "actra-page-1",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 1",
+      "status": "pending",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection."
+    },
+    {
+      "id": "actra-page-2",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 2",
+      "status": "pending",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/?pagenum=2. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection."
+    },
+    {
+      "id": "actra-page-3",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 3",
+      "status": "pending",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/?pagenum=3. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection."
+    },
+    {
+      "id": "initial-batch-review",
+      "kind": "review",
+      "scope": "Initial Toronto batch",
+      "status": "pending",
+      "instruction": "Reconcile source/organization/contact/route claims in batch 2026-12-06-001-toronto; inspect uncertain records and avoid treating all routes as application-ready."
+    },
+    {
+      "id": "search-toronto-commercial_modeling",
+      "kind": "discovery",
+      "scope": "Toronto / commercial_modeling",
+      "status": "pending",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in Toronto, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    },
+    {
+      "id": "tamac-toronto",
+      "scope": "TAMAC Toronto",
+      "result": "Official Toronto member page failed on repeated web-tool opens. No members have been extracted or marked reviewed; try a public browser path before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

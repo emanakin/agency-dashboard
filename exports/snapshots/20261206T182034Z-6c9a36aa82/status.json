@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T18:20:34+00:00",
+  "counts": {
+    "sources": 54,
+    "organizations": 34,
+    "offices": 24,
+    "contacts": 53,
+    "routes": 37,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 7
+  },
+  "organization_verification": {
+    "official_verified": 32,
+    "needs_review": 2
+  },
+  "route_status": {
+    "unknown": 7,
+    "open": 30
+  },
+  "route_channels": {
+    "email": 13,
+    "form": 20,
+    "unknown": 4
+  },
+  "batches": 6,
+  "jobs": {
+    "blocked": 2,
+    "done": 1,
+    "pending": 36
+  },
+  "next_jobs": [
+    {
+      "id": "review-ambition-destination",
+      "kind": "verify",
+      "scope": "Ambition Talent",
+      "status": "pending",
+      "instruction": "Open the official contact page in a browser and compare visible email with mailto target. Resolve or keep unknown; never contact agency to test."
+    },
+    {
+      "id": "review-model-agencies-photo-specs",
+      "kind": "verify",
+      "scope": "Toronto model agencies: AMTI, Ciotti, CaptivateX, Orange, ICON and existing entries",
+      "status": "pending",
+      "instruction": "Inspect every visible form field, downstream step labels and official photo instructions without entering applicant data. Record exact required stats, sizes, photo count, lighting, clothing, crop and route. Verify duplicate/overlapping records before merging."
+    },
+    {
+      "id": "verify-gtamodel-toronto-remaining-20261206",
+      "kind": "verify",
+      "scope": "Remaining Toronto modeling leads: Stargo, Models Board, Citizen, Chantale Nadeau, Peggie LePage, Massardo, Vogue, His & Her",
+      "status": "pending",
+      "instruction": "Continue from current findings: Models Board, Citizen and Chantale are verified. Verify Stargo, Peggie LePage, Massardo, Vogue and His & Her on official sites; test current operation, scope and published applicant routes. Record failed/defunct leads explicitly."
+    },
+    {
+      "id": "verify-toronto-model-leads-20261206",
+      "kind": "verify",
+      "scope": "Toronto model agency leads: Stargo, Models Board, Citizen, Chantale Nadeau, Peggie LePage, Massardo, Vogue, His & Her",
+      "status": "pending",
+      "instruction": "Establish each candidate's current official identity, location, modeling representation scope and public new-face route. Exclude defunct/uncorroborated entries with evidence. Check official sites only for acceptance details; use public directories as discovery leads."
+    },
+    {
+      "id": "verify-toronto-model-scouts-remaining-20261206",
+      "kind": "verify",
+      "scope": "Toronto model agencies and mother agents: Massardo, Peggi LePage, Chantale Nadeau, Vogue, Lang, Elmer Olsen, Ford, Plutino, Models Board",
+      "status": "pending",
+      "instruction": "Continue official-page review. Verify open/closed status and direct applicant route for each; distinguish agencies from mother agents, placement firms and scouts. Research male/commercial divisions and exact photo guidance where published. Preserve unavailable destinations as unknown."
+    },
+    {
+      "id": "review-acting-agencies-gta",
+      "kind": "verify",
+      "scope": "Toronto/GTA acting agents and talent managers",
+      "status": "pending",
+      "instruction": "Continue all existing ACTRA/TAMAC directory pages and cross-check nominations with official sites. Verify submissions, union/non-union scope, staff, headshot/reel/resume needs and direct contact destinations. Include more agencies discovered in the 2026-12-06 third batch."
+    },
+    {
+      "id": "review-campbell-current",
+      "kind": "verify",
+      "scope": "Campbell Model Agency",
+      "status": "pending",
+      "instruction": "Check current official operation, stale COVID notice, male-division restriction, and exposed conditional form markup. No applicant entry."
+    },
+    {
+      "id": "search-gta-agencies-saturation",
+      "kind": "discovery",
+      "scope": "GTA agency coverage saturation across Toronto, Peel, York, Durham and Halton",
+      "status": "pending",
+      "instruction": "Run remaining category/location queries, inspect official candidate sites, deduplicate and document exclusions. Continue until configured search saturation criteria are met; do not call the GTA comprehensive before then."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    },
+    {
+      "id": "tamac-toronto",
+      "scope": "TAMAC Toronto",
+      "result": "Official Toronto member page failed on repeated web-tool opens. No members have been extracted or marked reviewed; try a public browser path before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

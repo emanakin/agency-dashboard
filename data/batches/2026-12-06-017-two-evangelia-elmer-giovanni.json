@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-017-two-evangelia-elmer-giovanni",
+  "summary": "Added Two Management Canada's official Toronto application form with exact profile/photo fields and a form-runtime warning; captured EVANGELIA as a substantial but official-site-inaccessible Toronto model-agency lead; and retained Elmer Olsen and Giovanni as directory-only Toronto agency candidates with unknown current intake.",
+  "sources": [
+    {
+      "id": "two-canada-submit-20261206",
+      "url": "https://twomanagement.ca/how-to-submit/",
+      "title": "TWO MGMT Canada model submission page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Official Canada site says it has no open calls and asks applicants to submit photos and information through its form. It gives women minimum height 5'8 and men 5'11. Form fields include name, email, phone, address, city, state, postal code, nationality, Instagram/Facebook, age, height, waist, bust, dress and shoe size, hair and eye color, and up to four images. Page warns a form problem was detected and submission could result in errors. No lighting, image style or file-size requirements stated."
+    },
+    {
+      "id": "two-canada-contact-20261206",
+      "url": "https://twomanagement.ca/contact/",
+      "title": "TWO MGMT Canada contact page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Official site lists a Toronto location at 197 Yonge Street West, Suite 1914, Toronto, Ontario M5B 0C1; general public phone 437-989-2665 and email info@twomanagement.ca. The page explicitly says there are no open calls and directs applicants to the submission form. A separate similarly named international Two Management website lists other countries/offices and not Toronto, so this Canada site is tracked as a separate identity needing cross-brand verification."
+    },
+    {
+      "id": "two-canada-about-20261206",
+      "url": "https://twomanagement.ca/about/",
+      "title": "TWO MGMT Canada about page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Official Canada site says it opened in 2016, focuses on high-end advertising, catalogue and e-commerce, and invites inquiries by Fahad@twomanagement.ca. The current Toronto contact and application form are on the same .ca site, but the affiliation/name collision with the separate global Two Management brand remains unresolved."
+    },
+    {
+      "id": "evangelia-modelscom-profile-20261206",
+      "url": "https://models.com/agency/EVANGELIA/info",
+      "title": "EVANGELIA Toronto Models.com agency profile",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Models.com profile describes EVANGELIA as a Toronto-based boutique model agency, lists 69-72 models/talent, website evangelia.co, email image@evangelia.co, and a 145 Front Street East, Studio 106 Toronto address. Models.com explicitly says agency biographies are not endorsed or guaranteed; the agency-owned domain could not be opened in this pass, so operational activity and submissions remain unverified."
+    },
+    {
+      "id": "evangelia-official-site-attempt-20261206",
+      "url": "https://www.evangelia.co/",
+      "title": "EVANGELIA official-site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Direct official domain could not be opened by the web research tool; no official applicant route or requirements verified."
+    },
+    {
+      "id": "elmer-official-site-attempt-20261206",
+      "url": "https://elmerolsenmodels.com/",
+      "title": "Elmer Olsen Model Management official-site access attempt",
+      "source_type": "official",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Official domain could not be opened in this pass. Third-party modeling directories and general listings associate Elmer Olsen with a Toronto model agency and submission form, but current official operation and intake could not be verified. Do not use directory contact details as current submission instructions."
+    },
+    {
+      "id": "elmer-directory-lead-20261206",
+      "url": "https://map.model.world/directory/item/elmer-olsen-model-management/",
+      "title": "Model World directory lead for Elmer Olsen Model Management",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Model World directory identifies Elmer Olsen as a Toronto agency for men and women, with a Richmond Street West address, phone and website. It is discovery evidence only; current activity and submission details need official corroboration."
+    },
+    {
+      "id": "giovanni-directory-lead-20261206",
+      "url": "https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "title": "Cylex Toronto modeling agency directory lead for Giovanni Model Management",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Toronto directory lists Giovanni Model Management at 517 Wellington Street West, Toronto, phone 416-597-1993, as a modeling agency. No official agency website or current intake route was found; listing is only a discovery lead."
+    },
+    {
+      "id": "giovanni-official-search-attempt-20261206",
+      "url": "https://www.google.com/search?q=%22Giovanni+Model+Management%22+Toronto+official",
+      "title": "Official-source search attempt for Giovanni Model Management Toronto",
+      "source_type": "search",
+      "checked_at": "2026-12-06T19:23:00-05:00",
+      "summary": "Searches did not establish a current official site or published application instructions for the Toronto directory lead. No contact or route was inferred."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "two-mgmt-canada",
+      "name": "TWO MGMT / Two Management Canada",
+      "kind": "agency",
+      "website": "https://twomanagement.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": ["two-canada-submit-20261206", "two-canada-contact-20261206", "two-canada-about-20261206"],
+      "notes": "Canada-branded official site publishes a Toronto address and model application page. The application form shows a runtime/configuration warning and may error on submit. A separate global Two Management site describes offices in Los Angeles, New York, Spain, Germany and Scandinavia, not Canada; legal/brand affiliation between the two sites is unresolved. Keep the Canada lead needs_review until that identity and live intake are reconciled."
+    },
+    {
+      "id": "evangelia-model-agency",
+      "name": "EVANGELIA",
+      "kind": "agency",
+      "website": "https://www.evangelia.co/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["evangelia-modelscom-profile-20261206", "evangelia-official-site-attempt-20261206"],
+      "notes": "Models.com profile presents EVANGELIA as a Toronto boutique modeling agency with a sizable roster and lists Front Street East address and contact email. Models.com says it does not guarantee agency-supplied data, and the official domain could not be opened; current operations and application route remain unverified."
+    },
+    {
+      "id": "elmer-olsen-model-management",
+      "name": "Elmer Olsen Model Management",
+      "kind": "agency",
+      "website": "https://elmerolsenmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["elmer-official-site-attempt-20261206", "elmer-directory-lead-20261206"],
+      "notes": "Toronto model agency candidate for men and women according to third-party modeling directory. Official site could not be opened; current roster, activity and submissions are not verified. Older/secondary pages mention an online form or open calls, but these are not current instructions."
+    },
+    {
+      "id": "giovanni-model-management",
+      "name": "Giovanni Model Management",
+      "kind": "agency",
+      "website": "https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["fashion", "commercial_modeling"],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": ["giovanni-directory-lead-20261206", "giovanni-official-search-attempt-20261206"],
+      "notes": "Directory-only candidate at 517 Wellington St W, Toronto. No official agency site, roster, current activity, or application instructions verified."
+    }
+  ],
+  "offices": [
+    {"id":"two-mgmt-toronto-office","organization_id":"two-mgmt-canada","city":"Toronto","country":"CA","source_ids":["two-canada-contact-20261206"]},
+    {"id":"evangelia-toronto-office-lead","organization_id":"evangelia-model-agency","city":"Toronto","country":"CA","source_ids":["evangelia-modelscom-profile-20261206"]},
+    {"id":"elmer-olsen-toronto-office-lead","organization_id":"elmer-olsen-model-management","city":"Toronto","country":"CA","source_ids":["elmer-directory-lead-20261206"]},
+    {"id":"giovanni-toronto-office-lead","organization_id":"giovanni-model-management","city":"Toronto","country":"CA","source_ids":["giovanni-directory-lead-20261206"]}
+  ],
+  "contacts": [
+    {"id":"two-mgmt-general-contact","organization_id":"two-mgmt-canada","name":"TWO MGMT Canada general contact","role":"General inquiries; official site directs applicants to its form","email":"info@twomanagement.ca","phone":"437-989-2665","purpose":"general","source_ids":["two-canada-contact-20261206"]},
+    {"id":"two-mgmt-fahad-contact","organization_id":"two-mgmt-canada","name":"Fahad (surname/title not stated)","role":"Public contact on official about page","email":"Fahad@twomanagement.ca","purpose":"general","source_ids":["two-canada-about-20261206"]},
+    {"id":"evangelia-directory-contact","organization_id":"evangelia-model-agency","name":"EVANGELIA public contact","role":"Contact listed by Models.com; purpose not identified as submissions","email":"image@evangelia.co","purpose":"unknown","source_ids":["evangelia-modelscom-profile-20261206"]}
+  ],
+  "routes": [
+    {
+      "id":"two-mgmt-canada-model-form",
+      "organization_id":"two-mgmt-canada",
+      "category":"fashion",
+      "channel":"form",
+      "status":"open",
+      "url":"https://twomanagement.ca/how-to-submit/",
+      "email":"",
+      "requirements":"Official page says no open calls and directs model applicants to a profile form. Published minimum heights: women 5'8, men 5'11. Form fields include name, email, phone, address, city/state/postal code, nationality, Instagram/Facebook, age, height, waist, bust, dress size, shoe size, hair color, eye color, and up to four images. No lighting, image framing, file-size or format guidance is stated. Page displays a form configuration warning saying submissions may error; intake needs technical recheck before any application.",
+      "source_ids":["two-canada-submit-20261206","two-canada-contact-20261206"]
+    },
+    {
+      "id":"evangelia-route-unknown",
+      "organization_id":"evangelia-model-agency",
+      "category":"fashion",
+      "channel":"unknown",
+      "status":"unknown",
+      "url":"https://www.evangelia.co/",
+      "email":"",
+      "requirements":"Official site was inaccessible and the directory email is not labeled as an applicant route. No submission destination, photo, lighting or profile requirements inferred.",
+      "source_ids":["evangelia-modelscom-profile-20261206","evangelia-official-site-attempt-20261206"]
+    },
+    {
+      "id":"elmer-olsen-route-unknown",
+      "organization_id":"elmer-olsen-model-management",
+      "category":"fashion",
+      "channel":"unknown",
+      "status":"unknown",
+      "url":"https://elmerolsenmodels.com/",
+      "email":"",
+      "requirements":"Official page could not be opened. Directory and older secondary pages mention possible online submissions or open calls, but no current application route or requirements are verified.",
+      "source_ids":["elmer-official-site-attempt-20261206","elmer-directory-lead-20261206"]
+    },
+    {
+      "id":"giovanni-route-unknown",
+      "organization_id":"giovanni-model-management",
+      "category":"fashion",
+      "channel":"unknown",
+      "status":"unknown",
+      "url":"https://www.cylex-canada.ca/toronto/modeling-agencies-schools/",
+      "email":"",
+      "requirements":"Only third-party Toronto directory evidence was found. No official agency application route or requirements verified.",
+      "source_ids":["giovanni-directory-lead-20261206","giovanni-official-search-attempt-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id":"toronto-model-agency-directory-crosscheck-20261206",
+      "query":"Toronto model agency directories Models.com EVANGELIA, Two Management Canada, Elmer Olsen, Giovanni Model Management",
+      "scope":"Toronto fashion/commercial model agency discovery and current applicant-route checks",
+      "performed_at":"2026-12-06T19:23:00-05:00",
+      "result":"Official TWO MGMT Canada pages show a Toronto office and model application form with applicant fields and a runtime warning; relationship to similarly named international Two Management is unresolved. Models.com shows a Toronto EVANGELIA profile but its own domain could not be opened. Elmer Olsen and Giovanni surfaced as Toronto directory candidates but current official sites/routes were not accessible or verified.",
+      "source_ids":["two-canada-submit-20261206","two-canada-contact-20261206","two-canada-about-20261206","evangelia-modelscom-profile-20261206","evangelia-official-site-attempt-20261206","elmer-official-site-attempt-20261206","elmer-directory-lead-20261206","giovanni-directory-lead-20261206","giovanni-official-search-attempt-20261206"]
+    }
+  ],
+  "jobs": [
+    {
+      "id":"recheck-two-mgmt-canada-form-and-brand",
+      "kind":"verify",
+      "priority":2,
+      "scope":"TWO MGMT Canada Toronto agency identity, affiliation and broken application form",
+      "instruction":"Check public official evidence to resolve whether twomanagement.ca is a current Toronto model agency and whether it is affiliated with the separate global Two Management brand, whose official about page lists Los Angeles, New York, Spain, Germany and Scandinavia only. The Canada apply form currently displays a configuration warning. Do not submit or contact; retain the documented form and requirements, status needs_review, and note technical failure until a fresh official application flow can be read without transmitting data."
+    },
+    {
+      "id":"verify-evangelia-elmer-giovanni-current",
+      "kind":"verify",
+      "priority":3,
+      "scope":"EVANGELIA, Elmer Olsen and Giovanni Toronto model-agency leads",
+      "instruction":"Find direct current official-site or verified public official-social evidence for EVANGELIA, Elmer Olsen Model Management and Giovanni Model Management. Confirm active Toronto identity, roster, staff and public application route; inspect exact photo/profile/measurements/light/file requirements. Models.com and other directories are discovery evidence, not applicant instructions. Preserve routes unknown where official source pages cannot be opened; no contact or submission."
+    }
+  ]
+}

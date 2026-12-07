@@ -1,0 +1,2286 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-001-toronto",
+  "summary": "Initial Toronto/GTA starter batch: 15 organizations; official pages checked where available; Spot 6 blocked and search-only; Campbell freshness/male-division caveat; Ambition destination mismatch. No applications or contact.",
+  "sources": [
+    {
+      "id": "sutherland-apply-20261206",
+      "url": "https://www.sutherlandmodels.com/apply/",
+      "title": "Sutherland official application",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto-based agency accepts online model applications. Requests two natural-daylight photographs, close-up and full length, fitted clothing and basic profile/height fields; age 14+ and stated height ranges. Images limited to listed formats under 10 MB."
+    },
+    {
+      "id": "sutherland-contact-20261206",
+      "url": "https://www.sutherlandmodels.com/contact-sutherland-models/",
+      "title": "Sutherland official contact and team",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Publishes Toronto presence, general email, president Carole Reynolds, agency directors Daisy Chew and Brandon Hall, and their business emails. Separate creator and Primary Artist Management roles also appear."
+    },
+    {
+      "id": "bnm-apply-20261206",
+      "url": "https://www.bnmmodels.com/become-a-model",
+      "title": "B&M official model application",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Accepts new model applications using four natural photos: headshot, upper body, full body, side profile. Requests profile details and measurements. No professional photography needed; no makeup/filters/group shots; natural light and fitted clothing. reCAPTCHA disclosed."
+    },
+    {
+      "id": "bnm-contact-20261206",
+      "url": "https://www.bnmmodels.com/contact",
+      "title": "B&M official contact and agency description",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto office at 645 King Street West Suite 401; fashion/runway, advertising and commercial-print work described. Publishes Chrissie for model bookings, Melanie L as booking assistant, Erica for new faces/development and general office email."
+    },
+    {
+      "id": "ledrew-apply-20261206",
+      "url": "https://www.ledrewmodels.com/apply",
+      "title": "LeDrew official application",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Requests four natural photos: straight-on headshot, full body, profile and three-quarter; identity/contact/location/nationality/DOB and measurements. Resume PDF and reel MP4 fields appear; their required status was not established. Terms acknowledgement and reCAPTCHA appear."
+    },
+    {
+      "id": "ledrew-contact-20261206",
+      "url": "https://www.ledrewmodels.com/contact",
+      "title": "LeDrew official team",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Cathy LeDrew is president; Allison Otis handles model/client relations, Sharon Smith model/creator/client relations, Nina Bruyea is agency associate. Business emails published; street address not recorded."
+    },
+    {
+      "id": "ledrew-about-20261206",
+      "url": "https://www.ledrewmodels.com/about",
+      "title": "LeDrew official agency description",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Describes full-service model and mother-agent work and international placement. Booking terms explicitly reference travel outside the GTA, supporting a GTA service-area signal; exact office address remains unrecorded."
+    },
+    {
+      "id": "want-info-20261206",
+      "url": "https://www.wantmanagement.com/info/",
+      "title": "WANT official agency information",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto-founded boutique modeling agency; founder Sean Penhall. Published info@wantmanagement.com serves booking and press inquiries. A distinct Apply Here link leads to Get Scouted."
+    },
+    {
+      "id": "want-scouted-20261206",
+      "url": "https://www.wantmanagement.com/get-scouted/",
+      "title": "WANT official Get Scouted form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Public initial application step collects identity, email/phone, address, city/postal code, scouting history, gender, DOB, birthplace and Instagram. Later steps and photo requirements were not inspected; no applicant data was entered."
+    },
+    {
+      "id": "spot6-search-20261206",
+      "url": "https://www.spot6management.com/spotme/",
+      "title": "Spot 6 official URL, search-indexed application text",
+      "source_type": "search",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Official-domain search result describes a Toronto modeling application with photos/video and no confirmation email; repeated direct page opens failed. Treat all route/policy details as unverified search leads, not a working application."
+    },
+    {
+      "id": "campbell-apply-20261206",
+      "url": "https://model-campbell.ca/bediscovered/",
+      "title": "Campbell official Be Discovered page",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Lists Toronto office and online model form with natural headshot/full-body images and measurements. Page states male division is not operating and female minimum height 170 cm. Old COVID open-call notice and broken conditional-form markup indicate freshness/runtime uncertainty."
+    },
+    {
+      "id": "ambition-contact-20261206",
+      "url": "https://www.ambitiontalent.com/contact",
+      "title": "Ambition official submissions/contact",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Welcomes acting submissions with professional headshot, resume and reel/class-work link if applicable; no background performers or children under seven. Toronto address published. Visible info@ambitiontalent.com is followed by a different info@mysite.com link target in the rendered extraction."
+    },
+    {
+      "id": "ambition-team-20261206",
+      "url": "https://www.ambitiontalent.com/our-team",
+      "title": "Ambition official team",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "David Ritchie and Julia Schneider listed as agents/managers; Shelley Black as agent; Sanjeev Rattan assistant/junior agent; Joey Caplan and Soffia Schwartz assistants. Toronto address shown."
+    },
+    {
+      "id": "characters-submissions-20261206",
+      "url": "https://www.thecharacters.com/submissions",
+      "title": "The Characters official submission instructions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Film/TV/commercial submissions go to submissionsTO@thecharacters.com for the East office. Intro, resume, headshot and optional reel/class footage requested. Submission reviewed across office; only meeting-interest replies expected. Voice and literary have different routes."
+    },
+    {
+      "id": "characters-team-20261206",
+      "url": "https://www.thecharacters.com/toronto",
+      "title": "The Characters official Toronto agents/managers",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto film/TV agents/managers listed: Jennifer Goldhar, Ryan Goldhar, Bryan Misener, Karen Williams-Posival, Andrea Britton, Seta James, Mia Theberge. Karen Kane is Ryan's associate. Separate literary and voice/commercial staff are listed."
+    },
+    {
+      "id": "nca-submissions-20261206",
+      "url": "https://ncatalent.com/talent-submissions/",
+      "title": "Noble Caplan Abrams official submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Actor applications go to Blake Fitzpatrick at bfitzpatrick@ncatalent.com with subject TALENT SUBMISSION. Requests photos, resume and reel/scene-work link if available. Prefers electronic materials, discourages Google Drive packages, excludes background talent. Toronto address published."
+    },
+    {
+      "id": "meridian-actors-20261206",
+      "url": "https://www.meridianartists.com/submissions/submit/actors",
+      "title": "Meridian official actor submission form",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Accepts actor representation applications via form; collects citizenship/residency and representation type, headshot JPEG/PNG, CV PDF and performance footage link. Optional self-identification survey is separated from reviewer access. Does not accept hard copies or drop-ins."
+    },
+    {
+      "id": "meridian-contact-20261206",
+      "url": "https://www.meridianartists.com/contact",
+      "title": "Meridian official Toronto contact",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto office: 43 Britain Street Suite A02, M5A 1R7. info@meridianartists.com explicitly for general inquiries. Separate Los Angeles office listed."
+    },
+    {
+      "id": "dacosta-submission-20261206",
+      "url": "https://dacostatalent.com/toronto/submission/",
+      "title": "da Costa official Toronto application",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto submission form includes Film/TV selection, union selections, cover letter/resume/headshot uploads, demo/social links and agent selection. Accepts JPG/JPEG/PDF up to 10 MB total. Agents selectable: Stephen Greig, Frank da Costa, Cat MacFarlane, Nicole Norsworthy."
+    },
+    {
+      "id": "dacosta-contact-20261206",
+      "url": "https://dacostatalent.com/toronto/contact/",
+      "title": "da Costa official Toronto staff/contact",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto office at 736 Bathurst Street Suite 201. Publishes general toronto@dacostatalent.com, founder Peter, principal agents Stephen, Frank, Cat, associate agent Nicole, and administrative/social manager Vanessa with business emails."
+    },
+    {
+      "id": "play-submissions-20261206",
+      "url": "https://www.playmgmt.com/submissions/",
+      "title": "PLAY official submission instructions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto film/TV submissions use to.info@playmgmt.com and subject SUBMISSION. Requires cover letter, work/training resume, headshot and available reel. Separate Toronto commercial route uses same email with different subject. Toronto office at 130 Spadina Avenue Suite 405."
+    },
+    {
+      "id": "element-contact-20261206",
+      "url": "https://elementartistmanagement.com/contact/",
+      "title": "Element official contact and talent submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Represents film/TV/stage talent. Toronto address is 347 Jane Street #143. Talent applications to info@element-artist.com require resume/headshot and applicable demo; Vimeo or YouTube preferred and Google Drive links not accepted."
+    },
+    {
+      "id": "oldfield-site-20261206",
+      "url": "https://www.oldfieldmanagement.com/",
+      "title": "Oldfield official company/team/submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto talent management company lists Christopher Oldfield, Maggie Dunlop, Patrick Yang and Lily Pritchard with individual artist rosters; Loren Shuster supports agents. Publishes all five business emails and asks representation applicants for photo, resume and demo to the appropriate agent or Loren."
+    },
+    {
+      "id": "talenthouse-actors-20261206",
+      "url": "https://www.talenthouse.ca/submissions-actors",
+      "title": "Talent House official Canadian actor submissions",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Canadian actor applications should use the website submission route so materials circulate to appropriate agents. Recent self-taped/classroom footage can replace professional demo. Canadian form distinguished from separate New York email. Embedded form fields were not exposed in extracted text."
+    },
+    {
+      "id": "talenthouse-about-20261206",
+      "url": "https://www.talenthouse.ca/aboutus",
+      "title": "Talent House official company and team",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Describes film/TV, commercial and other representation with Toronto/New York offices. Bruce Dean oversees company; Daniel Birnbaum heads on-camera/youth, supported by Tony Giuliano and Jeremy Geertsema. Tony oversees commercials. TAMAC membership claimed by agency, not independently cross-checked."
+    },
+    {
+      "id": "talenthouse-contact-20261206",
+      "url": "https://www.talenthouse.ca/connect",
+      "title": "Talent House official Toronto contact",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Toronto office at 500A Bloor Street West, second floor; general email info@talenthouse.ca. Not designated as actor submission email."
+    },
+    {
+      "id": "actra-directory-20261206",
+      "url": "https://actratoronto.com/agents-directory/",
+      "title": "ACTRA Toronto agent directory discovery",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Shows 71 entries across three pages and states accuracy as of March 3, 2026. Disclaims agency endorsement. Page structure and pagination inspected; complete lead extraction/dispositioning remains queued.",
+      "source_updated_at": "2026-03-03"
+    },
+    {
+      "id": "actra-directory-p2-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=2",
+      "title": "ACTRA Toronto directory page 2",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Page opened to confirm pagination; full entry dispositioning not completed in initial batch."
+    },
+    {
+      "id": "actra-directory-p3-20261206",
+      "url": "https://actratoronto.com/agents-directory/?pagenum=3",
+      "title": "ACTRA Toronto directory page 3",
+      "source_type": "industry_directory",
+      "checked_at": "2026-12-06T14:56:19+00:00",
+      "summary": "Page opened to confirm pagination; full entry dispositioning not completed in initial batch."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "sutherland",
+      "name": "Sutherland Models",
+      "kind": "agency",
+      "website": "https://www.sutherlandmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "sutherland-apply-20261206",
+        "sutherland-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "bnm",
+      "name": "B&M Management",
+      "kind": "agency",
+      "website": "https://www.bnmmodels.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "bnm-apply-20261206",
+        "bnm-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "ledrew",
+      "name": "LeDrew Model & Talent",
+      "kind": "agency",
+      "website": "https://www.ledrewmodels.com/",
+      "country": "CA",
+      "city": "GTA service area; office city to confirm",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "ledrew-apply-20261206",
+        "ledrew-contact-20261206",
+        "ledrew-about-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "want",
+      "name": "WANT Management",
+      "kind": "agency",
+      "website": "https://www.wantmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "want-info-20261206",
+        "want-scouted-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "spot6",
+      "name": "Spot 6 Management",
+      "kind": "agency",
+      "website": "https://www.spot6management.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "needs_review",
+      "activity_status": "unconfirmed",
+      "source_ids": [
+        "spot6-search-20261206"
+      ],
+      "notes": "Official-domain indexed material found, but homepage/application/contact fetches failed in this session. Reopen via an available browser; do not mark inactive from fetch failure."
+    },
+    {
+      "id": "campbell",
+      "name": "Campbell Model Agency",
+      "kind": "agency",
+      "website": "https://model-campbell.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "fashion",
+        "commercial_modeling"
+      ],
+      "verification_status": "needs_review",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "campbell-apply-20261206"
+      ],
+      "notes": "Official page present but appears dated and displays conditional markup. Verify current operation, division restrictions and form behavior before considering application."
+    },
+    {
+      "id": "ambition",
+      "name": "Ambition Talent",
+      "kind": "agency",
+      "website": "https://www.ambitiontalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "ambition-contact-20261206",
+        "ambition-team-20261206"
+      ],
+      "notes": "Submission policy observed, but visible email versus link-target mismatch needs browser confirmation before application."
+    },
+    {
+      "id": "characters",
+      "name": "The Characters Talent Agency",
+      "kind": "agency",
+      "website": "https://www.thecharacters.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "characters-submissions-20261206",
+        "characters-team-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "nca",
+      "name": "Noble Caplan Abrams",
+      "kind": "agency",
+      "website": "https://ncatalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "nca-submissions-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian Artists",
+      "kind": "agency",
+      "website": "https://www.meridianartists.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "meridian-actors-20261206",
+        "meridian-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "dacosta",
+      "name": "da Costa Talent — Toronto",
+      "kind": "agency",
+      "website": "https://dacostatalent.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "dacosta-submission-20261206",
+        "dacosta-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "play",
+      "name": "PLAY Management — Toronto",
+      "kind": "agency",
+      "website": "https://www.playmgmt.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "play-submissions-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "element",
+      "name": "Element Artist Management",
+      "kind": "agency",
+      "website": "https://elementartistmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "element-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    },
+    {
+      "id": "oldfield",
+      "name": "Oldfield Management",
+      "kind": "talent_manager",
+      "website": "https://www.oldfieldmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ],
+      "notes": "Self-described talent management company; individual agent rosters observed. Corporate ownership independence not established."
+    },
+    {
+      "id": "talenthouse",
+      "name": "The Talent House — Canada",
+      "kind": "agency",
+      "website": "https://www.talenthouse.ca/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": [
+        "film_tv"
+      ],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": [
+        "talenthouse-actors-20261206",
+        "talenthouse-about-20261206",
+        "talenthouse-contact-20261206"
+      ],
+      "notes": "Official web presence observed; no independent guarantee of trading, legitimacy, applicant fit, or form delivery."
+    }
+  ],
+  "offices": [
+    {
+      "id": "sutherland-toronto",
+      "organization_id": "sutherland",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "Street address not recorded in initial batch",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "bnm-toronto",
+      "organization_id": "bnm",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "645 King Street West, Suite 401, Toronto, M5V 1M5",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "ledrew-toronto",
+      "organization_id": "ledrew",
+      "label": "Toronto",
+      "city": "Unconfirmed",
+      "province": "ON",
+      "country": "CA",
+      "address": "Not published in the pages captured",
+      "service_area": "GTA referenced in official booking terms; do not infer a street office",
+      "source_ids": [
+        "ledrew-about-20261206"
+      ]
+    },
+    {
+      "id": "want-toronto",
+      "organization_id": "want",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "Street address not recorded",
+      "service_area": "Toronto agency identity; applicant residency rules not yet established",
+      "source_ids": [
+        "want-info-20261206"
+      ]
+    },
+    {
+      "id": "campbell-toronto",
+      "organization_id": "campbell",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "111-326 Carlaw Ave, Toronto, ON M4M 3N8",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "campbell-apply-20261206"
+      ]
+    },
+    {
+      "id": "ambition-toronto",
+      "organization_id": "ambition",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "477 Richmond Street West, Suite 909, Toronto, ON M5V 3E7",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "ambition-contact-20261206"
+      ]
+    },
+    {
+      "id": "characters-toronto",
+      "organization_id": "characters",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "Street address not recorded in initial batch",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "nca-toronto",
+      "organization_id": "nca",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "1260 Yonge St, 2nd Floor, Toronto, ON M4T 1W5",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "nca-submissions-20261206"
+      ]
+    },
+    {
+      "id": "meridian-toronto",
+      "organization_id": "meridian",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "43 Britain Street, Suite A02, Toronto, ON M5A 1R7",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "meridian-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-toronto",
+      "organization_id": "dacosta",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "736 Bathurst Street, Suite 201, Toronto, ON M5S 2R4",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "play-toronto",
+      "organization_id": "play",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "130 Spadina Ave, Suite 405, Toronto, ON M5V 2L4",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "play-submissions-20261206"
+      ]
+    },
+    {
+      "id": "element-toronto",
+      "organization_id": "element",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "347 Jane Street, #143, Toronto, ON M6S 3Z3",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "element-contact-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-toronto",
+      "organization_id": "oldfield",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "605-2 Sultan Street, Toronto, ON M5S 1L7",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-toronto",
+      "organization_id": "talenthouse",
+      "label": "Toronto",
+      "city": "Toronto",
+      "province": "ON",
+      "country": "CA",
+      "address": "500A Bloor Street West, 2nd Floor, Toronto, ON M5S 1Y3",
+      "service_area": "Toronto/GTA; exact geographic eligibility must be checked per route",
+      "source_ids": [
+        "talenthouse-contact-20261206"
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "sutherland-general",
+      "organization_id": "sutherland",
+      "name": "",
+      "role": "General inquiries",
+      "email": "info@sutherlandmodels.com",
+      "purpose": "general",
+      "verification_status": "official_published",
+      "source_ids": [
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "sutherland-carole",
+      "organization_id": "sutherland",
+      "name": "Carole Reynolds",
+      "role": "President",
+      "email": "carole.reynolds@sutherlandmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "sutherland-daisy",
+      "organization_id": "sutherland",
+      "name": "Daisy Chew",
+      "role": "Agency Director",
+      "email": "daisy@sutherlandmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "sutherland-brandon",
+      "organization_id": "sutherland",
+      "name": "Brandon Hall",
+      "role": "Agency Director",
+      "email": "brandon.hall@sutherlandmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "bnm-chrissie",
+      "organization_id": "bnm",
+      "name": "Chrissie",
+      "role": "Model Management / Bookings",
+      "email": "chrissie@bnmmodels.com",
+      "purpose": "booking",
+      "verification_status": "official_published",
+      "source_ids": [
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "bnm-melanie-l",
+      "organization_id": "bnm",
+      "name": "Melanie L",
+      "role": "Booking Agent Assistant",
+      "email": "mellaz@bnmmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "bnm-erica",
+      "organization_id": "bnm",
+      "name": "Erica",
+      "role": "New Faces & Development",
+      "email": "erica@bnmmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "bnm-general",
+      "organization_id": "bnm",
+      "name": "",
+      "role": "General inquiries",
+      "email": "info@bnmmodels.com",
+      "purpose": "general",
+      "verification_status": "official_published",
+      "source_ids": [
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "ledrew-cathy",
+      "organization_id": "ledrew",
+      "name": "Cathy LeDrew",
+      "role": "President",
+      "email": "cathy@ledrewmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ledrew-contact-20261206"
+      ]
+    },
+    {
+      "id": "ledrew-allison",
+      "organization_id": "ledrew",
+      "name": "Allison Otis",
+      "role": "Model and Client Relations",
+      "email": "allison@ledrewmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ledrew-contact-20261206"
+      ]
+    },
+    {
+      "id": "ledrew-sharon",
+      "organization_id": "ledrew",
+      "name": "Sharon Smith",
+      "role": "Model, Creator, and Client Relations",
+      "email": "sharon@ledrewmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ledrew-contact-20261206"
+      ]
+    },
+    {
+      "id": "ledrew-nina",
+      "organization_id": "ledrew",
+      "name": "Nina Bruyea",
+      "role": "Agency Associate",
+      "email": "nina@ledrewmodels.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ledrew-contact-20261206"
+      ]
+    },
+    {
+      "id": "want-sean",
+      "organization_id": "want",
+      "name": "Sean Penhall",
+      "role": "Founder",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "want-info-20261206"
+      ]
+    },
+    {
+      "id": "want-office",
+      "organization_id": "want",
+      "name": "",
+      "role": "Booking / press inquiries",
+      "email": "info@wantmanagement.com",
+      "purpose": "booking",
+      "verification_status": "official_published",
+      "source_ids": [
+        "want-info-20261206"
+      ]
+    },
+    {
+      "id": "ambition-general",
+      "organization_id": "ambition",
+      "name": "",
+      "role": "General contact; visible address",
+      "email": "info@ambitiontalent.com",
+      "purpose": "general",
+      "verification_status": "needs_review",
+      "source_ids": [
+        "ambition-contact-20261206"
+      ],
+      "notes": "Extracted target also displays info@mysite.com; do not send until resolved."
+    },
+    {
+      "id": "ambition-david",
+      "organization_id": "ambition",
+      "name": "David Ritchie",
+      "role": "Agent & Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "ambition-julia",
+      "organization_id": "ambition",
+      "name": "Julia Schneider",
+      "role": "Agent & Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "ambition-shelley",
+      "organization_id": "ambition",
+      "name": "Shelley Black",
+      "role": "Agent",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "ambition-sanjeev",
+      "organization_id": "ambition",
+      "name": "Sanjeev Rattan",
+      "role": "Assistant & Jr Agent",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "characters-submissions",
+      "organization_id": "characters",
+      "name": "",
+      "role": "East film/TV submissions",
+      "email": "submissionsTO@thecharacters.com",
+      "purpose": "submissions",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-submissions-20261206"
+      ]
+    },
+    {
+      "id": "characters-jennifer",
+      "organization_id": "characters",
+      "name": "Jennifer Goldhar",
+      "role": "President / Agent & Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "characters-ryan",
+      "organization_id": "characters",
+      "name": "Ryan Goldhar",
+      "role": "Vice-President / Agent & Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "characters-karen-kane",
+      "organization_id": "characters",
+      "name": "Karen Kane",
+      "role": "Associate to Ryan Goldhar",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "characters-bryan",
+      "organization_id": "characters",
+      "name": "Bryan Misener",
+      "role": "Film & Television Agent / Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "characters-mia",
+      "organization_id": "characters",
+      "name": "Mia Theberge",
+      "role": "Film & Television Agent / Manager",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "nca-blake",
+      "organization_id": "nca",
+      "name": "Blake Fitzpatrick",
+      "role": "Actor submission contact",
+      "email": "bfitzpatrick@ncatalent.com",
+      "purpose": "submissions",
+      "verification_status": "official_published",
+      "source_ids": [
+        "nca-submissions-20261206"
+      ]
+    },
+    {
+      "id": "meridian-general",
+      "organization_id": "meridian",
+      "name": "",
+      "role": "General inquiries",
+      "email": "info@meridianartists.com",
+      "purpose": "general",
+      "verification_status": "official_published",
+      "source_ids": [
+        "meridian-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-general",
+      "organization_id": "dacosta",
+      "name": "",
+      "role": "Toronto general inquiries",
+      "email": "toronto@dacostatalent.com",
+      "purpose": "general",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-peter",
+      "organization_id": "dacosta",
+      "name": "Peter da Costa",
+      "role": "Founder / Agency Director",
+      "email": "peter@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-stephen",
+      "organization_id": "dacosta",
+      "name": "Stephen Greig",
+      "role": "Principal Agent",
+      "email": "stephen@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-frank",
+      "organization_id": "dacosta",
+      "name": "Frank da Costa",
+      "role": "Principal Agent",
+      "email": "frank@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-cat",
+      "organization_id": "dacosta",
+      "name": "Cat MacFarlane",
+      "role": "Principal Agent",
+      "email": "cat@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-nicole",
+      "organization_id": "dacosta",
+      "name": "Nicole Norsworthy",
+      "role": "Associate Agent",
+      "email": "nicole@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "dacosta-vanessa",
+      "organization_id": "dacosta",
+      "name": "Vanessa Romanov",
+      "role": "Administrative & Social Media Manager",
+      "email": "assistant@dacostatalent.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "play-toronto",
+      "organization_id": "play",
+      "name": "",
+      "role": "Toronto film/TV submissions",
+      "email": "to.info@playmgmt.com",
+      "purpose": "submissions",
+      "verification_status": "official_published",
+      "source_ids": [
+        "play-submissions-20261206"
+      ]
+    },
+    {
+      "id": "element-submissions",
+      "organization_id": "element",
+      "name": "",
+      "role": "Talent submissions and office contact",
+      "email": "info@element-artist.com",
+      "purpose": "submissions",
+      "verification_status": "official_published",
+      "source_ids": [
+        "element-contact-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-chris",
+      "organization_id": "oldfield",
+      "name": "Christopher Oldfield",
+      "role": "Agent / personal roster",
+      "email": "chris@oldfieldmanagement.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-maggie",
+      "organization_id": "oldfield",
+      "name": "Maggie Dunlop",
+      "role": "Agent / personal roster",
+      "email": "maggie@oldfieldmanagement.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-patrick",
+      "organization_id": "oldfield",
+      "name": "Patrick Yang",
+      "role": "Agent / personal roster",
+      "email": "patrick@oldfieldmanagement.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-lily",
+      "organization_id": "oldfield",
+      "name": "Lily Pritchard",
+      "role": "Agent / personal roster",
+      "email": "lily@oldfieldmanagement.com",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "oldfield-loren",
+      "organization_id": "oldfield",
+      "name": "Loren Shuster",
+      "role": "Agent support / submission contact",
+      "email": "loren@oldfieldmanagement.com",
+      "purpose": "submissions",
+      "verification_status": "official_published",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-general",
+      "organization_id": "talenthouse",
+      "name": "",
+      "role": "General inquiries",
+      "email": "info@talenthouse.ca",
+      "purpose": "general",
+      "verification_status": "official_published",
+      "source_ids": [
+        "talenthouse-contact-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-bruce",
+      "organization_id": "talenthouse",
+      "name": "Bruce Dean",
+      "role": "Owner and Proprietor",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "talenthouse-about-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-daniel",
+      "organization_id": "talenthouse",
+      "name": "Daniel Birnbaum",
+      "role": "Head of On Camera and Youth Divisions",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "talenthouse-about-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-tony",
+      "organization_id": "talenthouse",
+      "name": "Tony Giuliano",
+      "role": "Agent / Commercial Department",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "talenthouse-about-20261206"
+      ]
+    },
+    {
+      "id": "talenthouse-jeremy",
+      "organization_id": "talenthouse",
+      "name": "Jeremy Geertsema",
+      "role": "Assistant supporting On Camera / Youth",
+      "email": "",
+      "purpose": "agency_staff",
+      "verification_status": "official_published",
+      "source_ids": [
+        "talenthouse-about-20261206"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "sutherland-modeling-form",
+      "organization_id": "sutherland",
+      "category": "modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.sutherlandmodels.com/apply/",
+      "email": "",
+      "requirements": "Natural close-up and full-length photos in daylight, fitted clothing; identity/contact/location and height fields; listed image formats under 10 MB.",
+      "source_ids": [
+        "sutherland-apply-20261206"
+      ],
+      "restrictions": "Page states age 14+; female/non-binary height 5ft7–5ft11, male height 6ft–6ft3. Transcribe/recheck with applicant facts; do not infer fit.",
+      "follow_up_policy": "Not established; no follow-up authorized."
+    },
+    {
+      "id": "bnm-modeling-form",
+      "organization_id": "bnm",
+      "category": "modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.bnmmodels.com/become-a-model",
+      "email": "",
+      "requirements": "Four natural photos: headshot, upper body, full body, profile; profile and measurements. reCAPTCHA present; form not tested.",
+      "source_ids": [
+        "bnm-apply-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized."
+    },
+    {
+      "id": "ledrew-modeling-form",
+      "organization_id": "ledrew",
+      "category": "modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.ledrewmodels.com/apply",
+      "email": "",
+      "requirements": "Four natural images; no makeup or professional studio shots requested. Profile, measurements, terms acknowledgement; reCAPTCHA appears.",
+      "source_ids": [
+        "ledrew-apply-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Optional/required distinctions for resume and reel need browser inspection. Research only; no upload."
+    },
+    {
+      "id": "want-modeling-form",
+      "organization_id": "want",
+      "category": "modeling",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.wantmanagement.com/get-scouted/",
+      "email": "",
+      "requirements": "Initial step has identity/contact/address/DOB/social fields; later asset requirements unknown until a future approved inspection.",
+      "source_ids": [
+        "want-scouted-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Do not progress the form by supplying applicant or synthetic data."
+    },
+    {
+      "id": "spot6-modeling-unknown",
+      "organization_id": "spot6",
+      "category": "modeling",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.spot6management.com/spotme/",
+      "email": "",
+      "requirements": "Unverified search text mentions photos and a short video; actual route needs direct official-page inspection.",
+      "source_ids": [
+        "spot6-search-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Search text discourages status inquiries and mentions no receipt; unverified until direct inspection."
+    },
+    {
+      "id": "campbell-modeling-form",
+      "organization_id": "campbell",
+      "category": "modeling",
+      "channel": "form",
+      "status": "unknown",
+      "url": "https://model-campbell.ca/bediscovered/",
+      "email": "",
+      "requirements": "Two natural photos and profile/measurements; displayed conditions need freshness and runtime verification.",
+      "source_ids": [
+        "campbell-apply-20261206"
+      ],
+      "restrictions": "Page says male division not operating; female minimum 170 cm. Treat as published restriction needing current recheck; no inferred applicant gender or fit.",
+      "follow_up_policy": "Not established; no follow-up authorized."
+    },
+    {
+      "id": "ambition-film_tv-email",
+      "organization_id": "ambition",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "unknown",
+      "url": "https://www.ambitiontalent.com/contact",
+      "email": "info@ambitiontalent.com",
+      "requirements": "Professional headshot, resume, reel or class-work link if applicable.",
+      "source_ids": [
+        "ambition-contact-20261206"
+      ],
+      "restrictions": "No background performers or children under 7.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Acceptance instructions observed but email destination conflict unresolved; status deliberately unknown."
+    },
+    {
+      "id": "characters-film_tv-email",
+      "organization_id": "characters",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.thecharacters.com/submissions",
+      "email": "submissionsTO@thecharacters.com",
+      "requirements": "Brief intro, resume with training/credits/skills, professional headshot, reel or classroom scene footage if available.",
+      "source_ids": [
+        "characters-submissions-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Only those selected for meetings are contacted. Submission reviewed by office agents; avoid duplicate staff outreach."
+    },
+    {
+      "id": "nca-film_tv-email",
+      "organization_id": "nca",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://ncatalent.com/talent-submissions/",
+      "email": "bfitzpatrick@ncatalent.com",
+      "requirements": "Subject TALENT SUBMISSION; photos, resume, demo/scene-work link if available.",
+      "source_ids": [
+        "nca-submissions-20261206"
+      ],
+      "restrictions": "No background talent; avoid Google Drive packages per published preference.",
+      "follow_up_policy": "Only an interested agent will contact applicant."
+    },
+    {
+      "id": "meridian-film_tv-form",
+      "organization_id": "meridian",
+      "category": "film_tv",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.meridianartists.com/submissions/submit/actors",
+      "email": "",
+      "requirements": "Headshot JPEG/PNG; CV PDF; footage link strongly recommended including class work/self tapes; citizenship/residency and desired representation.",
+      "source_ids": [
+        "meridian-actors-20261206"
+      ],
+      "restrictions": "No hard copy applications or drop-ins.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Optional self-identification questions require the applicant's own choices; never infer answers."
+    },
+    {
+      "id": "dacosta-film_tv-form",
+      "organization_id": "dacosta",
+      "category": "film_tv",
+      "channel": "form",
+      "status": "open",
+      "url": "https://dacostatalent.com/toronto/submission/",
+      "email": "",
+      "requirements": "Cover letter, resume, headshot (JPG/JPEG/PDF, 10 MB total); desired division, unions, reel/social URL and selected agents.",
+      "source_ids": [
+        "dacosta-submission-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Use Toronto-specific form; general staff email is not the recorded submission route."
+    },
+    {
+      "id": "play-film_tv-email",
+      "organization_id": "play",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.playmgmt.com/submissions/",
+      "email": "to.info@playmgmt.com",
+      "requirements": "Subject SUBMISSION; cover letter, work/training resume, professional headshot and demo link if available.",
+      "source_ids": [
+        "play-submissions-20261206"
+      ],
+      "restrictions": "Page describes trained/experienced professional actor roster; fit requires actual applicant history.",
+      "follow_up_policy": "Only submissions of interest receive a response."
+    },
+    {
+      "id": "element-film_tv-email",
+      "organization_id": "element",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://elementartistmanagement.com/contact/",
+      "email": "info@element-artist.com",
+      "requirements": "Resume, headshot and applicable demo reel; use Vimeo or YouTube preferred.",
+      "source_ids": [
+        "element-contact-20261206"
+      ],
+      "restrictions": "Google Drive links are not accepted.",
+      "follow_up_policy": "Not established; no follow-up authorized."
+    },
+    {
+      "id": "oldfield-film_tv-email",
+      "organization_id": "oldfield",
+      "category": "film_tv",
+      "channel": "email",
+      "status": "open",
+      "url": "https://www.oldfieldmanagement.com/",
+      "email": "loren@oldfieldmanagement.com",
+      "requirements": "Photo, resume and demo; page permits appropriate agent or Loren, use one intended route.",
+      "source_ids": [
+        "oldfield-site-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized."
+    },
+    {
+      "id": "talenthouse-film_tv-form",
+      "organization_id": "talenthouse",
+      "category": "film_tv",
+      "channel": "form",
+      "status": "open",
+      "url": "https://www.talenthouse.ca/submissions-actors",
+      "email": "",
+      "requirements": "Performance materials via Canadian website route; recent self-tape or classroom footage accepted in place of professional demo. Full embedded fields need browser inspection.",
+      "source_ids": [
+        "talenthouse-actors-20261206"
+      ],
+      "restrictions": "Applicant fit and final requirements need recheck before any future submission.",
+      "follow_up_policy": "Not established; no follow-up authorized.",
+      "notes": "Published route observed; embedded form runtime and exact required fields not tested. Do not use New York email for Canadian applications."
+    }
+  ],
+  "applicants": [
+    {
+      "id": "josh",
+      "display_name": "Josh",
+      "profile_status": "needs_profile"
+    },
+    {
+      "id": "eman",
+      "display_name": "Eman",
+      "profile_status": "needs_profile"
+    }
+  ],
+  "shortlists": [
+    {
+      "id": "josh-sutherland",
+      "applicant_id": "josh",
+      "organization_id": "sutherland",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "sutherland-apply-20261206",
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "josh-bnm",
+      "applicant_id": "josh",
+      "organization_id": "bnm",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "bnm-apply-20261206",
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "josh-ledrew",
+      "applicant_id": "josh",
+      "organization_id": "ledrew",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "ledrew-apply-20261206",
+        "ledrew-contact-20261206",
+        "ledrew-about-20261206"
+      ]
+    },
+    {
+      "id": "josh-want",
+      "applicant_id": "josh",
+      "organization_id": "want",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "want-info-20261206",
+        "want-scouted-20261206"
+      ]
+    },
+    {
+      "id": "josh-spot6",
+      "applicant_id": "josh",
+      "organization_id": "spot6",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "spot6-search-20261206"
+      ]
+    },
+    {
+      "id": "josh-campbell",
+      "applicant_id": "josh",
+      "organization_id": "campbell",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "campbell-apply-20261206"
+      ]
+    },
+    {
+      "id": "josh-ambition",
+      "applicant_id": "josh",
+      "organization_id": "ambition",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "ambition-contact-20261206",
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "josh-characters",
+      "applicant_id": "josh",
+      "organization_id": "characters",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "characters-submissions-20261206",
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "josh-nca",
+      "applicant_id": "josh",
+      "organization_id": "nca",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "nca-submissions-20261206"
+      ]
+    },
+    {
+      "id": "josh-meridian",
+      "applicant_id": "josh",
+      "organization_id": "meridian",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "meridian-actors-20261206",
+        "meridian-contact-20261206"
+      ]
+    },
+    {
+      "id": "josh-dacosta",
+      "applicant_id": "josh",
+      "organization_id": "dacosta",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "dacosta-submission-20261206",
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "josh-play",
+      "applicant_id": "josh",
+      "organization_id": "play",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "play-submissions-20261206"
+      ]
+    },
+    {
+      "id": "josh-element",
+      "applicant_id": "josh",
+      "organization_id": "element",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "element-contact-20261206"
+      ]
+    },
+    {
+      "id": "josh-oldfield",
+      "applicant_id": "josh",
+      "organization_id": "oldfield",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "josh-talenthouse",
+      "applicant_id": "josh",
+      "organization_id": "talenthouse",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "talenthouse-actors-20261206",
+        "talenthouse-about-20261206",
+        "talenthouse-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-sutherland",
+      "applicant_id": "eman",
+      "organization_id": "sutherland",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "sutherland-apply-20261206",
+        "sutherland-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-bnm",
+      "applicant_id": "eman",
+      "organization_id": "bnm",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "bnm-apply-20261206",
+        "bnm-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-ledrew",
+      "applicant_id": "eman",
+      "organization_id": "ledrew",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "ledrew-apply-20261206",
+        "ledrew-contact-20261206",
+        "ledrew-about-20261206"
+      ]
+    },
+    {
+      "id": "eman-want",
+      "applicant_id": "eman",
+      "organization_id": "want",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "want-info-20261206",
+        "want-scouted-20261206"
+      ]
+    },
+    {
+      "id": "eman-spot6",
+      "applicant_id": "eman",
+      "organization_id": "spot6",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "spot6-search-20261206"
+      ]
+    },
+    {
+      "id": "eman-campbell",
+      "applicant_id": "eman",
+      "organization_id": "campbell",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "campbell-apply-20261206"
+      ]
+    },
+    {
+      "id": "eman-ambition",
+      "applicant_id": "eman",
+      "organization_id": "ambition",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "ambition-contact-20261206",
+        "ambition-team-20261206"
+      ]
+    },
+    {
+      "id": "eman-characters",
+      "applicant_id": "eman",
+      "organization_id": "characters",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "characters-submissions-20261206",
+        "characters-team-20261206"
+      ]
+    },
+    {
+      "id": "eman-nca",
+      "applicant_id": "eman",
+      "organization_id": "nca",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "nca-submissions-20261206"
+      ]
+    },
+    {
+      "id": "eman-meridian",
+      "applicant_id": "eman",
+      "organization_id": "meridian",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "meridian-actors-20261206",
+        "meridian-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-dacosta",
+      "applicant_id": "eman",
+      "organization_id": "dacosta",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "dacosta-submission-20261206",
+        "dacosta-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-play",
+      "applicant_id": "eman",
+      "organization_id": "play",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "play-submissions-20261206"
+      ]
+    },
+    {
+      "id": "eman-element",
+      "applicant_id": "eman",
+      "organization_id": "element",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "element-contact-20261206"
+      ]
+    },
+    {
+      "id": "eman-oldfield",
+      "applicant_id": "eman",
+      "organization_id": "oldfield",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "oldfield-site-20261206"
+      ]
+    },
+    {
+      "id": "eman-talenthouse",
+      "applicant_id": "eman",
+      "organization_id": "talenthouse",
+      "status": "needs_profile",
+      "reason": "Directory candidate only; applicant's approved interests, measurements, eligibility, experience and materials have not been supplied.",
+      "missing_facts": [
+        "approved profile",
+        "target divisions",
+        "eligibility",
+        "approved application materials"
+      ],
+      "source_ids": [
+        "talenthouse-actors-20261206",
+        "talenthouse-about-20261206",
+        "talenthouse-contact-20261206"
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "id": "initial-modeling-search",
+      "query": "Toronto model agency apply submissions B&M Spot 6 Plutino Icon official",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Discovered B&M and Spot 6; unrelated marketing-agency match excluded. Plutino identity/possible alias needs future check.",
+      "source_ids": []
+    },
+    {
+      "id": "initial-managers-search",
+      "query": "Toronto independent talent management film television actors manager official submissions Compass Meridian",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Found Oldfield and Meridian. Compass surfaced mainly in old/third-party material; not verified or promoted.",
+      "source_ids": []
+    },
+    {
+      "id": "initial-actor-search",
+      "query": "Toronto talent agency submissions daCosta OAZ The Characters Noble Caplan Abrams official",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Official routes found for da Costa, Characters, NCA and additional actor agencies. OAZ remains queued.",
+      "source_ids": []
+    },
+    {
+      "id": "targeted-models-search",
+      "query": "site.bnmmodels.com become model contact Toronto",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Official contact and linked application opened.",
+      "source_ids": []
+    },
+    {
+      "id": "targeted-spot6-search",
+      "query": "site.spot6management.com \"Become\" \"model\"",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Indexed official application text found; multiple direct opens failed. Search result not promoted to official verification.",
+      "source_ids": []
+    },
+    {
+      "id": "targeted-managers-search",
+      "query": "\"Toronto\" \"independent\" \"talent management\" \"actors\" submissions",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Oldfield official company, staff and application instruction opened.",
+      "source_ids": []
+    },
+    {
+      "id": "targeted-talenthouse-search",
+      "query": "site.talenthouse.ca submissions film television Toronto",
+      "scope": "Initial Toronto discovery (partial; not full GTA matrix)",
+      "performed_at": "2026-12-06T14:56:19+00:00",
+      "result": "Opened Canadian actor submission, company and Toronto contact pages; embedded form fields not exposed.",
+      "source_ids": []
+    }
+  ],
+  "jobs": [
+    {
+      "id": "review-ambition-destination",
+      "kind": "verify",
+      "scope": "Ambition Talent",
+      "instruction": "Open the official contact page in a browser and compare visible email with mailto target. Resolve or keep unknown; never contact agency to test.",
+      "priority": 5
+    },
+    {
+      "id": "verify-spot6",
+      "kind": "verify",
+      "scope": "Spot 6 Management",
+      "instruction": "Direct official homepage/contact/spotme pages failed; indexed text is discovery only. Try one available public browser path; record blocked if unavailable. Do not submit anything.",
+      "priority": 6
+    },
+    {
+      "id": "review-campbell-current",
+      "kind": "verify",
+      "scope": "Campbell Model Agency",
+      "instruction": "Check current official operation, stale COVID notice, male-division restriction, and exposed conditional form markup. No applicant entry.",
+      "priority": 7
+    },
+    {
+      "id": "talenthouse-embedded-form",
+      "kind": "verify",
+      "scope": "The Talent House",
+      "instruction": "Inspect Canadian actor route and embedded form publicly without entering applicant data; record exact required fields and canonical form link if visible.",
+      "priority": 8
+    },
+    {
+      "id": "actra-page-1",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 1",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection.",
+      "priority": 11
+    },
+    {
+      "id": "actra-page-2",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 2",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/?pagenum=2. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection.",
+      "priority": 12
+    },
+    {
+      "id": "actra-page-3",
+      "kind": "directory",
+      "scope": "ACTRA Toronto directory page 3",
+      "instruction": "Process every entry on https://actratoronto.com/agents-directory/?pagenum=3. Give each an in-scope/excluded/duplicate/unresolved disposition; link verified organizations; do not claim completion from this initial structural inspection.",
+      "priority": 13
+    },
+    {
+      "id": "tamac-toronto",
+      "kind": "directory",
+      "scope": "TAMAC Toronto",
+      "instruction": "https://tamac.ca/toronto/ failed in web tool. Retry public official route via available browser; enumerate members if accessible. Membership is not approval or evidence of open submissions.",
+      "priority": 14
+    },
+    {
+      "id": "search-toronto-fashion",
+      "kind": "discovery",
+      "scope": "Toronto / fashion",
+      "instruction": "Run and log a dedicated fashion representation search in Toronto, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 20
+    },
+    {
+      "id": "search-toronto-commercial_modeling",
+      "kind": "discovery",
+      "scope": "Toronto / commercial_modeling",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in Toronto, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 20
+    },
+    {
+      "id": "search-toronto-film_tv",
+      "kind": "discovery",
+      "scope": "Toronto / film_tv",
+      "instruction": "Run and log a dedicated film_tv representation search in Toronto, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 20
+    },
+    {
+      "id": "search-toronto-talent_manager",
+      "kind": "discovery",
+      "scope": "Toronto / talent_manager",
+      "instruction": "Run and log a dedicated talent_manager representation search in Toronto, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 20
+    },
+    {
+      "id": "search-durham-fashion",
+      "kind": "discovery",
+      "scope": "Durham / fashion",
+      "instruction": "Run and log a dedicated fashion representation search in Durham, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-durham-commercial_modeling",
+      "kind": "discovery",
+      "scope": "Durham / commercial_modeling",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in Durham, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-durham-film_tv",
+      "kind": "discovery",
+      "scope": "Durham / film_tv",
+      "instruction": "Run and log a dedicated film_tv representation search in Durham, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-durham-talent_manager",
+      "kind": "discovery",
+      "scope": "Durham / talent_manager",
+      "instruction": "Run and log a dedicated talent_manager representation search in Durham, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-halton-fashion",
+      "kind": "discovery",
+      "scope": "Halton / fashion",
+      "instruction": "Run and log a dedicated fashion representation search in Halton, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-halton-commercial_modeling",
+      "kind": "discovery",
+      "scope": "Halton / commercial_modeling",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in Halton, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-halton-film_tv",
+      "kind": "discovery",
+      "scope": "Halton / film_tv",
+      "instruction": "Run and log a dedicated film_tv representation search in Halton, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-halton-talent_manager",
+      "kind": "discovery",
+      "scope": "Halton / talent_manager",
+      "instruction": "Run and log a dedicated talent_manager representation search in Halton, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-peel-fashion",
+      "kind": "discovery",
+      "scope": "Peel / fashion",
+      "instruction": "Run and log a dedicated fashion representation search in Peel, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-peel-commercial_modeling",
+      "kind": "discovery",
+      "scope": "Peel / commercial_modeling",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in Peel, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-peel-film_tv",
+      "kind": "discovery",
+      "scope": "Peel / film_tv",
+      "instruction": "Run and log a dedicated film_tv representation search in Peel, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-peel-talent_manager",
+      "kind": "discovery",
+      "scope": "Peel / talent_manager",
+      "instruction": "Run and log a dedicated talent_manager representation search in Peel, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-york-fashion",
+      "kind": "discovery",
+      "scope": "York / fashion",
+      "instruction": "Run and log a dedicated fashion representation search in York, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-york-commercial_modeling",
+      "kind": "discovery",
+      "scope": "York / commercial_modeling",
+      "instruction": "Run and log a dedicated commercial_modeling representation search in York, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-york-film_tv",
+      "kind": "discovery",
+      "scope": "York / film_tv",
+      "instruction": "Run and log a dedicated film_tv representation search in York, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "search-york-talent_manager",
+      "kind": "discovery",
+      "scope": "York / talent_manager",
+      "instruction": "Run and log a dedicated talent_manager representation search in York, Ontario. Use at least two query phrasings, check official candidate sites, record no-results and exclusions, create follow-up jobs for unresolved leads. Initial broad queries do not complete this area/category.",
+      "priority": 40
+    },
+    {
+      "id": "lead-oaz",
+      "kind": "verify",
+      "scope": "Oscars Abrams Zimel + Associates",
+      "instruction": "Discovery lead only. Establish current official identity/site and scope; do not assume the suggested URL is active or correct: https://www.oazinc.com/",
+      "priority": 30
+    },
+    {
+      "id": "lead-hero",
+      "kind": "verify",
+      "scope": "Hero Artists",
+      "instruction": "Discovery lead only. Establish current official identity/site and scope; do not assume the suggested URL is active or correct: https://heroartists.com/",
+      "priority": 30
+    },
+    {
+      "id": "lead-plutino-alias",
+      "kind": "verify",
+      "scope": "Plutino / LeDrew identity",
+      "instruction": "Discovery lead only. Establish current official identity/site and scope; do not assume the suggested URL is active or correct: https://www.plutinomodels.com/",
+      "priority": 30
+    },
+    {
+      "id": "initial-batch-review",
+      "kind": "review",
+      "scope": "Initial Toronto batch",
+      "instruction": "Reconcile source/organization/contact/route claims in batch 2026-12-06-001-toronto; inspect uncertain records and avoid treating all routes as application-ready.",
+      "priority": 15
+    }
+  ]
+}

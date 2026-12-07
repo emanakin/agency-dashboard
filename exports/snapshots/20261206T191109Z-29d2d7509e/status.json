@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-06T19:11:09+00:00",
+  "counts": {
+    "sources": 236,
+    "organizations": 124,
+    "offices": 114,
+    "contacts": 198,
+    "routes": 133,
+    "applicants": 2,
+    "shortlists": 30,
+    "searches": 37
+  },
+  "organization_verification": {
+    "official_verified": 86,
+    "needs_review": 38
+  },
+  "route_status": {
+    "open": 83,
+    "unknown": 45,
+    "closed": 5
+  },
+  "route_channels": {
+    "manual": 6,
+    "email": 41,
+    "unknown": 39,
+    "form": 47
+  },
+  "batches": 30,
+  "jobs": {
+    "blocked": 2,
+    "done": 2,
+    "in_progress": 2,
+    "pending": 59
+  },
+  "next_jobs": [
+    {
+      "id": "continue-actra-directory-census-dec06-round3",
+      "kind": "verify",
+      "scope": "Reconcile remaining current ACTRA Toronto agent list entries and investigate GTA locations",
+      "status": "pending",
+      "instruction": "Continue checking the ACTRA list and TAMAC/Milne Toronto directories against the ledger. Prioritize active Toronto model, commercial print, film/TV and talent agencies missing from this ledger; verify official sites, offices and exact open/closed/unknown submission materials. Include agents and independent managers with public professional role/contact evidence. Do not treat casting, education, background-only agencies or out-of-GTA offices as equivalent to fashion/principal representation; label their lane and locality. Do not contact agencies, submit forms or use hidden applicant data."
+    },
+    {
+      "id": "actra-reconcile-round2-kb-ritter-tbt-vanderwerff",
+      "kind": "verify",
+      "scope": "Continue the remaining ACTRA Toronto directory reconciliation and verify TBT freshness",
+      "status": "pending",
+      "instruction": "Compare missing ACTRA directory agencies against the current ledger, adding current official-source records for active Toronto/GTA representation agencies and their public agents. Do not duplicate existing agency identities; distinguish department-specific agent staff. Verify submissions and exact photo/form fields directly; especially retry TBT Management's contact page since current index text says 2 MB photo limit but web open failed. Keep route unknown when evidence remains uncertain. No contacting or submitting."
+    },
+    {
+      "id": "audit-toronto-model-forms-next-dulcedo-max",
+      "kind": "verify",
+      "scope": "Confirm Next Canada image-count discrepancy and recheck MAX open-call schedule",
+      "status": "pending",
+      "instruction": "Use only public official pages to reconcile Next Canada model page saying 3 images against the current form's four required slots (headshot, profile, mid-length, full length); check if division-specific routing changes form or count. Recheck MAX Agency's recurring Wednesday open-call schedule and any updated photo instructions. Do not submit forms or attend; maintain exact observed wording and note remaining ambiguity."
+    },
+    {
+      "id": "inspect-quintia-google-intake-form",
+      "kind": "verify",
+      "scope": "Read Quintia Talent Agency public intake form without submission",
+      "status": "pending",
+      "instruction": "Retry public view of the official linked Google Form for Quintia Talent. Record required/optional fields, file uploads, photo count/style/light/format/size, eligibility and submission terms. Do not sign in, fill, or submit. If still inaccessible, preserve the route and known 2025 official guidance with the limitation."
+    },
+    {
+      "id": "reconcile-actra-agents-directory-20261206",
+      "kind": "verify",
+      "scope": "All 71 ACTRA Toronto agents-directory entries and missing GTA acting/hybrid agency records",
+      "status": "pending",
+      "instruction": "Compare all three official ACTRA Toronto agents-directory pages (list accurate as of 2026-03-03) against the research ledger. For every missing Toronto/GTA talent agency or manager that represents film/TV, commercial, print or models, create a distinct agency record with named principals and their listed role/category evidence, then check its official site for current Toronto/GTA locality, current roster/activity, submission route, required photos/headshots/reel/resume/measurements/profile fields, formats/limits and exact instructions. Distinguish agents from casting services, unions, training, production and non-GTA offices. ACTRA states it does not endorse or recommend listed agencies; do not infer routes from directory email fields or treat listing as validation. Preserve route unknown, needs_review and blockers wherever official corroboration is missing. No contact or submission."
+    },
+    {
+      "id": "retry-dwm-management-official-site",
+      "kind": "verify",
+      "scope": "Verify DWM Management current model/commercial representation and application route",
+      "status": "pending",
+      "instruction": "Try an alternate public-browser path to dwmmanagement.com or a verified official social profile. Confirm Toronto/Etobicoke address, active roster, model/commercial scope and applicant channel. Until direct current evidence is readable, preserve needs_review and route unknown; do not contact."
+    },
+    {
+      "id": "verify-toronto-leads-mnl-actorsartists-sg",
+      "kind": "verify",
+      "scope": "Confirm current agency-owned identity and submissions for Actors & Artists Management, The MNL Agency and Toronto SG Management",
+      "status": "pending",
+      "instruction": "Use public official pages or verified official social accounts to verify whether the ACTRA/Milne directory leads are currently active in Toronto and accept representation submissions. Do not use unrelated web properties, similarly named entities, or directory emails as applicant instructions. Locate exact routes and photo/profile requirements; if unresolved, retain needs_review and route unknown. Do not contact or submit."
+    },
+    {
+      "id": "verify-colin-mcmurray-official-intake",
+      "kind": "verify",
+      "scope": "Confirm official application route and materials for Colin McMurray & Associates",
+      "status": "pending",
+      "instruction": "Review the current official Colin McMurray & Associates site/contact pages or official linked public social accounts to find direct representation submission instructions. The third-party eBOSS entry suggests headshot, resume, demo; current official site only establishes general email and contact. Keep application route unknown if no explicit official intake language is found. Do not email or submit."
+    }
+  ],
+  "blocked_jobs": [
+    {
+      "id": "verify-spot6",
+      "scope": "Spot 6 Management",
+      "result": "Official homepage, contact and application paths repeatedly failed in web extraction. Only indexed official-domain search text was available; use an available public browser route before requeueing."
+    },
+    {
+      "id": "tamac-toronto",
+      "scope": "TAMAC Toronto",
+      "result": "Official Toronto member page failed on repeated web-tool opens. No members have been extracted or marked reviewed; try a public browser path before requeueing."
+    }
+  ],
+  "application_automation_enabled": false
+}

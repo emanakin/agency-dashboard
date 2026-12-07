@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "batch_id": "2026-12-06-045-primary-artist-broken-join-link",
+  "summary": "Opened the official Primary Artist Management /join link in a public browser. The official site shell loaded but displayed 'Seems like this page does not exist.' It is not a usable application form; preserved the channel as unknown and did not substitute the general inbox or enter applicant information.",
+  "sources": [
+    {
+      "id": "primary-artist-join-broken-browser-check-20261206",
+      "url": "https://www.primaryartistmanagement.com/join",
+      "title": "Primary Artist Management official submissions URL browser recheck",
+      "source_type": "official",
+      "checked_at": "2026-12-06T14:49:00-05:00",
+      "summary": "The official Submissions link navigates to this URL, where the site displays 'Seems like this page does not exist.' No form or applicant requirements were available. Treat the published link as broken and the application route as unknown until the agency publishes a working official path. No cookies were changed, no data entered and no contact made."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "primary-artist-management-toronto-lead",
+      "name": "Primary Artist Management",
+      "kind": "agency",
+      "website": "https://www.primaryartistmanagement.com/",
+      "country": "CA",
+      "city": "Toronto",
+      "categories": ["film_tv"],
+      "verification_status": "official_verified",
+      "activity_status": "official_site_present",
+      "source_ids": ["actra-directory-page2-20261206", "primary-artist-official-home-20261206", "primary-artist-official-contact-20261206", "primary-artist-official-submission-link-20261206", "primary-artist-join-broken-browser-check-20261206"],
+      "notes": "Current brand is Primary Artist Management; the official page says the company was established in 1995 as Kamera Talent. Represents actors for film, TV, commercial and voiceover; site says it reviews selective inquiries on a rolling basis. Its published /join link currently displays 'Seems like this page does not exist'; no working applicant route is verified."
+    }
+  ],
+  "routes": [
+    {
+      "id": "primary-artist-submission-route-unknown",
+      "organization_id": "primary-artist-management-toronto-lead",
+      "category": "film_tv",
+      "channel": "unknown",
+      "status": "unknown",
+      "url": "https://www.primaryartistmanagement.com/join",
+      "email": "",
+      "requirements": "Official site describes selective, rolling representation inquiries but its linked /join page currently displays 'Seems like this page does not exist.' No working applicant form, email route, photo/headshot requirements, résumé/reel requirements, profile fields or file limits verified. Do not substitute the general contact inbox.",
+      "source_ids": ["primary-artist-official-home-20261206", "primary-artist-official-contact-20261206", "primary-artist-join-broken-browser-check-20261206"]
+    }
+  ],
+  "searches": [
+    {
+      "id": "primary-artist-broken-join-recheck-search-20261206",
+      "query": "Open the official Primary Artist Management /join submissions URL in a public browser and capture current page state without entering applicant information",
+      "scope": "Read-only verification of the agency's official submissions route.",
+      "performed_at": "2026-12-06T14:49:00-05:00",
+      "result": "The official URL loads the site shell but shows 'Seems like this page does not exist'; no form is available. Route remains unknown; general contact not treated as an applicant channel.",
+      "source_ids": ["primary-artist-join-broken-browser-check-20261206"]
+    }
+  ]
+}
